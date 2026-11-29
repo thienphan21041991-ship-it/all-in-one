@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 56,
+  "rev": 57,
   "tools": [
     {
       "key": "a:devmgr",
@@ -187,6 +187,11 @@
     {
       "key": "a:admin",
       "label": "Quản trị tool"
+    },
+    {
+      "behavior": "install",
+      "key": "h:room-vngsm-duckdns-org",
+      "label": "Room [vngsm.duckdns.org]"
     }
   ],
   "usb": {

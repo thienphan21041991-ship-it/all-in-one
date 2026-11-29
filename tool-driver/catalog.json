@@ -1,5 +1,5 @@
 {
-  "date": "28/11/2026",
+  "date": "29/11/2026",
   "items": [
     {
       "file": "hub-360-uninstaller-tool-6f98fa005d49.zip",
@@ -123,6 +123,17 @@
       "url": ""
     },
     {
+      "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
+      "group": "Tool",
+      "id": "room-vngsm-duckdns-org",
+      "kind": "depot",
+      "name": "Room [vngsm.duckdns.org]",
+      "run": "",
+      "sha256": "4513b7ba68757e894eeec67d19996b801be4a02984b5707b538653a9831ce951",
+      "size": 361643,
+      "url": ""
+    },
+    {
       "file": "hub-totalcleaner-final-0dcce29d15a3.zip",
       "group": "Tool",
       "id": "totalcleaner-final",
@@ -167,7 +178,7 @@
       "url": ""
     }
   ],
-  "sig": "4ghlioRNwZW31EZPptmviaPrnEMkq7MHcjyiKsSM0wW1J5Yb9Rl+evOMLckwkfbAeh4OGwVUkZ8Q0obucBRG3Q==",
+  "sig": "VnQCa6FgPTJqFuL84uNP7I/A8AORNl0Ogt/KT1UxJmFdneXc/rvfPEN1cNMdCFqkhg3zIV8FX+DxDfqsB2I/zw==",
   "v": 1,
-  "ver": 115
+  "ver": 116
 }

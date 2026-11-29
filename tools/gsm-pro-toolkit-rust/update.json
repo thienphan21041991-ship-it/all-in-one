@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-226.exe",
-  "build": 226,
-  "date": "28/11/2026",
-  "note": "Đồng bộ thông tin tệp: tên GSM Pro Toolkit, bản quyền GSM Team, ngôn ngữ Tiếng Việt, FileVersion = ProductVersion",
-  "sha256": "47f722b2aaee01345e5f24889a3a8711f7bb548405c6c433be155d132f60720c",
-  "sig": "6t1Y6BXRgp8TEyquyjZrSKY6MApRj36XoHMfAhQa2HQRewzdcA07yYXNWafIFGlHbAHAa6MiYv5rVB7ihCJGRA==",
-  "size": 7621120,
+  "asset": "GsmProToolkit-227.exe",
+  "build": 227,
+  "date": "29/11/2026",
+  "note": "",
+  "sha256": "925e63fbcd6ce55045fda7deebad29a4e54afb7b5a3c9b69c96fcd792cccd517",
+  "sig": "O2+qhf+5hK6Wz2clV4Sm/SMbqwYekLI2JeVo8XXSrAu3FUXyG157YyVPZqNSjXTbcin9gKCgKj/S6lo5jWDA8Q==",
+  "size": 7643136,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

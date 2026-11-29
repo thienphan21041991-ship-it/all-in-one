@@ -1,5 +1,5 @@
 {
-  "date": "28/11/2026",
+  "date": "29/11/2026",
   "items": [
     {
       "author": "",
@@ -362,6 +362,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
+      "group": "Tool",
+      "homepage": "",
+      "id": "room-vngsm-duckdns-org",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "Room [vngsm.duckdns.org]",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "4513b7ba68757e894eeec67d19996b801be4a02984b5707b538653a9831ce951",
+      "size": 361643,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-samsung-small-toolkit-2a0d2076b1c7.zip",
       "group": "Tool",
       "homepage": "",
@@ -648,7 +670,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "Qt4DOyKpe+AuZb9e9JWfLJ1ZCaNO0p0J95vHJGYmvqhDCJwohN9d+G2raW/0Onugq/sxlwk+n0csLupS2kvFBw==",
+  "sig": "pxF5vt/HFfG4e5DfqKp0Ngv208kqz08cvJC2wh39dNz/OHhgkhs5kMoVA8VIellDAstxnftIoeZplJ+YhtxjKQ==",
   "v": 2,
-  "ver": 115
+  "ver": 116
 }

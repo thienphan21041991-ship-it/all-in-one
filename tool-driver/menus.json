@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 57,
+  "rev": 58,
   "tools": [
     {
       "key": "a:devmgr",
@@ -143,6 +143,11 @@
       "behavior": "install",
       "key": "h:samsung-small-toolkit",
       "label": "Samsung small toolkit"
+    },
+    {
+      "behavior": "install",
+      "key": "h:room-vngsm-duckdns-org",
+      "label": "Room [vngsm.duckdns.org]"
     },
     {
       "behavior": "install",
@@ -187,11 +192,6 @@
     {
       "key": "a:admin",
       "label": "Quản trị tool"
-    },
-    {
-      "behavior": "install",
-      "key": "h:room-vngsm-duckdns-org",
-      "label": "Room [vngsm.duckdns.org]"
     }
   ],
   "usb": {

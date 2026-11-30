@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 59,
+  "rev": 60,
   "tools": [
     {
       "key": "a:devmgr",
@@ -153,11 +153,6 @@
       "behavior": "install",
       "key": "h:totalcleaner-final",
       "label": "Total Cleaner Suite"
-    },
-    {
-      "behavior": "install",
-      "key": "h:360-uninstaller-tool",
-      "label": "360 Uninstaller Tool"
     },
     {
       "behavior": "install",

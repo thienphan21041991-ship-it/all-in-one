@@ -118,7 +118,7 @@
       "icon": "totalcleaner-final-621481f42ed4.png",
       "icon_sha256": "621481f42ed4067ec721b73e4c4575c7eb53bfb0b2af6580dca8912e70913fb3",
       "id": "totalcleaner-final",
-      "updated": ""
+      "updated": "2026-11-30"
     },
     {
       "icon": "tsm-pro-edition-04745e1aa7b5.png",
@@ -157,7 +157,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "RVzfAHWIX0QtcduNgBYLnkK+o1i7yijF8LM1fYWt3KfZRGfpZCIK6Ib4jv7rJVqcx3VER9IdvKyyDg+GYerfbg==",
+  "sig": "E+dy6BXUsuZ76ajhXEqafh+38RKjQqCnRKQYmjYRlcwUDFeNhazTsyEpgFT7WLQnrA5J9/R+Yj0JM6hVQ1EVyA==",
   "v": 1,
-  "ver": 80
+  "ver": 81
 }

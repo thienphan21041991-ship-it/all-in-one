@@ -2,17 +2,6 @@
   "date": "30/11/2026",
   "items": [
     {
-      "file": "hub-360-uninstaller-tool-6f98fa005d49.zip",
-      "group": "Tool",
-      "id": "360-uninstaller-tool",
-      "kind": "depot",
-      "name": "360 Uninstaller Tool",
-      "run": "",
-      "sha256": "6f98fa005d49ef32feebbf62e2b5ad3c54f01e5fb7894f60036d45f9acf4debd",
-      "size": 112633,
-      "url": ""
-    },
-    {
       "file": "hub-3utools-14aba6172d1b.zip",
       "group": "Tool",
       "id": "3utools",
@@ -167,7 +156,7 @@
       "url": ""
     }
   ],
-  "sig": "PNULEV/h66cHrHPJHM97n+IIyq9YonnOG/pvxantucrXmpLhHviM4Y4WFqx0JRTJruHRk76/gfor3YoHqmHdVA==",
+  "sig": "00JRL1qE3EMk0Dr72VJde/yHf6m8qk/od/fhc1TfeASq0RSANGmm5eCqDLZDnRIURJCbB1KgPVc9MSku3SFdEw==",
   "v": 1,
-  "ver": 119
+  "ver": 120
 }

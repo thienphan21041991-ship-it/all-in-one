@@ -67,12 +67,6 @@
       "updated": "2026-11-22"
     },
     {
-      "icon": "rav-uninstaller-tool-697b399f7d2f.png",
-      "icon_sha256": "697b399f7d2fe081620e6ffa350a873d344be03c3f3b9c8c331157c5d9dfe88d",
-      "id": "rav-uninstaller-tool",
-      "updated": ""
-    },
-    {
       "icon": "room-vngsm-duckdns-org-3ceecebb5e79.png",
       "icon_sha256": "3ceecebb5e79702df4cd2c4bf4cd2c02b0434a82e4f884c887820130a0ad80c7",
       "id": "room-vngsm-duckdns-org",
@@ -151,7 +145,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "vr6ZYQ/BN6meboQ0qiFbynIJrUHk/J1Ym+O+5Uyv6BksHF9szDIxBJjJPHXIORDEd2pPHzETywn/2eGpf1nZMQ==",
+  "sig": "HllCmUQqjOvDL4jEUCqhzZ/JCrLIcLVKOyk+2YRrn7GYp7oqc+8pnDQdYDcKs4cAU2tlUJk4AS3EqW2GPwx0pA==",
   "v": 1,
-  "ver": 82
+  "ver": 83
 }

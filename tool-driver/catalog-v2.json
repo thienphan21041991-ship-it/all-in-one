@@ -7,28 +7,6 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-360-uninstaller-tool-6f98fa005d49.zip",
-      "group": "Tool",
-      "homepage": "",
-      "id": "360-uninstaller-tool",
-      "kind": "depot",
-      "min_app": "",
-      "mirror_urls": [],
-      "name": "360 Uninstaller Tool",
-      "notes": "",
-      "publisher": "",
-      "run": "",
-      "sha256": "6f98fa005d49ef32feebbf62e2b5ad3c54f01e5fb7894f60036d45f9acf4debd",
-      "size": 112633,
-      "url": "",
-      "version": ""
-    },
-    {
-      "author": "",
-      "channel": "",
-      "desc": "",
-      "disabled": false,
-      "disabled_note": "",
       "file": "hub-3utools-14aba6172d1b.zip",
       "group": "Tool",
       "homepage": "",
@@ -670,7 +648,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "yVdbRQjHBbrtGyg5TPPAiWgJvwMMjQyjYWMhCp3OROzhuHjep6J5ykG1N9cXG98QUqIlcJPzQRfm4G4UDKqeSw==",
+  "sig": "YjLSR6SPF9Fr85dfyWP6FQFsK/QsP8TzDtDyzyWvB6lAcuZxLa4l2d9qi1WOSqxbsd1+mcxAq0lxg6bHESIuow==",
   "v": 2,
-  "ver": 119
+  "ver": 120
 }

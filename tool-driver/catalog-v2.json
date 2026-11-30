@@ -502,7 +502,7 @@
       "kind": "depot",
       "min_app": "",
       "mirror_urls": [],
-      "name": "TotalCleaner (xóa 360 TOTAL SECURITY)",
+      "name": "Total Cleaner Suite",
       "notes": "",
       "publisher": "",
       "run": "",
@@ -670,7 +670,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "tWXSa9f2Uz3VEy7xf4rsbhOkzNOJGrHBtEELZ6pqJGfpHJZagTvJFFykrY2e+jvEwyXsd9eNveUQAwCJb5WcjA==",
+  "sig": "yVdbRQjHBbrtGyg5TPPAiWgJvwMMjQyjYWMhCp3OROzhuHjep6J5ykG1N9cXG98QUqIlcJPzQRfm4G4UDKqeSw==",
   "v": 2,
-  "ver": 118
+  "ver": 119
 }

@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 58,
+  "rev": 59,
   "tools": [
     {
       "key": "a:devmgr",
@@ -152,7 +152,7 @@
     {
       "behavior": "install",
       "key": "h:totalcleaner-final",
-      "label": "TotalCleaner (xóa 360 TOTAL SECURITY)"
+      "label": "Total Cleaner Suite"
     },
     {
       "behavior": "install",

@@ -1,5 +1,5 @@
 {
-  "date": "29/11/2026",
+  "date": "30/11/2026",
   "items": [
     {
       "file": "hub-360-uninstaller-tool-6f98fa005d49.zip",
@@ -134,17 +134,6 @@
       "url": ""
     },
     {
-      "file": "hub-totalcleaner-final-0dcce29d15a3.zip",
-      "group": "Tool",
-      "id": "totalcleaner-final",
-      "kind": "depot",
-      "name": "TotalCleaner (xóa 360 TOTAL SECURITY)",
-      "run": "",
-      "sha256": "0dcce29d15a3d5261ef75317e0b78a9dcbb16f6d76498f0fd04960be6498105f",
-      "size": 1350046,
-      "url": ""
-    },
-    {
       "file": "hub-usb-1-9-7-1d4c0f3cdfb2.zip",
       "group": "Tool",
       "id": "usb-1-9-7",
@@ -178,7 +167,7 @@
       "url": ""
     }
   ],
-  "sig": "+2+7R5QgvRXU560+y08BMjLs5yHH/CdEVetpEjEBcBrymGmxwyWZ307GmSdz5XMm/6Kd3afYSAQudeA1TTFaEw==",
+  "sig": "Sotw3rM6yAK1KGhgQjgcgIE0Pk78vnoEU5n4b+wH0KrHUyjH4IUINbYWnZO9k6ZTo5muakip0Er7Kuvi+5CeCw==",
   "v": 1,
-  "ver": 117
+  "ver": 118
 }

@@ -318,28 +318,6 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-rav-uninstaller-tool-3e36fbae6015.zip",
-      "group": "Tool",
-      "homepage": "",
-      "id": "rav-uninstaller-tool",
-      "kind": "depot",
-      "min_app": "",
-      "mirror_urls": [],
-      "name": "Rav Uninstaller Tool",
-      "notes": "",
-      "publisher": "",
-      "run": "",
-      "sha256": "3e36fbae60150a396fe2056b1314bc26626977114af67f7255b02fdfead78690",
-      "size": 44731021,
-      "url": "",
-      "version": ""
-    },
-    {
-      "author": "",
-      "channel": "",
-      "desc": "",
-      "disabled": false,
-      "disabled_note": "",
       "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
       "group": "Tool",
       "homepage": "",
@@ -648,7 +626,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "YjLSR6SPF9Fr85dfyWP6FQFsK/QsP8TzDtDyzyWvB6lAcuZxLa4l2d9qi1WOSqxbsd1+mcxAq0lxg6bHESIuow==",
+  "sig": "/XJUGlvoWztUL3i/mpxgo+SWEfsGJDoUd/u3njh7DxkhFfu/AbPwQIC7qfIqogigb/dZ9JHVrUrglMJC7N6ERA==",
   "v": 2,
-  "ver": 120
+  "ver": 121
 }

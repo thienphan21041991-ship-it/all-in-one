@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 60,
+  "rev": 61,
   "tools": [
     {
       "key": "a:devmgr",
@@ -153,11 +153,6 @@
       "behavior": "install",
       "key": "h:totalcleaner-final",
       "label": "Total Cleaner Suite"
-    },
-    {
-      "behavior": "install",
-      "key": "h:rav-uninstaller-tool",
-      "label": "Rav Uninstaller Tool"
     },
     {
       "behavior": "install",

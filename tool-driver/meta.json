@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "icon": "360-uninstaller-tool-f75592498505.png",
-      "icon_sha256": "f75592498505258c62852552f157a5d6d2aa5ed0688b0cddc3c0640b050c236e",
-      "id": "360-uninstaller-tool",
-      "updated": ""
-    },
-    {
       "icon": "3utools-0630315c8849.png",
       "icon_sha256": "0630315c8849fe475f426dd391918b6b95a395fd3e329d74a7ce5b2194cc1637",
       "id": "3utools",
@@ -157,7 +151,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "E+dy6BXUsuZ76ajhXEqafh+38RKjQqCnRKQYmjYRlcwUDFeNhazTsyEpgFT7WLQnrA5J9/R+Yj0JM6hVQ1EVyA==",
+  "sig": "vr6ZYQ/BN6meboQ0qiFbynIJrUHk/J1Ym+O+5Uyv6BksHF9szDIxBJjJPHXIORDEd2pPHzETywn/2eGpf1nZMQ==",
   "v": 1,
-  "ver": 81
+  "ver": 82
 }

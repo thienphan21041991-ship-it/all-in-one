@@ -451,7 +451,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-totalcleaner-final-3707a8078a6d.zip",
+      "file": "hub-totalcleaner-final-f5f1e1700709.zip",
       "group": "Tool",
       "homepage": "",
       "id": "totalcleaner-final",
@@ -462,10 +462,10 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "3707a8078a6d1451091db71a3008a9083ec0fca506ca2dbb55e3edd861de98d5",
-      "size": 7680150,
+      "sha256": "f5f1e170070943b5146cc2d83c66436942c29ba09bb59a95f86ffc288ed6870f",
+      "size": 7867228,
       "url": "",
-      "version": "3.7.2"
+      "version": "4.0"
     },
     {
       "author": "",
@@ -626,7 +626,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "/XJUGlvoWztUL3i/mpxgo+SWEfsGJDoUd/u3njh7DxkhFfu/AbPwQIC7qfIqogigb/dZ9JHVrUrglMJC7N6ERA==",
+  "sig": "RI9huVeyzsbODtTTQyOmQrIYpGjeGZSz8rm5L4FO840fminAWKHOvoQ/SgnCwUq6/ygKj30+1a3GgVFmVLZ47w==",
   "v": 2,
-  "ver": 121
+  "ver": 122
 }

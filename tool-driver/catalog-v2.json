@@ -1,5 +1,5 @@
 {
-  "date": "29/11/2026",
+  "date": "30/11/2026",
   "items": [
     {
       "author": "",
@@ -495,7 +495,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-totalcleaner-final-0dcce29d15a3.zip",
+      "file": "hub-totalcleaner-final-3707a8078a6d.zip",
       "group": "Tool",
       "homepage": "",
       "id": "totalcleaner-final",
@@ -506,10 +506,10 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "0dcce29d15a3d5261ef75317e0b78a9dcbb16f6d76498f0fd04960be6498105f",
-      "size": 1350046,
+      "sha256": "3707a8078a6d1451091db71a3008a9083ec0fca506ca2dbb55e3edd861de98d5",
+      "size": 7680150,
       "url": "",
-      "version": ""
+      "version": "3.7.2"
     },
     {
       "author": "",
@@ -670,7 +670,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "SQSVK77qnHkLHCGab0fBiRGR3FjCC8H2yDIyKHTQ70+BXJ7AJTpqefj6w2PCnwsfnieDuQ5I4Z2xU2kT4vx0Yg==",
+  "sig": "tWXSa9f2Uz3VEy7xf4rsbhOkzNOJGrHBtEELZ6pqJGfpHJZagTvJFFykrY2e+jvEwyXsd9eNveUQAwCJb5WcjA==",
   "v": 2,
-  "ver": 117
+  "ver": 118
 }

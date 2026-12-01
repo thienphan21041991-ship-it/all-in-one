@@ -29,6 +29,11 @@
       "behavior": "install",
       "key": "h:disbles-update-eraser-all",
       "label": "Disbles Update Eraser All"
+    },
+    {
+      "behavior": "install",
+      "key": "h:magiccfg-v1-2-1b",
+      "label": "MagicCFG_v1.2.1b"
     }
   ],
   "driver": [
@@ -130,7 +135,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 65,
+  "rev": 66,
   "tools": [
     {
       "key": "a:devmgr",

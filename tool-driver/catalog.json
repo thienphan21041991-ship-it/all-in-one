@@ -112,6 +112,17 @@
       "url": ""
     },
     {
+      "file": "hub-magiccfg-v1-2-1b-3b04b48872d8.zip",
+      "group": "Tool",
+      "id": "magiccfg-v1-2-1b",
+      "kind": "depot",
+      "name": "MagicCFG_v1.2.1b",
+      "run": "",
+      "sha256": "3b04b48872d8dde57db92745c1f2ee826940dccf496e9cec9c61dc01acb5882f",
+      "size": 30855879,
+      "url": ""
+    },
+    {
       "file": "hub-obit-unlocker-943c5b988def.zip",
       "group": "Tool",
       "id": "obit-unlocker",
@@ -167,7 +178,7 @@
       "url": ""
     }
   ],
-  "sig": "5ygAUlchFpXYvE+IYeCXNyMtG7kqK5bvY/lDcz8iUK3+lTkgrTvUDu8fYCtx5vhAv5V/qnXCH6djTRQ2TQae5w==",
+  "sig": "wQrqaYq5uTGbNcN3V0zACtzGsbAsQ7BsifzlHSgIXO6RL4Fku5aqpRR8KKURAQ9YgXMEUEsCQQXw47GMkC1pEg==",
   "v": 1,
-  "ver": 125
+  "ver": 126
 }

@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 62,
+  "rev": 63,
   "tools": [
     {
       "key": "a:devmgr",
@@ -146,13 +146,18 @@
     },
     {
       "behavior": "install",
-      "key": "h:room-vngsm-duckdns-org",
-      "label": "Room [vngsm.duckdns.org]"
+      "key": "h:totalcleaner-final",
+      "label": "Total Cleaner Suite"
     },
     {
       "behavior": "install",
-      "key": "h:totalcleaner-final",
-      "label": "Total Cleaner Suite"
+      "key": "h:obit-unlocker",
+      "label": "Obit Unlocker"
+    },
+    {
+      "behavior": "install",
+      "key": "h:room-vngsm-duckdns-org",
+      "label": "Room [vngsm.duckdns.org]"
     },
     {
       "behavior": "install",
@@ -182,11 +187,6 @@
     {
       "key": "a:admin",
       "label": "Quản trị tool"
-    },
-    {
-      "behavior": "install",
-      "key": "h:obit-unlocker",
-      "label": "Obit Unlocker"
     }
   ],
   "usb": {

@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 63,
+  "rev": 64,
   "tools": [
     {
       "key": "a:devmgr",
@@ -134,6 +134,10 @@
     {
       "key": "a:optimize",
       "label": "Tối ưu UAC/Sleep/Time"
+    },
+    {
+      "key": "b:notify",
+      "label": "Tắt toàn bộ thông báo"
     },
     {
       "key": "a:neat",

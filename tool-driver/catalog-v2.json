@@ -1,5 +1,5 @@
 {
-  "date": "30/11/2026",
+  "date": "01/12/2026",
   "items": [
     {
       "author": "",
@@ -318,6 +318,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-obit-unlocker-943c5b988def.zip",
+      "group": "Tool",
+      "homepage": "",
+      "id": "obit-unlocker",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "Obit Unlocker",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "943c5b988deffe3369f91065de82090725d0e6fb97951610c7da1b5af3fa41ee",
+      "size": 2158633,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
       "group": "Tool",
       "homepage": "",
@@ -626,7 +648,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "RI9huVeyzsbODtTTQyOmQrIYpGjeGZSz8rm5L4FO840fminAWKHOvoQ/SgnCwUq6/ygKj30+1a3GgVFmVLZ47w==",
+  "sig": "hYuGFPY64kPR2CfbqMaSMpIddCIMF0yHyE7R2gSkJc1hq7UtDe6GlwyLGtzRPdX7kYnikNs3GG5p6pH4lX+4Fw==",
   "v": 2,
-  "ver": 122
+  "ver": 123
 }

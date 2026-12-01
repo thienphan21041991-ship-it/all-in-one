@@ -67,12 +67,6 @@
       "updated": "2026-11-22"
     },
     {
-      "icon": "",
-      "icon_sha256": "",
-      "id": "obit-unlocker",
-      "updated": "2026-12-01"
-    },
-    {
       "icon": "room-vngsm-duckdns-org-3ceecebb5e79.png",
       "icon_sha256": "3ceecebb5e79702df4cd2c4bf4cd2c02b0434a82e4f884c887820130a0ad80c7",
       "id": "room-vngsm-duckdns-org",
@@ -151,7 +145,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "ZPChpjiEQiGQpLy/C/c/YxL1Pa2+ieG0GwoRRD5aA4j6xobNC/v3c2WevzqmouJ/9btfovJYvtj5F3MNCRmf5w==",
+  "sig": "4s1GaOK8tjuKOO9RB8wUqwxyfzgPNKHeZX9JxtZ/0dlqhqtTEf4ckOvi1yDcImCAmZHUTaIuv59AT5AUMhhRDg==",
   "v": 1,
-  "ver": 84
+  "ver": 85
 }

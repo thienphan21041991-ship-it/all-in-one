@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-243.exe",
-  "build": 243,
+  "asset": "GsmProToolkit-244.exe",
+  "build": 244,
   "date": "01/12/2026",
-  "note": "Tắt toàn bộ thông báo: thêm chặn Windows Update tự khởi động lại máy (giữ nguyên kiểu cập nhật máy đã đặt sẵn). Bật lại gỡ luôn phần chặn.",
-  "sha256": "d9cd71a9610dd4be258cd3aa2103e915218c49562e623c711a82d4b2d98cba4c",
-  "sig": "Vf7DMRBTKu01qeP57Ia/IM9B8Yt16Nn8igmSx98XhxhLgbSJcuYATnDAxS/BTWIgOEdnMHiGP6YA1LC9tQba2A==",
-  "size": 7693824,
+  "note": "Them tool: chon thu muc xong chon luon tep chay chinh (.exe .msi .bat .cmd .ps1 .vbs...); nut nam ngay duoi o; mo duoc .msi/.ps1/.vbs; Cap nhat phien ban co o tep chay chinh; het vach trang o o bi tat",
+  "sha256": "efac872b2a607c02f5aa4c8d852c8e5af264276c8ea02f04346d69d14fcf0500",
+  "sig": "HXqRRP6qvvJwZBHd6AAYgWC22ayF+51A3yanjVDvKDChKa0TpAzihU/d0dljEpkyWsUHAS8PN/Hwv2waauOMVg==",
+  "size": 7697920,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

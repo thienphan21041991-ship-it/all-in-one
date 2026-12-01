@@ -67,6 +67,12 @@
       "updated": "2026-11-22"
     },
     {
+      "icon": "obit-unlocker-3923190411c3.png",
+      "icon_sha256": "3923190411c33277657c622aca95e5ac4731aadc75089585b26b386c0b214e0c",
+      "id": "obit-unlocker",
+      "updated": ""
+    },
+    {
       "icon": "room-vngsm-duckdns-org-3ceecebb5e79.png",
       "icon_sha256": "3ceecebb5e79702df4cd2c4bf4cd2c02b0434a82e4f884c887820130a0ad80c7",
       "id": "room-vngsm-duckdns-org",
@@ -145,7 +151,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "4s1GaOK8tjuKOO9RB8wUqwxyfzgPNKHeZX9JxtZ/0dlqhqtTEf4ckOvi1yDcImCAmZHUTaIuv59AT5AUMhhRDg==",
+  "sig": "319tKbLESCjovIQXZ9rOgeSGEJRUsrsG5/wRxFrWQNXeQTNkhxyp9XgtNHx41kxfOShdpXwa16mDc7MAeTrUBA==",
   "v": 1,
-  "ver": 85
+  "ver": 86
 }

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-239.exe",
-  "build": 239,
+  "asset": "GsmProToolkit-240.exe",
+  "build": 240,
   "date": "01/12/2026",
-  "note": "May dang mo khoa tam trong ngay: cap nhat ban moi khong con bi khoa lai (sang ngay moi van khoa nhu cu)",
-  "sha256": "a358453a4435598db164da5819acf80cc08c73863ed14ca47385cd25a87a9442",
-  "sig": "acTZ/9+CddS1bDktmrLjbM4FcUrhxm+hZUIsNw8vmGe6GRfLU2lxOdytIyPx+f7lgG+LZb3YqTMk4oKAx9NqIQ==",
-  "size": 7671296,
+  "note": "Ket noi USB: khi may chu ngat va cua so USB client nhay sang dong 4 (finished), tool tu bam Finish va tat han de may khach nhan lai driver",
+  "sha256": "ed79417ef21dc29bb55ba77a0e1eae9071928e0922498f7a8ea52508f144eb9a",
+  "sig": "lm73xGB5Sth9AS4QWJRO9dd/E0u90rmWeGoGyyzHFCT3w+XB1W+8ZlDvuia5FMBMIhCYm6sllmUXU0p2Fz5w8g==",
+  "size": 7680512,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

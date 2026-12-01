@@ -57,6 +57,17 @@
       "url": ""
     },
     {
+      "file": "hub-disbles-update-eraser-all-db1b8c8d87c5.zip",
+      "group": "Tool",
+      "id": "disbles-update-eraser-all",
+      "kind": "depot",
+      "name": "Disbles Update Eraser All",
+      "run": "Disbles Update Eraser All.bat",
+      "sha256": "db1b8c8d87c5b1155685d8aaea7a3ddd384e83d532486bf79f5752e82c279804",
+      "size": 76299085,
+      "url": ""
+    },
+    {
       "file": "hub-driver-mtk-e6a03212db98.zip",
       "group": "Tool",
       "id": "driver-mtk",
@@ -156,7 +167,7 @@
       "url": ""
     }
   ],
-  "sig": "fWurKZj5MG6XyagWpoHjLki6o/brSbvlzUsuYTDdN7FTaKm/NxnqJmcLnJ4aqbOQkpuEMrXiFvogC/H3IEEZqQ==",
+  "sig": "5ygAUlchFpXYvE+IYeCXNyMtG7kqK5bvY/lDcz8iUK3+lTkgrTvUDu8fYCtx5vhAv5V/qnXCH6djTRQ2TQae5w==",
   "v": 1,
-  "ver": 124
+  "ver": 125
 }

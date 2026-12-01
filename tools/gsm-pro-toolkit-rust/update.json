@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-236.exe",
-  "build": 236,
+  "asset": "GsmProToolkit-237.exe",
+  "build": 237,
   "date": "01/12/2026",
-  "note": "",
-  "sha256": "4cc476fade6cac13c67a6ecdf3a308842d7d7dcabc89997af8f82e087da1bce8",
-  "sig": "gLp0rORcrypH4S8gB/zxJLGRNHR7fBGruXVtVVOywP3k60aLMB9EU7sE3UrIuJAIGUoNumintwswYaH+b1lobA==",
-  "size": 7664128,
+  "note": "Mo tool: bang khong con chop sang 'Dang tai' khi tool da co san; vien cua so giu mot mau toi khi tool khac nhay len; mo tool da cai chay o luong nen nen bam tool khac an ngay",
+  "sha256": "39de46dcea844ac05aaa3316462e1840beee4e7e73aadefd725cd909ffd9cf76",
+  "sig": "/OeeH6kql6UqP9tUHGxKZTpnlseD2naD6CPZaTSrNw2sr5VZ12afYdVa2IdIvOw4jUKt2cDy3UFNPL8a6AiAhw==",
+  "size": 7667712,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

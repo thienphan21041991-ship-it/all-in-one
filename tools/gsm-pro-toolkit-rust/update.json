@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-240.exe",
-  "build": 240,
+  "asset": "GsmProToolkit-241.exe",
+  "build": 241,
   "date": "01/12/2026",
-  "note": "Ket noi USB: khi may chu ngat va cua so USB client nhay sang dong 4 (finished), tool tu bam Finish va tat han de may khach nhan lai driver",
-  "sha256": "ed79417ef21dc29bb55ba77a0e1eae9071928e0922498f7a8ea52508f144eb9a",
-  "sig": "lm73xGB5Sth9AS4QWJRO9dd/E0u90rmWeGoGyyzHFCT3w+XB1W+8ZlDvuia5FMBMIhCYm6sllmUXU0p2Fz5w8g==",
-  "size": 7680512,
+  "note": "Menu Công cụ: thêm nút Tắt toàn bộ thông báo (có Bật lại), nằm dưới Tối ưu UAC/Sleep/Time. Sửa mốc kiểm khóa không cập nhật sau khi mở lại tool.",
+  "sha256": "81d1a325e9ba99e87c71f2d73ed2e157f87f6c67ff6c0087eb52765563da361d",
+  "sig": "t9Kt3JZQfFeg9YohlKi8Fu/MolmZ9E1ldZOnyZvZqgya1jg8Rl0ZyDwg6ijKxoQXL8vbeniT4iXOGar7Hr6HqA==",
+  "size": 7686144,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

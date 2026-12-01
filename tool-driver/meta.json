@@ -33,6 +33,12 @@
     {
       "icon": "",
       "icon_sha256": "",
+      "id": "disbles-update-eraser-all",
+      "updated": "2026-12-01"
+    },
+    {
+      "icon": "",
+      "icon_sha256": "",
       "id": "driver-mtk",
       "updated": "2026-11-28"
     },
@@ -151,7 +157,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "319tKbLESCjovIQXZ9rOgeSGEJRUsrsG5/wRxFrWQNXeQTNkhxyp9XgtNHx41kxfOShdpXwa16mDc7MAeTrUBA==",
+  "sig": "pPzUlfngNsCQgQE8KvHlyR5JvovAWTPlDy4WIdYsdBnsKsipkV6m0fiqWTOMseuECpVTUEG30sVGxV0AMkddUA==",
   "v": 1,
-  "ver": 86
+  "ver": 87
 }

@@ -67,12 +67,6 @@
       "updated": "2026-11-24"
     },
     {
-      "icon": "",
-      "icon_sha256": "",
-      "id": "magiccfg-v1-2-1b",
-      "updated": "2026-12-01"
-    },
-    {
       "icon": "mrst-pro-8a9ef92bc0c1.png",
       "icon_sha256": "8a9ef92bc0c1a910b93f4297fc3a46b9f64eb35a1152a7201b3bb44ce4a1e4a2",
       "id": "mrst-pro",
@@ -163,7 +157,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "xTdpFnUxQ/MqfesYdXVlqF8mz0HEVa+x0qJfE6ota8cJpFZiwmvRriec+4ZOHOg9IIHdfxqUyJXbDaZ/mgFpwg==",
+  "sig": "a/tE2spWosFDeKWnBtlX3x+dhMVqIIPM3uNEJ8TB09QhO0FF0EMpvWM9bJVPG/cKXwkW+ypvvCfrkKr9pixiXA==",
   "v": 1,
-  "ver": 88
+  "ver": 89
 }

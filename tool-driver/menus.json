@@ -24,6 +24,11 @@
       "behavior": "install",
       "key": "h:bypass-hello-67caferacer-hello-a12",
       "label": "[Bypass Hello] 67CafeRacer Hello A12+ v3"
+    },
+    {
+      "behavior": "install",
+      "key": "h:disbles-update-eraser-all",
+      "label": "Disbles Update Eraser All"
     }
   ],
   "driver": [
@@ -125,7 +130,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 64,
+  "rev": 65,
   "tools": [
     {
       "key": "a:devmgr",

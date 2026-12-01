@@ -1,5 +1,5 @@
 {
-  "date": "30/11/2026",
+  "date": "01/12/2026",
   "items": [
     {
       "file": "hub-3utools-14aba6172d1b.zip",
@@ -101,6 +101,17 @@
       "url": ""
     },
     {
+      "file": "hub-obit-unlocker-943c5b988def.zip",
+      "group": "Tool",
+      "id": "obit-unlocker",
+      "kind": "depot",
+      "name": "Obit Unlocker",
+      "run": "",
+      "sha256": "943c5b988deffe3369f91065de82090725d0e6fb97951610c7da1b5af3fa41ee",
+      "size": 2158633,
+      "url": ""
+    },
+    {
       "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
       "group": "Tool",
       "id": "room-vngsm-duckdns-org",
@@ -145,7 +156,7 @@
       "url": ""
     }
   ],
-  "sig": "oC/6vaBAQAq31TwIGd0FjyoxZDV4jqua/JJobtwK4NaYSOVpZm9+m4LDUmA+K/7Sga2ku1I5Cyi8FEJsjB3vAQ==",
+  "sig": "PFahK6r5/fq2pla/eeP5B+WCvI4wop83YeXs1nQfTw6RzNskH/GVgtV5lRfDp8td8um5M5Iq5eU9ZpQmYX4HmA==",
   "v": 1,
-  "ver": 122
+  "ver": 123
 }

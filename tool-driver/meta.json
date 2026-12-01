@@ -67,6 +67,12 @@
       "updated": "2026-11-24"
     },
     {
+      "icon": "magiccfg-v1-2-1b-c62589b92d20.png",
+      "icon_sha256": "c62589b92d20d5a4a53607af8eec4cd3fc4c908843f10afb2857131245f5501b",
+      "id": "magiccfg-v1-2-1b",
+      "updated": ""
+    },
+    {
       "icon": "mrst-pro-8a9ef92bc0c1.png",
       "icon_sha256": "8a9ef92bc0c1a910b93f4297fc3a46b9f64eb35a1152a7201b3bb44ce4a1e4a2",
       "id": "mrst-pro",
@@ -157,7 +163,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "a/tE2spWosFDeKWnBtlX3x+dhMVqIIPM3uNEJ8TB09QhO0FF0EMpvWM9bJVPG/cKXwkW+ypvvCfrkKr9pixiXA==",
+  "sig": "5U9PzbmQKYWiU2I315TwrxSPgLa95WmV9q/aVD58Zdg7mqeYitXCC22eez/OyyLa+YAm335VOAsNR8c2LGH2gg==",
   "v": 1,
-  "ver": 89
+  "ver": 90
 }

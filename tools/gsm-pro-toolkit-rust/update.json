@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-241.exe",
-  "build": 241,
+  "asset": "GsmProToolkit-242.exe",
+  "build": 242,
   "date": "01/12/2026",
-  "note": "Menu Công cụ: thêm nút Tắt toàn bộ thông báo (có Bật lại), nằm dưới Tối ưu UAC/Sleep/Time. Sửa mốc kiểm khóa không cập nhật sau khi mở lại tool.",
-  "sha256": "81d1a325e9ba99e87c71f2d73ed2e157f87f6c67ff6c0087eb52765563da361d",
-  "sig": "t9Kt3JZQfFeg9YohlKi8Fu/MolmZ9E1ldZOnyZvZqgya1jg8Rl0ZyDwg6ijKxoQXL8vbeniT4iXOGar7Hr6HqA==",
-  "size": 7686144,
+  "note": "Nút Tắt toàn bộ thông báo: tắt sạch, không chừa mục nào (gồm bảng thông báo, dịch vụ thông báo, cảnh báo khởi động lại của Windows Update, Firefox). Có Bật lại.",
+  "sha256": "a9b59fe99c3f95c7b8adb4927c6f85755b79b7f41eb9831ad584fe7b90e98d3a",
+  "sig": "WaL9rDZXuxlC01Ex1sdmSSkN+vKlr5tGPP3NNIPJ9xB439vfsnMTahG2UDk33H4r9UwJGsnY5TVDCMTGdObX9A==",
+  "size": 7692800,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

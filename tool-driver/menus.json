@@ -125,7 +125,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 61,
+  "rev": 62,
   "tools": [
     {
       "key": "a:devmgr",
@@ -133,7 +133,7 @@
     },
     {
       "key": "a:optimize",
-      "label": "Tối ưu UAC/Sleep/Time/Snap"
+      "label": "Tối ưu UAC/Sleep/Time"
     },
     {
       "key": "a:neat",
@@ -182,6 +182,11 @@
     {
       "key": "a:admin",
       "label": "Quản trị tool"
+    },
+    {
+      "behavior": "install",
+      "key": "h:obit-unlocker",
+      "label": "Obit Unlocker"
     }
   ],
   "usb": {

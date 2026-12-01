@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-242.exe",
-  "build": 242,
+  "asset": "GsmProToolkit-243.exe",
+  "build": 243,
   "date": "01/12/2026",
-  "note": "Nút Tắt toàn bộ thông báo: tắt sạch, không chừa mục nào (gồm bảng thông báo, dịch vụ thông báo, cảnh báo khởi động lại của Windows Update, Firefox). Có Bật lại.",
-  "sha256": "a9b59fe99c3f95c7b8adb4927c6f85755b79b7f41eb9831ad584fe7b90e98d3a",
-  "sig": "WaL9rDZXuxlC01Ex1sdmSSkN+vKlr5tGPP3NNIPJ9xB439vfsnMTahG2UDk33H4r9UwJGsnY5TVDCMTGdObX9A==",
-  "size": 7692800,
+  "note": "Tắt toàn bộ thông báo: thêm chặn Windows Update tự khởi động lại máy (giữ nguyên kiểu cập nhật máy đã đặt sẵn). Bật lại gỡ luôn phần chặn.",
+  "sha256": "d9cd71a9610dd4be258cd3aa2103e915218c49562e623c711a82d4b2d98cba4c",
+  "sig": "Vf7DMRBTKu01qeP57Ia/IM9B8Yt16Nn8igmSx98XhxhLgbSJcuYATnDAxS/BTWIgOEdnMHiGP6YA1LC9tQba2A==",
+  "size": 7693824,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -317,6 +317,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-magiccfg-v1-2-1b-3b04b48872d8.zip",
+      "group": "Tool",
+      "homepage": "",
+      "id": "magiccfg-v1-2-1b",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "MagicCFG_v1.2.1b",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "3b04b48872d8dde57db92745c1f2ee826940dccf496e9cec9c61dc01acb5882f",
+      "size": 30855879,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-mrst-pro-7ee293193259.zip",
       "group": "Tool",
       "homepage": "",
@@ -670,7 +692,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "4h2HWdYpGhnNz1hSlmGuQJtdleRX+VzQdoRQuhaUUClo/DqKCUFWdPWg3Jxr2gRPvA4AxN7ZG79Wdj/7+atD6g==",
+  "sig": "zRKLdMqOAYj+qITz+70neibu/1N6od9ETrtUHVD+xmxjH2U+NqD7+UJZDg1je1NyF1WZH/RZibPY8tuCjIvPFA==",
   "v": 2,
-  "ver": 125
+  "ver": 126
 }

@@ -1,5 +1,5 @@
 {
-  "date": "24/11/2026",
+  "date": "02/12/2026",
   "items": [
     {
       "file": "adb-driver-574c592749a6.zip",
@@ -7,6 +7,13 @@
       "name": "Driver ADB",
       "sha256": "574c592749a6272c91372457152cf368616f7a63694c13aff5440965f0f4881e",
       "size": 2619472
+    },
+    {
+      "file": "apple-usb-driver-fc7c3d6385a3.zip",
+      "id": "apple-usb-driver",
+      "name": "Apple Mobile Device USB Driver",
+      "sha256": "fc7c3d6385a3549d73852953c1a936d60089affac96c9d98ffcc1ff2871062d2",
+      "size": 3656014
     },
     {
       "file": "kirin-driver-b97fe3f02837.zip",
@@ -58,7 +65,7 @@
       "size": 1627
     }
   ],
-  "sig": "nQVc6Nd75mFwPrw8llyn3KsXEdBGoohSgaqXuZaF2UVV3C+a8njRexkiiqNEn30Jt5Sfc16dYMwzgxiSAyeziQ==",
+  "sig": "t9kSenZfs19moPhqae3e9MWxO53Im6yseqj6S1DRfRXCHfQsVKVvhL/b7GXR/0HbxhXT52+ntXFDnRNUcu+t0w==",
   "v": 1,
-  "ver": 3
+  "ver": 4
 }

@@ -137,9 +137,10 @@
     "eft-pro": "w:tool-eft-pro",
     "fix-all-apple": "a:fix-apple-toan-dien",
     "mrst-pro": "w:tool-mrst-pro",
+    "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 70,
+  "rev": 71,
   "tools": [
     {
       "key": "a:devmgr",

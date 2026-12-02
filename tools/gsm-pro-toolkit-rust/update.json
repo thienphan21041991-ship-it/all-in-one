@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-245.exe",
-  "build": 245,
+  "asset": "GsmProToolkit-246.exe",
+  "build": 246,
   "date": "02/12/2026",
-  "note": "",
-  "sha256": "d371c5cc9f2321dd71e843ef97aa021a03bd6c3222c0f519ad42de1a64d2958f",
-  "sig": "6AjQN64C1xys4b2IOsUrHYJQp+rzBhae5My9ak3s5mjoRCU5yw19iIlh6SJ7Q603l7A5qoVdH66JDy6UHcUbuA==",
+  "note": "Nút Apple USB Driver: sửa pnputil dùng /add-driver /install (không dùng /update-driver không tồn tại), log tối giản; tối ưu memory",
+  "sha256": "515841b849ddd041c16c0eaa772001a7178e3685a00c82c91f8bfe72d0c088ff",
+  "sig": "Twy54YT9MinkF/Z6wiozFApbHfD9HDgf7DNh6tSJMX/QfEXYDg4PbqvB+F7C1LQ1R64PsjFSey3R0itZVTSPdA==",
   "size": 7704576,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

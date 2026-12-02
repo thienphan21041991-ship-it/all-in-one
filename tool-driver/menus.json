@@ -7,6 +7,11 @@
     },
     {
       "behavior": "install",
+      "key": "h:pwn-dfu",
+      "label": "PWN DFU"
+    },
+    {
+      "behavior": "install",
       "key": "h:3utools",
       "label": "3utools"
     },
@@ -34,11 +39,6 @@
       "behavior": "install",
       "key": "h:magiccfg-v1-2-1b",
       "label": "MagicCFG_v1.2.1b"
-    },
-    {
-      "behavior": "install",
-      "key": "h:pwn-dfu",
-      "label": "PWN DFU"
     }
   ],
   "driver": [
@@ -145,7 +145,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 72,
+  "rev": 73,
   "tools": [
     {
       "key": "a:devmgr",

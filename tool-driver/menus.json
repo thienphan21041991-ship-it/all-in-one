@@ -91,6 +91,7 @@
     "3utools-setup",
     "apple-ramdisk-tool",
     "bonjour64",
+    "gaster-pwndfu",
     "itunes64",
     "libusb-win32",
     "samsung-small-toolkit",
@@ -135,7 +136,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 66,
+  "rev": 67,
   "tools": [
     {
       "key": "a:devmgr",

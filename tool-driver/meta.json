@@ -31,8 +31,8 @@
       "updated": "2026-11-23"
     },
     {
-      "icon": "",
-      "icon_sha256": "",
+      "icon": "disbles-update-eraser-all-a927d0a06e37.png",
+      "icon_sha256": "a927d0a06e378714848acb35a1dc4e84f5a84f93d16de0ca7f74b62f83d4ac8d",
       "id": "disbles-update-eraser-all",
       "updated": "2026-12-01"
     },
@@ -175,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "1c7UkwguMHBGSGQpGW2vBxcQtdYmZBk/1hnaZ9ijDyRNIwwpU8u2QlQS/hsPXYexw3Za5IKfQ3RTwjK/G3Av4A==",
+  "sig": "eNSNit7gfWxBKnnp7mRgwEHXkN7MVm4EeR2RS4jNy4t+GYvaOmYxmAiEmMlBAIarv76+8+lkFCVGIx3rOyE9HA==",
   "v": 1,
-  "ver": 96
+  "ver": 97
 }

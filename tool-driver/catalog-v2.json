@@ -695,6 +695,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-wdi-simple-13b629f9092d.zip",
+      "group": "Nguyên liệu nút",
+      "homepage": "",
+      "id": "wdi-simple",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "wdi-simple.exe (cài driver libusbK — không cần GUI)",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "13b629f9092d92674073e0884383c51e314191c5d788bd3275e3c0f16e488803",
+      "size": 3200215,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-windows-desktop-runtime-f1286194dcd7.zip",
       "group": "Tool",
       "homepage": "",
@@ -758,7 +780,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "638CpaOUrrEnZohq8xflMv/2z0E+Uxxi0LCmz8cVa56U3QRmXUIyCOE63xRoMoeQCCIdk2vn10kUbtGLYhOy6g==",
+  "sig": "CEuyyjTRhnhzjgwC+0+HY+64wgqUsISZ5jAANTX02uuNKuqGnJXmN9bsPbgcR8hew4ZoNDlSbr+tRa7odnJXHQ==",
   "v": 2,
-  "ver": 130
+  "ver": 131
 }

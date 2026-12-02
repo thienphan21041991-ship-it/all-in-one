@@ -450,6 +450,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-pwn-dfu-4a0713484c6f.zip",
+      "group": "Tool",
+      "homepage": "",
+      "id": "pwn-dfu",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "PWN DFU",
+      "notes": "",
+      "publisher": "",
+      "run": "Chay-bang-thuat-toan.txt",
+      "sha256": "4a0713484c6f29f2a33c838665e50052f656c7c4fefeff7326d098714c9d9784",
+      "size": 342,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
       "group": "Tool",
       "homepage": "",
@@ -780,7 +802,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "CEuyyjTRhnhzjgwC+0+HY+64wgqUsISZ5jAANTX02uuNKuqGnJXmN9bsPbgcR8hew4ZoNDlSbr+tRa7odnJXHQ==",
+  "sig": "ijTnlUN4f2W4IF/hHLuPvNLv7Gf8jpH7DgX6HSJuokXj6phLICqHpglqCZpnJwPMbRwqu/Pz48ZRs0dxR3IdMA==",
   "v": 2,
-  "ver": 131
+  "ver": 132
 }

@@ -61,6 +61,12 @@
       "updated": "2026-11-26"
     },
     {
+      "icon": "ifrpra1n-1-72bcc64ef217.png",
+      "icon_sha256": "72bcc64ef21797cd8aad7e4295a0859b6105c3a033adf84a8f5e622872ba3379",
+      "id": "ifrpra1n-1",
+      "updated": ""
+    },
+    {
       "icon": "libusb-win32-e5749c51d22f.png",
       "icon_sha256": "e5749c51d22f653d828e96de7ac46fbe4dd418a562e898225a3e629693beb069",
       "id": "libusb-win32",
@@ -169,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "zxYYf3ifkIvQcRfa2/EZV/J+HgF6MWvhczDKlnyABY1E59vTiH9ASev7UHcpbQJI9MCIPLiv3g9BpkhjDVView==",
+  "sig": "1c7UkwguMHBGSGQpGW2vBxcQtdYmZBk/1hnaZ9ijDyRNIwwpU8u2QlQS/hsPXYexw3Za5IKfQ3RTwjK/G3Av4A==",
   "v": 1,
-  "ver": 95
+  "ver": 96
 }

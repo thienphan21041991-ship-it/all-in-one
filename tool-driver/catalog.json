@@ -134,6 +134,17 @@
       "url": ""
     },
     {
+      "file": "hub-libusb-gaster-6ff3af553a55.zip",
+      "group": "Nguyên liệu nút",
+      "id": "libusb-gaster",
+      "kind": "depot",
+      "name": "libusb-1.0.dll (đi kèm gaster)",
+      "run": "",
+      "sha256": "6ff3af553a553ed7317064d4f4f2388cf8d2de5c374c708aede66a27db8f0bdd",
+      "size": 99904,
+      "url": ""
+    },
+    {
       "file": "hub-magiccfg-v1-2-1b-3b04b48872d8.zip",
       "group": "Tool",
       "id": "magiccfg-v1-2-1b",
@@ -200,7 +211,7 @@
       "url": ""
     }
   ],
-  "sig": "FZxcik3Eqr5SdoRNclgRUHy4nF4tNb94Dcaf52C6PfOYgdVpLZ4LZ6WigBNCOd1lOAfQnZf8WNoo30cb2YWfRA==",
+  "sig": "AxOhzskNrXYyDEPVqwZm/zI5Lwy7Lid4FcPvOrDkUcqbjfdBI039JbZ1kg+0++RvXxZTZ8rC18jQug5EozFXnQ==",
   "v": 1,
-  "ver": 129
+  "ver": 130
 }

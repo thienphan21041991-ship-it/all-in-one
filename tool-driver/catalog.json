@@ -79,14 +79,14 @@
       "url": ""
     },
     {
-      "file": "hub-eft-pro-1e75dcb50d4a.zip",
+      "file": "hub-eft-pro-7805f15a2ed4.zip",
       "group": "Tool",
       "id": "eft-pro",
       "kind": "depot",
       "name": "EFT Pro",
       "run": "",
-      "sha256": "1e75dcb50d4a65ff2cc17f755a198aa14ef349734e5aa4926a2769fbb5de7166",
-      "size": 91772050,
+      "sha256": "7805f15a2ed461f17ce12593ee862745b8d05f34ee606d7be1e11b7a4e824fc8",
+      "size": 93411038,
       "url": ""
     },
     {
@@ -233,7 +233,7 @@
       "url": ""
     }
   ],
-  "sig": "dcQdI6xKLa+RqS1nnlhGkfbWVb69l0rigMUXtce6BSblCIJwDnjmlD18i4H33ACWqTg2ns4pZVFzDIQdRyYQuw==",
+  "sig": "QNVu60V8VPVbAELgm6sAG+Yz9y9e/BnFLTzZ5KW01jZZUDSL2lbbQkrpbutsBfjaJQjtVigYUrwCLqQGMSK8bg==",
   "v": 1,
-  "ver": 132
+  "ver": 133
 }

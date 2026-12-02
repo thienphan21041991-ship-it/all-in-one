@@ -100,6 +100,7 @@
     "titanservice-bypass-aio",
     "usb-1-9-7",
     "usbdk64",
+    "wdi-simple",
     "windows-desktop-runtime",
     "winrar-x64-7-23"
   ],
@@ -138,7 +139,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 69,
+  "rev": 70,
   "tools": [
     {
       "key": "a:devmgr",

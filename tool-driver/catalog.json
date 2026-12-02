@@ -112,6 +112,17 @@
       "url": ""
     },
     {
+      "file": "hub-ifrpra1n-1-e76044bea7ac.zip",
+      "group": "Tool",
+      "id": "ifrpra1n-1",
+      "kind": "depot",
+      "name": "ifrpRa1n_1",
+      "run": "ifrpRa1n_1.4.exe",
+      "sha256": "e76044bea7ac20ff3cf947d4cb2f66cfdf8e84d96c622f3af3c77d8a9746d60c",
+      "size": 59596850,
+      "url": ""
+    },
+    {
       "file": "hub-itunes64-6fd29d29f173.zip",
       "group": "Nguyên liệu nút",
       "id": "itunes64",
@@ -233,7 +244,7 @@
       "url": ""
     }
   ],
-  "sig": "y+iqEVUXfpRydBHh/zcy+u83FAPMEzjGmAiyO8NL4twrQcbxYRvlNIF5o6UhhfaoAPAyfNzNf9srmCLjnbw5EQ==",
+  "sig": "m6D7oZZl0rPXKf2Z5RmvtxI6t7EMx2FKlnp48GUTcIfGcE9U/A0i+LjUVg2n85L2etY2KmMj6Mj4HNSbyxEt/A==",
   "v": 1,
-  "ver": 134
+  "ver": 135
 }

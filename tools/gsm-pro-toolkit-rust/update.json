@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-249.exe",
-  "build": 249,
+  "asset": "GsmProToolkit-250.exe",
+  "build": 250,
   "date": "02/12/2026",
-  "note": "Apple USB Driver: tat het output pnputil, chi con 2 dong (mo dau + ket qua)",
-  "sha256": "8d1765763224851916d1aa8a43826c6f6c2a2568e8cbc0f408d2044d5a573ec5",
-  "sig": "bLj94Lk/ATRAkpFofo1YkUVxUUtUhPysQRH9Pptx92sBwQmTrAiZlLAXi5DgV2SmDaezbaw9d7hU5XfgQOYuBQ==",
-  "size": 7705088,
+  "note": "",
+  "sha256": "3581ef06f7a82b9c7869cfb31e4fe198ffed3c9f6b19970cfd3bf2f0e0f3cb4e",
+  "sig": "VC3X394pH3sp2S56NhEPoAIogRbH2v54kvBOhtFCSXLkbw43B87iq7hdOIP1TBOU6eqD3bQ754JUHuhOltX8dQ==",
+  "size": 7705600,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

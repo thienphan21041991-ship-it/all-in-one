@@ -46,7 +46,7 @@
       "icon": "eft-pro-b7d55843b2ee.png",
       "icon_sha256": "b7d55843b2ee10176deb6c3d5e9b44968b1539a993a01bb932008cfd510c0f29",
       "id": "eft-pro",
-      "updated": "2026-12-02"
+      "updated": "2026-11-22"
     },
     {
       "icon": "fix-all-apple-f8276ce8756b.png",
@@ -169,7 +169,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "RPXKtAsEvRwlsoMYTPQOemv9/P+b3Toa6P/xW1ymJ/syvj5So81isAmmKbBARwkHt25bD3zdWmKuXdh/vcKMPw==",
+  "sig": "GtKqhF914iLW9fxgpj5YjDt4i6zdEGDO0Xn8eOchftyrPLE9LbI+vLFTMITmQuj/vGxneBNSIpDnbZvnQuokKQ==",
   "v": 1,
-  "ver": 92
+  "ver": 93
 }

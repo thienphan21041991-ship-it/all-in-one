@@ -302,14 +302,14 @@
       "kind": "depot",
       "min_app": "",
       "mirror_urls": [],
-      "name": "ifrpRa1n_1",
+      "name": "ifrpRa1n (jailbreak)",
       "notes": "",
       "publisher": "",
       "run": "ifrpRa1n_1.4.exe",
       "sha256": "e76044bea7ac20ff3cf947d4cb2f66cfdf8e84d96c622f3af3c77d8a9746d60c",
       "size": 59596850,
       "url": "",
-      "version": ""
+      "version": "v1.4"
     },
     {
       "author": "",
@@ -824,7 +824,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "80E/ItzYy23Mr16D17k0cUibF7ILhwQ4b2f5hVKqZvvb7i5zNe59/qnWw784OgVjKjVBeUXcNSuTtJPfRL26tQ==",
+  "sig": "xWEOmxLhRkfLuSmDI5i/DuUFpNgH1tBJ8SZpg/0eTvRJ/AsZ3+cCLgtevd3sVt/gCcWXOASgoP7PtXtoC/Dg8g==",
   "v": 2,
-  "ver": 135
+  "ver": 136
 }

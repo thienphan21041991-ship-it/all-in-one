@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-247.exe",
-  "build": 247,
+  "asset": "GsmProToolkit-248.exe",
+  "build": 248,
   "date": "02/12/2026",
-  "note": "Sua race condition Defender vs download: cho di cac viec tai (hub+depot) cho den khi script them loai tru Defender chay xong, tranh loi os error 2 tep tam bi cach ly",
-  "sha256": "49dfb789e8ed43edc4512108103979c6afb5a5e40e9f191010baee94b2498bcd",
-  "sig": "Q7YM2RYR8tPq9pT652lbGTP15JeDYouOm0IEgft8gUUTH0zUdSqiB8fr0L/BZhFvzB7tlzNC5m9GIvdDBBMrKQ==",
+  "note": "PWN DFU: bo lazy wdisimple (tai truoc roi chay), them Disable+Enable PnPDevice + retry x4 sau khi cai driver. Apple USB Driver: gop dong 'installed on device' thanh 1 dong tong ket",
+  "sha256": "b5770e157326ae9d1d9143f8b69cabfd30ff4135cd9c2f678be25f6cfeb1003c",
+  "sig": "89/k6lBygvothQj+upKhl/yakYqjzXbrUOVtQL+DBgkw5felMlBIkMXegv4V1QojOzuKF3JErirzTG6KAlcG7A==",
   "size": 7705088,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

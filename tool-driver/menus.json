@@ -80,6 +80,10 @@
     {
       "key": "a:driver-all",
       "label": "Cài tất cả"
+    },
+    {
+      "key": "b:apple-usb",
+      "label": "Apple Mobile Device USB Driver"
     }
   ],
   "dyn": true,
@@ -145,7 +149,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 73,
+  "rev": 74,
   "tools": [
     {
       "key": "a:devmgr",

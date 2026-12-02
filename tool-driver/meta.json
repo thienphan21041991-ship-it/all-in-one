@@ -85,6 +85,12 @@
       "updated": ""
     },
     {
+      "icon": "",
+      "icon_sha256": "",
+      "id": "pwn-dfu",
+      "updated": "2026-12-02"
+    },
+    {
       "icon": "room-vngsm-duckdns-org-3ceecebb5e79.png",
       "icon_sha256": "3ceecebb5e79702df4cd2c4bf4cd2c02b0434a82e4f884c887820130a0ad80c7",
       "id": "room-vngsm-duckdns-org",
@@ -163,7 +169,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "5U9PzbmQKYWiU2I315TwrxSPgLa95WmV9q/aVD58Zdg7mqeYitXCC22eez/OyyLa+YAm335VOAsNR8c2LGH2gg==",
+  "sig": "tMxugLjbb1ScihzY6gDUdTNuixAZTiBLrQHs7CADdWqJw0l5ajMUutI6ejyoJj/WEEjGDNlTe1w1oIMwynxM1w==",
   "v": 1,
-  "ver": 90
+  "ver": 91
 }

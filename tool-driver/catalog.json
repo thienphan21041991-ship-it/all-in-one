@@ -200,6 +200,17 @@
       "url": ""
     },
     {
+      "file": "hub-wdi-simple-13b629f9092d.zip",
+      "group": "Nguyên liệu nút",
+      "id": "wdi-simple",
+      "kind": "depot",
+      "name": "wdi-simple.exe (cài driver libusbK — không cần GUI)",
+      "run": "",
+      "sha256": "13b629f9092d92674073e0884383c51e314191c5d788bd3275e3c0f16e488803",
+      "size": 3200215,
+      "url": ""
+    },
+    {
       "file": "hub-winrar-x64-7-23-9fedd584247d.zip",
       "group": "Tool",
       "id": "winrar-x64-7-23",
@@ -211,7 +222,7 @@
       "url": ""
     }
   ],
-  "sig": "AxOhzskNrXYyDEPVqwZm/zI5Lwy7Lid4FcPvOrDkUcqbjfdBI039JbZ1kg+0++RvXxZTZ8rC18jQug5EozFXnQ==",
+  "sig": "y8QXfhq+HP8ctsIQCBq3a2zjxOT58cEHRzMho2TcOvkzULX2MZfxXeWk6HsC6Tc9NyKUP2Wdvuldt04bDrb6Kw==",
   "v": 1,
-  "ver": 130
+  "ver": 131
 }

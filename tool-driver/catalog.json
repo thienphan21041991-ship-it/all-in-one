@@ -123,6 +123,17 @@
       "url": ""
     },
     {
+      "file": "hub-libcrypto-gaster-e783e7875dd9.zip",
+      "group": "Nguyên liệu nút",
+      "id": "libcrypto-gaster",
+      "kind": "depot",
+      "name": "libcrypto-1_1-x64.dll (đi kèm gaster)",
+      "run": "",
+      "sha256": "e783e7875dd99675a7aa842bfd1dbc5e4571fa3a65576d2bdc606231fcdd1cbc",
+      "size": 1319527,
+      "url": ""
+    },
+    {
       "file": "hub-magiccfg-v1-2-1b-3b04b48872d8.zip",
       "group": "Tool",
       "id": "magiccfg-v1-2-1b",
@@ -189,7 +200,7 @@
       "url": ""
     }
   ],
-  "sig": "worsYqcU84f/XE6sU5daoqg4NEZ66M+W5fv4PoQJOZ1QVrD5zOEznrnxmvRtqogQeUKwCkSz6pKJvu2ZIQ9mTw==",
+  "sig": "FZxcik3Eqr5SdoRNclgRUHy4nF4tNb94Dcaf52C6PfOYgdVpLZ4LZ6WigBNCOd1lOAfQnZf8WNoo30cb2YWfRA==",
   "v": 1,
-  "ver": 128
+  "ver": 129
 }

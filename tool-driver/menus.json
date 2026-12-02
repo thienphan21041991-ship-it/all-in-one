@@ -93,6 +93,7 @@
     "bonjour64",
     "gaster-pwndfu",
     "itunes64",
+    "libcrypto-gaster",
     "libusb-win32",
     "samsung-small-toolkit",
     "titanservice-bypass-aio",
@@ -136,7 +137,7 @@
     "mrst-pro": "w:tool-mrst-pro",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 67,
+  "rev": 68,
   "tools": [
     {
       "key": "a:devmgr",

@@ -43,7 +43,7 @@
     {
       "behavior": "install",
       "key": "h:ifrpra1n-1",
-      "label": "ifrpRa1n_1"
+      "label": "ifrpRa1n (jailbreak)"
     }
   ],
   "driver": [
@@ -154,7 +154,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 76,
+  "rev": 77,
   "tools": [
     {
       "key": "a:devmgr",

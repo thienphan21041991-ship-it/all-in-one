@@ -167,6 +167,17 @@
       "url": ""
     },
     {
+      "file": "hub-pwn-dfu-4a0713484c6f.zip",
+      "group": "Tool",
+      "id": "pwn-dfu",
+      "kind": "depot",
+      "name": "PWN DFU",
+      "run": "Chay-bang-thuat-toan.txt",
+      "sha256": "4a0713484c6f29f2a33c838665e50052f656c7c4fefeff7326d098714c9d9784",
+      "size": 342,
+      "url": ""
+    },
+    {
       "file": "hub-room-vngsm-duckdns-org-4513b7ba6875.zip",
       "group": "Tool",
       "id": "room-vngsm-duckdns-org",
@@ -222,7 +233,7 @@
       "url": ""
     }
   ],
-  "sig": "y8QXfhq+HP8ctsIQCBq3a2zjxOT58cEHRzMho2TcOvkzULX2MZfxXeWk6HsC6Tc9NyKUP2Wdvuldt04bDrb6Kw==",
+  "sig": "dcQdI6xKLa+RqS1nnlhGkfbWVb69l0rigMUXtce6BSblCIJwDnjmlD18i4H33ACWqTg2ns4pZVFzDIQdRyYQuw==",
   "v": 1,
-  "ver": 131
+  "ver": 132
 }

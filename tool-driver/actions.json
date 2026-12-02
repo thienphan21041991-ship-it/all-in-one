@@ -252,7 +252,7 @@
         {
           "action": "",
           "kind": "hub",
-          "op": "open",
+          "op": "ensure",
           "optional": false,
           "run": "",
           "tool": "eft-pro"
@@ -304,7 +304,7 @@
       ]
     }
   ],
-  "rev": 16,
-  "sig": "a7wFkLsiPPWER7TOEiF15OWPSpLvQXqVF0PKNIp9bBb0U9r6aY0rfMvEiZIkfXVaXEU3DdPGvnz3TwMFIAtTCg==",
+  "rev": 17,
+  "sig": "dDCE2ivY62JnYYIaeXhGLLgcaxeZTxYMHcPAdSuJBMNSovAx8l37kQ7w5ev73uER3hJBp8m9AHIF/LGEYqPjDw==",
   "v": 1
 }

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-246.exe",
-  "build": 246,
+  "asset": "GsmProToolkit-247.exe",
+  "build": 247,
   "date": "02/12/2026",
-  "note": "Nút Apple USB Driver: sửa pnputil dùng /add-driver /install (không dùng /update-driver không tồn tại), log tối giản; tối ưu memory",
-  "sha256": "515841b849ddd041c16c0eaa772001a7178e3685a00c82c91f8bfe72d0c088ff",
-  "sig": "Twy54YT9MinkF/Z6wiozFApbHfD9HDgf7DNh6tSJMX/QfEXYDg4PbqvB+F7C1LQ1R64PsjFSey3R0itZVTSPdA==",
-  "size": 7704576,
+  "note": "Sua race condition Defender vs download: cho di cac viec tai (hub+depot) cho den khi script them loai tru Defender chay xong, tranh loi os error 2 tep tam bi cach ly",
+  "sha256": "49dfb789e8ed43edc4512108103979c6afb5a5e40e9f191010baee94b2498bcd",
+  "sig": "Q7YM2RYR8tPq9pT652lbGTP15JeDYouOm0IEgft8gUUTH0zUdSqiB8fr0L/BZhFvzB7tlzNC5m9GIvdDBBMrKQ==",
+  "size": 7705088,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

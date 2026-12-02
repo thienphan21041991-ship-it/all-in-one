@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-250.exe",
-  "build": 250,
+  "asset": "GsmProToolkit-251.exe",
+  "build": 251,
   "date": "02/12/2026",
   "note": "",
-  "sha256": "3581ef06f7a82b9c7869cfb31e4fe198ffed3c9f6b19970cfd3bf2f0e0f3cb4e",
-  "sig": "VC3X394pH3sp2S56NhEPoAIogRbH2v54kvBOhtFCSXLkbw43B87iq7hdOIP1TBOU6eqD3bQ754JUHuhOltX8dQ==",
-  "size": 7705600,
+  "sha256": "418b9cbc7a31f40b291f99349504cec0939517951e09a023e35ef5f129136721",
+  "sig": "PinAssV3K9+DqYMEpPwK/z5gQIG1Pt9gRqrjDC0t5p1VDCyMW/qArpno+IvevU+Ctre+j540y/QgcDCqvyH1Og==",
+  "size": 7706624,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

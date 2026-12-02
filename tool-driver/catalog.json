@@ -1,5 +1,5 @@
 {
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "items": [
     {
       "file": "hub-3utools-14aba6172d1b.zip",
@@ -101,6 +101,17 @@
       "url": ""
     },
     {
+      "file": "hub-gaster-pwndfu-b116c147e758.zip",
+      "group": "Nguyên liệu nút",
+      "id": "gaster-pwndfu",
+      "kind": "depot",
+      "name": "gaster checkm8 exploit (gaster.exe)",
+      "run": "",
+      "sha256": "b116c147e758413b0b6774660c630e49e1dc1aa73ad2d8e25e296dd2acd88bca",
+      "size": 186330,
+      "url": ""
+    },
+    {
       "file": "hub-itunes64-6fd29d29f173.zip",
       "group": "Nguyên liệu nút",
       "id": "itunes64",
@@ -178,7 +189,7 @@
       "url": ""
     }
   ],
-  "sig": "McZ/94i8vlhvfMSvzE0Swy84onefBA7bF/71cX+wmU9vhNjH1PHbCtorqUqNcH8iQBWJa/A+xwO1rVObrJxtXQ==",
+  "sig": "worsYqcU84f/XE6sU5daoqg4NEZ66M+W5fv4PoQJOZ1QVrD5zOEznrnxmvRtqogQeUKwCkSz6pKJvu2ZIQ9mTw==",
   "v": 1,
-  "ver": 127
+  "ver": 128
 }

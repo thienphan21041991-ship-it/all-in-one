@@ -317,6 +317,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-libcrypto-gaster-e783e7875dd9.zip",
+      "group": "Nguyên liệu nút",
+      "homepage": "",
+      "id": "libcrypto-gaster",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "libcrypto-1_1-x64.dll (đi kèm gaster)",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "e783e7875dd99675a7aa842bfd1dbc5e4571fa3a65576d2bdc606231fcdd1cbc",
+      "size": 1319527,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-libusb-win32-ded3513d7d39.zip",
       "group": "Tool",
       "homepage": "",
@@ -714,7 +736,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "8u9Vxi7Y4TUN1EbkDuQrNl6fa8Rmw2VHcf38EQLo5LtTXa76TlZ1/2JQJqOcwDaI+pEjO+bHeGW73MVPodWaDw==",
+  "sig": "c7Xj9TORQ9GAHtvhxPpiJhaIp9rgi8noMCOPCq0huf7mD/XwED2NwwEIDu/NwRSG4W0KnUwB0+mheyUH3b4aRw==",
   "v": 2,
-  "ver": 128
+  "ver": 129
 }

@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-248.exe",
-  "build": 248,
+  "asset": "GsmProToolkit-249.exe",
+  "build": 249,
   "date": "02/12/2026",
-  "note": "PWN DFU: bo lazy wdisimple (tai truoc roi chay), them Disable+Enable PnPDevice + retry x4 sau khi cai driver. Apple USB Driver: gop dong 'installed on device' thanh 1 dong tong ket",
-  "sha256": "b5770e157326ae9d1d9143f8b69cabfd30ff4135cd9c2f678be25f6cfeb1003c",
-  "sig": "89/k6lBygvothQj+upKhl/yakYqjzXbrUOVtQL+DBgkw5felMlBIkMXegv4V1QojOzuKF3JErirzTG6KAlcG7A==",
+  "note": "Apple USB Driver: tat het output pnputil, chi con 2 dong (mo dau + ket qua)",
+  "sha256": "8d1765763224851916d1aa8a43826c6f6c2a2568e8cbc0f408d2044d5a573ec5",
+  "sig": "bLj94Lk/ATRAkpFofo1YkUVxUUtUhPysQRH9Pptx92sBwQmTrAiZlLAXi5DgV2SmDaezbaw9d7hU5XfgQOYuBQ==",
   "size": 7705088,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

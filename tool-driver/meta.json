@@ -61,12 +61,6 @@
       "updated": "2026-11-26"
     },
     {
-      "icon": "",
-      "icon_sha256": "",
-      "id": "ifrpra1n-1",
-      "updated": "2026-12-02"
-    },
-    {
       "icon": "libusb-win32-e5749c51d22f.png",
       "icon_sha256": "e5749c51d22f653d828e96de7ac46fbe4dd418a562e898225a3e629693beb069",
       "id": "libusb-win32",
@@ -175,7 +169,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "tf0N4XCo6FvSQ4HImhpZJgKJvu7F6MGxeeJZn0llqYDBTrlbVNGKH8i75xfkxbZPTlYY2GNbuxC+5Qipt2t41Q==",
+  "sig": "zxYYf3ifkIvQcRfa2/EZV/J+HgF6MWvhczDKlnyABY1E59vTiH9ASev7UHcpbQJI9MCIPLiv3g9BpkhjDVView==",
   "v": 1,
-  "ver": 94
+  "ver": 95
 }

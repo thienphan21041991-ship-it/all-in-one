@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-244.exe",
-  "build": 244,
-  "date": "01/12/2026",
-  "note": "Them tool: chon thu muc xong chon luon tep chay chinh (.exe .msi .bat .cmd .ps1 .vbs...); nut nam ngay duoi o; mo duoc .msi/.ps1/.vbs; Cap nhat phien ban co o tep chay chinh; het vach trang o o bi tat",
-  "sha256": "efac872b2a607c02f5aa4c8d852c8e5af264276c8ea02f04346d69d14fcf0500",
-  "sig": "HXqRRP6qvvJwZBHd6AAYgWC22ayF+51A3yanjVDvKDChKa0TpAzihU/d0dljEpkyWsUHAS8PN/Hwv2waauOMVg==",
-  "size": 7697920,
+  "asset": "GsmProToolkit-245.exe",
+  "build": 245,
+  "date": "02/12/2026",
+  "note": "",
+  "sha256": "d371c5cc9f2321dd71e843ef97aa021a03bd6c3222c0f519ad42de1a64d2958f",
+  "sig": "6AjQN64C1xys4b2IOsUrHYJQp+rzBhae5My9ak3s5mjoRCU5yw19iIlh6SJ7Q603l7A5qoVdH66JDy6UHcUbuA==",
+  "size": 7704576,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

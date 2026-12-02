@@ -91,8 +91,8 @@
       "updated": ""
     },
     {
-      "icon": "pwn-dfu-01fb388f61d7.png",
-      "icon_sha256": "01fb388f61d70871612177ff10acb9829d58c50adb8cf0a0b3463d4b2fef1800",
+      "icon": "pwn-dfu-58c23ef547ff.png",
+      "icon_sha256": "58c23ef547ff89a3757cf378ab51dd21640f195ab7ab6dc2195ee2a9e2ac9d0c",
       "id": "pwn-dfu",
       "updated": "2026-12-02"
     },
@@ -175,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "r6dr7vfPIJG4tBAe69+QIS3kHZoLtqAWimb69fIaQF6RbG39K4D0zLt2mWOk/dZ+1Oa3D8HJw7sfKwvWWlk0Ag==",
+  "sig": "tfKChZ9UqA1kkCCGUkrJdA9KoaXU1Z50bZCmrMnOY1OmE7TEyd90hje2wPP47KvBXfKsbFh2pgEk1avmE84nMg==",
   "v": 1,
-  "ver": 98
+  "ver": 99
 }

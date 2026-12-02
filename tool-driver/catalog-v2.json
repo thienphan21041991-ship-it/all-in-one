@@ -339,6 +339,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-libusb-gaster-6ff3af553a55.zip",
+      "group": "Nguyên liệu nút",
+      "homepage": "",
+      "id": "libusb-gaster",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "libusb-1.0.dll (đi kèm gaster)",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "6ff3af553a553ed7317064d4f4f2388cf8d2de5c374c708aede66a27db8f0bdd",
+      "size": 99904,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-libusb-win32-ded3513d7d39.zip",
       "group": "Tool",
       "homepage": "",
@@ -736,7 +758,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "c7Xj9TORQ9GAHtvhxPpiJhaIp9rgi8noMCOPCq0huf7mD/XwED2NwwEIDu/NwRSG4W0KnUwB0+mheyUH3b4aRw==",
+  "sig": "638CpaOUrrEnZohq8xflMv/2z0E+Uxxi0LCmz8cVa56U3QRmXUIyCOE63xRoMoeQCCIdk2vn10kUbtGLYhOy6g==",
   "v": 2,
-  "ver": 129
+  "ver": 130
 }

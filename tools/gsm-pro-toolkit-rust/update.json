@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-259.exe",
-  "build": 259,
+  "asset": "GsmProToolkit-260.exe",
+  "build": 260,
   "date": "03/12/2026",
-  "note": "Bản 259 — cỡ cửa sổ nhỏ nhất 1075x640: 6 nút Kho tool vẫn nằm một hàng (không xuống hàng, không cắt nút)",
-  "sha256": "203abb2df1de2b2d7a04b82fb7f180388b03c6ffd258d3ea08be3b0052424f05",
-  "sig": "Ajh2ZJ4YE/1+GEvwGbzW+rBpWXm5xDsF1WmbdHZx0E20pn0/EUOQxs9Xsp1EW6V816/Nzl3/xc4uOqsyZy/cYw==",
+  "note": "Bản 260 — nút điền tài khoản dùng ★ canh giữa nút (do * nằm cao trong ô chữ nên trước bị lệch)",
+  "sha256": "c36fc5345063b7adf16782d1b9df83513966bd744d933261d4c09b0670976abe",
+  "sig": "6OicEIkOtBTvrFPf0EBWUmzWnYbbXvKx6oi1FsSRo5uy7g6wdhVEt9ZDzKFWZ4LustsITkVcvspEskp4Qbd2Jg==",
   "size": 7710720,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

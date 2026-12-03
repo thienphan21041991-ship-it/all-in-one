@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-260.exe",
-  "build": 260,
+  "asset": "GsmProToolkit-261.exe",
+  "build": 261,
   "date": "03/12/2026",
-  "note": "Bản 260 — nút điền tài khoản dùng ★ canh giữa nút (do * nằm cao trong ô chữ nên trước bị lệch)",
-  "sha256": "c36fc5345063b7adf16782d1b9df83513966bd744d933261d4c09b0670976abe",
-  "sig": "6OicEIkOtBTvrFPf0EBWUmzWnYbbXvKx6oi1FsSRo5uy7g6wdhVEt9ZDzKFWZ4LustsITkVcvspEskp4Qbd2Jg==",
-  "size": 7710720,
+  "note": "Bản 261 — nut Check gon (thay 'Kiem tra cap nhat'), nut Mo la nut chinh xanh va rong hon; bo hop xac nhan khi tai tool",
+  "sha256": "bf6dc71559240a1ba74eb73eaa7d4f08bad6733694bbd1c3a6b134eeabf55a74",
+  "sig": "aEc/aA1aAA09g29x1PtoHg991qr81SWEH5K1Mj202fSSMoULRLbn+ufHQ8mhzgh9c/5WoXVoeY+mLiR78kHrbA==",
+  "size": 7710208,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

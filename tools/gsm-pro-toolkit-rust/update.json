@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-258.exe",
-  "build": 258,
+  "asset": "GsmProToolkit-259.exe",
+  "build": 259,
   "date": "03/12/2026",
-  "note": "Bản 258 — sửa bố cục: hàng nút tự xuống dòng (không cắt nút), bảng tool co cột khi khung hẹp (không cắt cột 'Tren may'), cửa sổ không mở nhỏ hơn cỡ tối thiểu",
-  "sha256": "01f766c3cd1b8a0948b23cbbb41d94314a447426c7f8427a16084f9d94c34a2a",
-  "sig": "f2s5V7mpSaSy8YrnkUiHwPq8/uwBxspAH8qjA+iJf/RjjfzmDRx1hLGPs8PS05SFLAMZQ3bjMhd2BL5wZqHYCQ==",
+  "note": "Bản 259 — cỡ cửa sổ nhỏ nhất 1075x640: 6 nút Kho tool vẫn nằm một hàng (không xuống hàng, không cắt nút)",
+  "sha256": "203abb2df1de2b2d7a04b82fb7f180388b03c6ffd258d3ea08be3b0052424f05",
+  "sig": "Ajh2ZJ4YE/1+GEvwGbzW+rBpWXm5xDsF1WmbdHZx0E20pn0/EUOQxs9Xsp1EW6V816/Nzl3/xc4uOqsyZy/cYw==",
   "size": 7710720,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

@@ -658,6 +658,8 @@
       "id": "tsm-pro-edition",
       "install_path": "C:\\Program Files (x86)\\TSM-PRO Edition\\TSM-PRO-Edition.exe",
       "kind": "depot",
+      "login_pass": "bebo08112022",
+      "login_user": "thienphan21041991@gmail.com",
       "min_app": "",
       "mirror_urls": [],
       "name": "TSM Pro Edition",
@@ -827,7 +829,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "l3pvVBLYtBw0v7Czl0aC+Mk1eHdc0OUcsV4WVi9nLdbo1n/3hrZGjXyJvTweNrB5u5Dst5dIu4KCZCbqk05RAg==",
+  "sig": "HMLDTbQPFWcsq4VSrXIb+eNeDyLcPTRy15dEg4CMV1MWQSJ1I4Majs7BDUMH2+WnodA7g6uHK72/Y4+ht0mk8g==",
   "v": 2,
-  "ver": 145
+  "ver": 146
 }

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-271.exe",
-  "build": 271,
+  "asset": "GsmProToolkit-272.exe",
+  "build": 272,
   "date": "03/12/2026",
-  "note": "Bản 271 — Patch Volte: thanh % theo byte chép thật, log gọn",
-  "sha256": "79ab4d72d8cc958768c0fb963cdb8a5e2526c705aa590cb71bfdd41bf5e4d7ba",
-  "sig": "qg5UW2gA8HbKAkIDKRE2/f1oZ/eJV7Clq7HqqgyXJ+ITATXT5zrHFY7BzHi9iPWSen1zROVxCzPJWagNvhpBNQ==",
-  "size": 7771648,
+  "note": "Bản 272 — sửa dòng ghi chú trạng thái bị cắt cụt; menu Patch Volte ghi gọn (vendor/super)",
+  "sha256": "02811607f41c32323caaa70edfda4b48955b58fc77fd9d5e2215000262e0394f",
+  "sig": "zFywwjMB1HdZdTtuLtVaReyOXktpF6MMWBht7KqtgKIjrHzmJiEdkKWkJftSzKsV+SzjVc/NJsDzp4OqOqHnSA==",
+  "size": 7772160,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

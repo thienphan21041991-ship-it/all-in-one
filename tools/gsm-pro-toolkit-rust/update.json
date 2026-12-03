@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-272.exe",
-  "build": 272,
+  "asset": "GsmProToolkit-273.exe",
+  "build": 273,
   "date": "03/12/2026",
-  "note": "Bản 272 — sửa dòng ghi chú trạng thái bị cắt cụt; menu Patch Volte ghi gọn (vendor/super)",
-  "sha256": "02811607f41c32323caaa70edfda4b48955b58fc77fd9d5e2215000262e0394f",
-  "sig": "zFywwjMB1HdZdTtuLtVaReyOXktpF6MMWBht7KqtgKIjrHzmJiEdkKWkJftSzKsV+SzjVc/NJsDzp4OqOqHnSA==",
+  "note": "Bản 273 — Patch Volte: thêm 8 prop học từ TQC (2 slot IMS, vilte, carrier_allow, net.lte.ims.*)",
+  "sha256": "3d67dd42104b3c57ab3defc64afdc1460b5e4eaf7e2975f538084914af422e2b",
+  "sig": "VZgl+8MwjuDhM4DyaR0Cf9V4u3n6UoG4Tq+y4VRh8IynD0k5lF0EPWrtvnNpMeupTOxF4e7ypibYNxrwPLAzUw==",
   "size": 7772160,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

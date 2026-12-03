@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-275.exe",
-  "build": 275,
+  "asset": "GsmProToolkit-276.exe",
+  "build": 276,
   "date": "03/12/2026",
-  "note": "Bản 275 — Patch Volte: A12 trở xuống vá cả vendor lẫn super; chỉ chặn EROFS và A13+",
-  "sha256": "64b359da623dabf6524c59e3c71edaded663685e971e45a506c95b8d12eed136",
-  "sig": "mq5HH2IDjNjiSYRhiNqlzu/8I/pNiWKtiFI9ZzbmzrXI2hwE70sBil7UgWSoZKIemKX9vJVj4SqsAzaSZYeRIA==",
+  "note": "Bản 276 — Flash Samsung sửa theo Odin 3.14.4 (payload 0x66/3, PIT 0x65/0-2-3); read info + vào Download sửa theo SamFwTool",
+  "sha256": "9dc778d89fbeb7957c836ac21f83eb1d95e385963b88f0bfadcb416c3ae43999",
+  "sig": "H+TCCmNiDXKt92osKHLIKmHDNE7pxIRaO5m2f7mWWVNsWVMR41LJaPhAMqVCvyce75+Y0zBtfzFdWjcT1sLOGw==",
   "size": 7773696,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

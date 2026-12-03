@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-256.exe",
-  "build": 256,
+  "asset": "GsmProToolkit-257.exe",
+  "build": 257,
   "date": "03/12/2026",
-  "note": "Bản 256 — biểu tượng sao (điền tài khoản) to và sáng hơn; cửa sổ mở đúng cỡ nhỏ nhất (1000x640) trên mọi màn hình, sửa nhãn Android bị cắt",
-  "sha256": "6fc38d0b85740818788ea22b7d17f0002c78e14bbc88e636301f53e8f6575394",
-  "sig": "ccNG3M4Ckq1E9I6ul3DIwGachp8bqyxoTYtwV9IY0XBzy7vePgk4WHucre8iiL1VyjH+LTQv4tS7uKyjzLlRqQ==",
+  "note": "Bản 257 — căn giữa biểu tượng sao trong nút điền tài khoản (trước bị lệch lên)",
+  "sha256": "d7e5734b12f8e1c71f14a1d9f72a760fd2c5ac6d61e554a3c924f2c6936c7967",
+  "sig": "JVO4KF4iRSR6fqRQnLVL9G0GjFP52BVc1ifRlLBNP8kV8gBdP4s4QrtAdBKk3G+FbdhPvTM9zPzoE9x2TNFQrw==",
   "size": 7710208,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

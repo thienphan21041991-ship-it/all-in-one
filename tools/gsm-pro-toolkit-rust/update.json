@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-265.exe",
-  "build": 265,
+  "asset": "GsmProToolkit-266.exe",
+  "build": 266,
   "date": "03/12/2026",
-  "note": "Bản 265 — Apple: nhan PWNED DFU dung (serial PWND), thuat toan ep driver Apple 6.0.9999.69, nut Reboot / Enter-Exit recovery",
-  "sha256": "4d5dcb78f1a0293adc34dedf2f025bd88649689b3746cf237d2d1454e96d8e41",
-  "sig": "mMLw5cKkHaBwCprz7IHo6B4VSCVQQtPTcjhHK0aUcESElB7z98v6zyV4k5Bj2Ic3H/hHt3Vk1+5xZNud2GNQEQ==",
-  "size": 7715840,
+  "note": "Bản 266 — thuật toán toàn phần: pwn-dfu-gaster + apple-driver-reset không cần nguyên liệu, nhãn mới trong tool",
+  "sha256": "19d2fc1ef5d3a767b12ffbb0f8a64973bca900dd077bf1f678bf9f9acb951201",
+  "sig": "DMZt8ic9DqzoauP2er8nPXpFT10XBcbO+vCSj/yszGdjDBN/9NA5oWe/ndBIPO7BJfn7Sip1s2fU1Bn+kwYp4g==",
+  "size": 7716352,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

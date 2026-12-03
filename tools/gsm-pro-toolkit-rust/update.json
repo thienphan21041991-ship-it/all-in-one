@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-273.exe",
-  "build": 273,
+  "asset": "GsmProToolkit-274.exe",
+  "build": 274,
   "date": "03/12/2026",
-  "note": "Bản 273 — Patch Volte: thêm 8 prop học từ TQC (2 slot IMS, vilte, carrier_allow, net.lte.ims.*)",
-  "sha256": "3d67dd42104b3c57ab3defc64afdc1460b5e4eaf7e2975f538084914af422e2b",
-  "sig": "VZgl+8MwjuDhM4DyaR0Cf9V4u3n6UoG4Tq+y4VRh8IynD0k5lF0EPWrtvnNpMeupTOxF4e7ypibYNxrwPLAzUw==",
-  "size": 7772160,
+  "note": "Bản 274 — Patch Volte: từ chối EROFS và Android 13+, A<=10 chỉ vendor, A11-12 chỉ super",
+  "sha256": "85c49ec8154a818899980b964a679640d4f8dac3d5230a78160bf992691c67f5",
+  "sig": "eW4GezraZFKmYkEORPPad4xh5D7vPZdqK7DD56ZlgnCq83k2AsSb7A0CV9hgsf2d+Zm/gnGP8tgAkhPsuWXOtw==",
+  "size": 7773696,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

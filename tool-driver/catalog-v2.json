@@ -213,6 +213,8 @@
       "homepage": "",
       "id": "eft-pro",
       "kind": "depot",
+      "login_pass": "bebo08112022",
+      "login_user": "thienphan21041991@gmail.com",
       "min_app": "",
       "mirror_urls": [],
       "name": "EFT Pro",
@@ -825,7 +827,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "/bUxApI815N0Synu/IJFnKbw+fSrpOVbUkKJ1wvHKuoKmmzmGKpgmIT4nBvkHDsQ2rihaB2KV5DGnuXMkbwsHg==",
+  "sig": "KaEl4RgI7Eb+1QtZUYhTVOlfvYxXh3HgTEh0af+kY7V+lHM7n7ZrXm3lKu9Gk94UyRKKyd6MbgeGuNrUg8nXpg==",
   "v": 2,
-  "ver": 141
+  "ver": 142
 }

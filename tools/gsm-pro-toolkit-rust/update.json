@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-266.exe",
-  "build": 266,
+  "asset": "GsmProToolkit-267.exe",
+  "build": 267,
   "date": "03/12/2026",
-  "note": "Bản 266 — thuật toán toàn phần: pwn-dfu-gaster + apple-driver-reset không cần nguyên liệu, nhãn mới trong tool",
-  "sha256": "19d2fc1ef5d3a767b12ffbb0f8a64973bca900dd077bf1f678bf9f9acb951201",
-  "sig": "DMZt8ic9DqzoauP2er8nPXpFT10XBcbO+vCSj/yszGdjDBN/9NA5oWe/ndBIPO7BJfn7Sip1s2fU1Bn+kwYp4g==",
+  "note": "Bản 267 — PWN DFU toàn phần: tự tìm gaster + DLL, cờ -ChiKiemTra; kho thuật toán đã cập nhật",
+  "sha256": "c81b8826adae4c80be2a0abe70b6d8877ca89ce6fd4c0f38aa8408e08ee4b773",
+  "sig": "Th45lVQ5OMwvu2UNM7StB9ix/SVzRzqNSwFcNS3hYAdVY+GnxTX+VNiwZifYE/4wld6RW54C4Lz8MrEDH/z7lQ==",
   "size": 7716352,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

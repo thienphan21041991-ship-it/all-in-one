@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-264.exe",
-  "build": 264,
+  "asset": "GsmProToolkit-265.exe",
+  "build": 265,
   "date": "03/12/2026",
-  "note": "Bản 264 — nut START FLASH sang hon, giu do sang ca khi chua chon tep",
-  "sha256": "85dce71cf9a79071e80e156aefe8b91211e97016605203c10e2de10e40106716",
-  "sig": "5Y0hadxCc7bUbeAfegy00gT8Ta+/C0OZOjW/SpbdDOoE1wGaTBZjRZmkDBLWFYAlR9WWknmu2Q+8hgAH/qiw3A==",
-  "size": 7711232,
+  "note": "Bản 265 — Apple: nhan PWNED DFU dung (serial PWND), thuat toan ep driver Apple 6.0.9999.69, nut Reboot / Enter-Exit recovery",
+  "sha256": "4d5dcb78f1a0293adc34dedf2f025bd88649689b3746cf237d2d1454e96d8e41",
+  "sig": "mMLw5cKkHaBwCprz7IHo6B4VSCVQQtPTcjhHK0aUcESElB7z98v6zyV4k5Bj2Ic3H/hHt3Vk1+5xZNud2GNQEQ==",
+  "size": 7715840,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

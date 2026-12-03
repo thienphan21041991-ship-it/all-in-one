@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-261.exe",
-  "build": 261,
+  "asset": "GsmProToolkit-262.exe",
+  "build": 262,
   "date": "03/12/2026",
-  "note": "Bản 261 — nut Check gon (thay 'Kiem tra cap nhat'), nut Mo la nut chinh xanh va rong hon; bo hop xac nhan khi tai tool",
-  "sha256": "bf6dc71559240a1ba74eb73eaa7d4f08bad6733694bbd1c3a6b134eeabf55a74",
-  "sig": "aEc/aA1aAA09g29x1PtoHg991qr81SWEH5K1Mj202fSSMoULRLbn+ufHQ8mhzgh9c/5WoXVoeY+mLiR78kHrbA==",
+  "note": "Bản 262 — tôn trọng cờ 'Không cập nhật': đã tích thì rà thấy đã cài là mở thẳng, không hỏi bản trên máy chưa khớp GitHub",
+  "sha256": "04bf9b5cefbf555a8e196d802dd3c2e8dd9466f00d715a11248e38d2553b21f1",
+  "sig": "PG/DSJncbf1S1GZj5SDjSffBAXTIDPTXRdD3DPQ8i0zv/oseHENyBkBSbKDk5bEGbtrbO+Y02ttEYgU4DLoXTw==",
   "size": 7710208,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

@@ -118,6 +118,9 @@
     "windows-desktop-runtime",
     "winrar-x64-7-23"
   ],
+  "hub_login": {
+    "eft-pro": "eft-pro"
+  },
   "hub_order": [
     "eft-pro",
     "tsm-pro-edition",
@@ -154,7 +157,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 77,
+  "rev": 78,
   "tools": [
     {
       "key": "a:devmgr",

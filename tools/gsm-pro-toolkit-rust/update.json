@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-270.exe",
-  "build": 270,
+  "asset": "GsmProToolkit-271.exe",
+  "build": 271,
   "date": "03/12/2026",
-  "note": "Bản 270 — Patch Volte: thanh % theo bước + log chi tiết từng dòng prop",
-  "sha256": "ee2b0e7c9cab09f196cc047294c601b856352eba14007573bbb750ee70796c72",
-  "sig": "ji9L+agmedZ1wju2gSt0h8NBLAViNOPzhBlSKcQ7ihLnv/TdJoAYZ5epG2Z64bu4SSEXPazIhYwOszwATelHTA==",
-  "size": 7770624,
+  "note": "Bản 271 — Patch Volte: thanh % theo byte chép thật, log gọn",
+  "sha256": "79ab4d72d8cc958768c0fb963cdb8a5e2526c705aa590cb71bfdd41bf5e4d7ba",
+  "sig": "qg5UW2gA8HbKAkIDKRE2/f1oZ/eJV7Clq7HqqgyXJ+ITATXT5zrHFY7BzHi9iPWSen1zROVxCzPJWagNvhpBNQ==",
+  "size": 7771648,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

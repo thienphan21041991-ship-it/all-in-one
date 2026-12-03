@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-257.exe",
-  "build": 257,
+  "asset": "GsmProToolkit-258.exe",
+  "build": 258,
   "date": "03/12/2026",
-  "note": "Bản 257 — căn giữa biểu tượng sao trong nút điền tài khoản (trước bị lệch lên)",
-  "sha256": "d7e5734b12f8e1c71f14a1d9f72a760fd2c5ac6d61e554a3c924f2c6936c7967",
-  "sig": "JVO4KF4iRSR6fqRQnLVL9G0GjFP52BVc1ifRlLBNP8kV8gBdP4s4QrtAdBKk3G+FbdhPvTM9zPzoE9x2TNFQrw==",
-  "size": 7710208,
+  "note": "Bản 258 — sửa bố cục: hàng nút tự xuống dòng (không cắt nút), bảng tool co cột khi khung hẹp (không cắt cột 'Tren may'), cửa sổ không mở nhỏ hơn cỡ tối thiểu",
+  "sha256": "01f766c3cd1b8a0948b23cbbb41d94314a447426c7f8427a16084f9d94c34a2a",
+  "sig": "f2s5V7mpSaSy8YrnkUiHwPq8/uwBxspAH8qjA+iJf/RjjfzmDRx1hLGPs8PS05SFLAMZQ3bjMhd2BL5wZqHYCQ==",
+  "size": 7710720,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-274.exe",
-  "build": 274,
+  "asset": "GsmProToolkit-275.exe",
+  "build": 275,
   "date": "03/12/2026",
-  "note": "Bản 274 — Patch Volte: từ chối EROFS và Android 13+, A<=10 chỉ vendor, A11-12 chỉ super",
-  "sha256": "85c49ec8154a818899980b964a679640d4f8dac3d5230a78160bf992691c67f5",
-  "sig": "eW4GezraZFKmYkEORPPad4xh5D7vPZdqK7DD56ZlgnCq83k2AsSb7A0CV9hgsf2d+Zm/gnGP8tgAkhPsuWXOtw==",
+  "note": "Bản 275 — Patch Volte: A12 trở xuống vá cả vendor lẫn super; chỉ chặn EROFS và A13+",
+  "sha256": "64b359da623dabf6524c59e3c71edaded663685e971e45a506c95b8d12eed136",
+  "sig": "mq5HH2IDjNjiSYRhiNqlzu/8I/pNiWKtiFI9ZzbmzrXI2hwE70sBil7UgWSoZKIemKX9vJVj4SqsAzaSZYeRIA==",
   "size": 7773696,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

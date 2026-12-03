@@ -75,7 +75,7 @@
       "label": "Driver Qualcomm"
     },
     {
-      "key": "b:apple-usb",
+      "key": "a:apple-driver-reset",
       "label": "Apple Mobile Device USB Driver"
     },
     {
@@ -157,7 +157,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 78,
+  "rev": 79,
   "tools": [
     {
       "key": "a:devmgr",
@@ -168,7 +168,7 @@
       "label": "Tối ưu UAC/Sleep/Time"
     },
     {
-      "key": "b:notify",
+      "key": "a:notify",
       "label": "Tắt toàn bộ thông báo"
     },
     {

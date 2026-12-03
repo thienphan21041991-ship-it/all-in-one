@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-253.exe",
-  "build": 253,
-  "date": "02/12/2026",
-  "note": "",
-  "sha256": "68ce4f9537ec6aca5cff18a897d92e655aa70cb59c364cf1a903be1c0ec3287f",
-  "sig": "EyBxqj+pP4CUXIVMZN1iYSC7fP6PFW9RebaKKC1EzzLtmqERAnxkBY0GG29o6kzoJKxQuqeafWZD2fnxKLO6KQ==",
-  "size": 7707136,
+  "asset": "GsmProToolkit-254.exe",
+  "build": 254,
+  "date": "03/12/2026",
+  "note": "Bản 254 — rà soát 03/12: sửa 6 vấn đề (START FLASH mờ khi trống, nhãn đổi chế độ, bản v140, hỏi trước khi tải, kênh thử shotwindow/dlgclose), dọn sạch cảnh báo biên dịch, Export.ps1 đóng mềm tool",
+  "sha256": "d005eb99246715717543ac1a6e6d0349a6ac240a0791a1a17368727ebaa3e5e0",
+  "sig": "Fr+BySmx1e/Xck+6D2PNMG/sFE4kc8JDUcNlUBHVuH2NIlKHLQwx6GQrUh4S2HOBj3x538pUdqsEwkmSipWGCw==",
+  "size": 7710208,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

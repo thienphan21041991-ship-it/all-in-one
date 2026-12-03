@@ -149,6 +149,7 @@
       "min_app": "",
       "mirror_urls": [],
       "name": "KernelPro",
+      "no_update": true,
       "notes": "",
       "publisher": "",
       "run": "",
@@ -824,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "Q4G9B24C91tqNs4/ZvU9VGLpuQxa2Q7pEBqRUD/gYlwEGVCOJyqWWevjafmrL0erLA5kjinRjcq3jLJHYIhgnw==",
+  "sig": "/bUxApI815N0Synu/IJFnKbw+fSrpOVbUkKJ1wvHKuoKmmzmGKpgmIT4nBvkHDsQ2rihaB2KV5DGnuXMkbwsHg==",
   "v": 2,
-  "ver": 140
+  "ver": 141
 }

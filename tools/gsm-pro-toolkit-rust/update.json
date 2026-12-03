@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-268.exe",
-  "build": 268,
+  "asset": "GsmProToolkit-269.exe",
+  "build": 269,
   "date": "03/12/2026",
-  "note": "Bản 268 — Samsung read info: có FRP status + Android version, dò cổng AT lâu hơn, ưu tiên SP thật",
-  "sha256": "96279accfe612ec12e723ec5c296700538732567b5b095fd977fee5ed1217ce5",
-  "sig": "ctrThbF/q/OiILFfMmSvYRcBsfyGMJF6fSIxXm8wdZ8HOm+QWH+LXHg86dJelTMSO+hadSADgrEz2qaCThRf+A==",
-  "size": 7721984,
+  "note": "Bản 269 — Patch Volte (menu Thông tin ROM) vá build.prop trong vendor/super, 5 profile, khử trùng khoá; sửa nút Apple lọt sang Kho tool",
+  "sha256": "7ab439c7b9860d30d0630fb49f3290eaaf660d887a3844a72f381d6c1342c914",
+  "sig": "0pq5NDFQDsJ/oGHGS4F5vcKZ2lSEw9sgbcbu0oVvUdqdBCQSTffZYTtyw+/LArc7znfAUrcmJIEaUNU5sA0SgA==",
+  "size": 7768064,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-262.exe",
-  "build": 262,
+  "asset": "GsmProToolkit-263.exe",
+  "build": 263,
   "date": "03/12/2026",
-  "note": "Bản 262 — tôn trọng cờ 'Không cập nhật': đã tích thì rà thấy đã cài là mở thẳng, không hỏi bản trên máy chưa khớp GitHub",
-  "sha256": "04bf9b5cefbf555a8e196d802dd3c2e8dd9466f00d715a11248e38d2553b21f1",
-  "sig": "PG/DSJncbf1S1GZj5SDjSffBAXTIDPTXRdD3DPQ8i0zv/oseHENyBkBSbKDk5bEGbtrbO+Y02ttEYgU4DLoXTw==",
-  "size": 7710208,
+  "note": "Bản 263 — chu trong nut tu thu cho vua khung (khong con tran ra ngoai, vd nut Kho tool o co nho nhat)",
+  "sha256": "de4a03a4c3228e942968e3b5623b302abe098cf0f6893988201a278c267f84d4",
+  "sig": "GU27S+huCeCPtuuPjBmeXJcuzrhlbxgHamaHs1glyDc6LGO5WFltXLO7aXCBOurFLSCz15zPgWzn6njxu/s3EA==",
+  "size": 7710720,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

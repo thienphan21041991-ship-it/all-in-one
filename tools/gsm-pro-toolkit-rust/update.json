@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-267.exe",
-  "build": 267,
+  "asset": "GsmProToolkit-268.exe",
+  "build": 268,
   "date": "03/12/2026",
-  "note": "Bản 267 — PWN DFU toàn phần: tự tìm gaster + DLL, cờ -ChiKiemTra; kho thuật toán đã cập nhật",
-  "sha256": "c81b8826adae4c80be2a0abe70b6d8877ca89ce6fd4c0f38aa8408e08ee4b773",
-  "sig": "Th45lVQ5OMwvu2UNM7StB9ix/SVzRzqNSwFcNS3hYAdVY+GnxTX+VNiwZifYE/4wld6RW54C4Lz8MrEDH/z7lQ==",
-  "size": 7716352,
+  "note": "Bản 268 — Samsung read info: có FRP status + Android version, dò cổng AT lâu hơn, ưu tiên SP thật",
+  "sha256": "96279accfe612ec12e723ec5c296700538732567b5b095fd977fee5ed1217ce5",
+  "sig": "ctrThbF/q/OiILFfMmSvYRcBsfyGMJF6fSIxXm8wdZ8HOm+QWH+LXHg86dJelTMSO+hadSADgrEz2qaCThRf+A==",
+  "size": 7721984,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

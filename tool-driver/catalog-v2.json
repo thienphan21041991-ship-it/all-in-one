@@ -683,6 +683,8 @@
       "id": "unlocktool",
       "install_path": "C:\\UnlockTool\\unlocktool.exe",
       "kind": "depot",
+      "login_pass": "bebo08112022",
+      "login_user": "thienphangsm",
       "min_app": "",
       "mirror_urls": [],
       "name": "Unlocktool",
@@ -829,7 +831,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "HMLDTbQPFWcsq4VSrXIb+eNeDyLcPTRy15dEg4CMV1MWQSJ1I4Majs7BDUMH2+WnodA7g6uHK72/Y4+ht0mk8g==",
+  "sig": "hx2wQzJLU0W6NDQvlxrpK9/bhmTEqRdbXTvt35TBsHmgBj3YZIJugWlz3ded4QekDlURz4QnTxQc1zSjsyJgpg==",
   "v": 2,
-  "ver": 146
+  "ver": 147
 }

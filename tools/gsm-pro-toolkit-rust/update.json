@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-263.exe",
-  "build": 263,
+  "asset": "GsmProToolkit-264.exe",
+  "build": 264,
   "date": "03/12/2026",
-  "note": "Bản 263 — chu trong nut tu thu cho vua khung (khong con tran ra ngoai, vd nut Kho tool o co nho nhat)",
-  "sha256": "de4a03a4c3228e942968e3b5623b302abe098cf0f6893988201a278c267f84d4",
-  "sig": "GU27S+huCeCPtuuPjBmeXJcuzrhlbxgHamaHs1glyDc6LGO5WFltXLO7aXCBOurFLSCz15zPgWzn6njxu/s3EA==",
-  "size": 7710720,
+  "note": "Bản 264 — nut START FLASH sang hon, giu do sang ca khi chua chon tep",
+  "sha256": "85dce71cf9a79071e80e156aefe8b91211e97016605203c10e2de10e40106716",
+  "sig": "5Y0hadxCc7bUbeAfegy00gT8Ta+/C0OZOjW/SpbdDOoE1wGaTBZjRZmkDBLWFYAlR9WWknmu2Q+8hgAH/qiw3A==",
+  "size": 7711232,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

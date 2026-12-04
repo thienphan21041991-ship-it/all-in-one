@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-277.exe",
-  "build": 277,
+  "asset": "GsmProToolkit-278.exe",
+  "build": 278,
   "date": "04/12/2026",
-  "note": "Bản 277 — Xiaomi fastboot: sửa lệnh vào fastbootd cho phân vùng cust (logical)",
-  "sha256": "c76fd30f76a345e7dd31a32d2fb1016b73d2a050994ab117d264b11c2d8ad1a8",
-  "sig": "caW4jIAGN4R2bG2nG5WYP/FGZ15uQA/hL3jwVs266QmIxQRziAa2sKF1ITPvgHRtm7Q3hSsfL30EP9tlE2dvVw==",
+  "note": "Bản 278 — Xiaomi fa stboot: tự sắp xếp cust logical, không hỏi lại",
+  "sha256": "2aa2115dc007fd1af21f7689c8a8f83c0eead69dbef12ccbe4a37262326474a3",
+  "sig": "dQHfmnknZEH7hQYX1wolP+hzkuLVjFTauwG+gYlC0mx6sc8MDHNsOmEWzpM5iSovJj/LuNOH17jc76P0fl39Vw==",
   "size": 7773696,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-278.exe",
-  "build": 278,
+  "asset": "GsmProToolkit-279.exe",
+  "build": 279,
   "date": "04/12/2026",
-  "note": "Bản 278 — Xiaomi fa stboot: tự sắp xếp cust logical, không hỏi lại",
-  "sha256": "2aa2115dc007fd1af21f7689c8a8f83c0eead69dbef12ccbe4a37262326474a3",
-  "sig": "dQHfmnknZEH7hQYX1wolP+hzkuLVjFTauwG+gYlC0mx6sc8MDHNsOmEWzpM5iSovJj/LuNOH17jc76P0fl39Vw==",
-  "size": 7773696,
+  "note": "Ban 279 format thanh trang thai",
+  "sha256": "6f130d68637c3b3e957eb84633b90e7a6605e9cde1dd203c4dc7adcea58f4ad7",
+  "sig": "ycPP8xNQsr8oqgiKkvsyg+hKUO6SPfrhZhYWo5StWYaTembVA120kQHSfJcO0aVp9Yf2+/UzQrAg4xozwt41sg==",
+  "size": 7774208,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

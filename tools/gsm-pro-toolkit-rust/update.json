@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-276.exe",
-  "build": 276,
-  "date": "03/12/2026",
-  "note": "Bản 276 — Flash Samsung sửa theo Odin 3.14.4 (payload 0x66/3, PIT 0x65/0-2-3); read info + vào Download sửa theo SamFwTool",
-  "sha256": "9dc778d89fbeb7957c836ac21f83eb1d95e385963b88f0bfadcb416c3ae43999",
-  "sig": "H+TCCmNiDXKt92osKHLIKmHDNE7pxIRaO5m2f7mWWVNsWVMR41LJaPhAMqVCvyce75+Y0zBtfzFdWjcT1sLOGw==",
+  "asset": "GsmProToolkit-277.exe",
+  "build": 277,
+  "date": "04/12/2026",
+  "note": "Bản 277 — Xiaomi fastboot: sửa lệnh vào fastbootd cho phân vùng cust (logical)",
+  "sha256": "c76fd30f76a345e7dd31a32d2fb1016b73d2a050994ab117d264b11c2d8ad1a8",
+  "sig": "caW4jIAGN4R2bG2nG5WYP/FGZ15uQA/hL3jwVs266QmIxQRziAa2sKF1ITPvgHRtm7Q3hSsfL30EP9tlE2dvVw==",
   "size": 7773696,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

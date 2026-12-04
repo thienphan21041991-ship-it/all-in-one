@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-280.exe",
-  "build": 280,
+  "asset": "GsmProToolkit-281.exe",
+  "build": 281,
   "date": "04/12/2026",
-  "note": "Ban 280 - thanh trang thai",
-  "sha256": "998cb684bb35573ae188febbc380c7118a6edc5111084a857e9e2513acebd0b3",
-  "sig": "JZVsujRExxeRg2hF8/r0VREPJlRddOpAQWS5xyWIyV1xbDpeBMuhoqGWyMqVw7ixNJGiXvpstp1dfC+hg6iXqg==",
+  "note": "Ban 281 - thanh trang thai: bo cuc cu, khong cat chu",
+  "sha256": "49e4d5425afcc33f590ef5f7911294185abad4b54b3c840172032e018862a48e",
+  "sig": "Dw6PDlvqZ+ww49WHSqgoYEcXts6kGwVndyJvyJIzP/PcGjXRj/7W/ZRg3v1Omz6PjKDfcdPharAOHdvBrD1scw==",
   "size": 7773696,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

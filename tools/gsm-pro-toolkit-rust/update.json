@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-282.exe",
-  "build": 282,
+  "asset": "GsmProToolkit-283.exe",
+  "build": 283,
   "date": "05/12/2026",
-  "note": "Ban 282 - Patch Volte cap them block ext4 (het loi inode chi cap 8192B); goi tai khong tu choi vi tep .exe la script iOS",
-  "sha256": "98b78fa72088fd2d8598f84d16981f11c8bb784ea233ab3bb4d5153d0ee1fc4b",
-  "sig": "/oSFpQ8If0abLDX9m6uDDsQ7PUjQmrDPMovxYv1kmx5/cF5Z2Kfj9VltDi4VmGZCD3QzecDI9XV6/lt26AHx5A==",
-  "size": 7793152,
+  "note": "Ban 283 - Patch Volte: cap them block ext4 tren anh gdt_csum (da kiem anh that 668MB)",
+  "sha256": "f5f0735f58f03f00a1a03f9a80e195a4c1d9ed9f9b2b8948b70841ed47ec74f1",
+  "sig": "5jTkCDOVCNOo6OnldhAIdNe+GHQLxhiZNwZV2egKu/SIOBOVMIdBjPq5BdnFmbvRJDjzdnhZbJK1SEp12P/hMg==",
+  "size": 7793664,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

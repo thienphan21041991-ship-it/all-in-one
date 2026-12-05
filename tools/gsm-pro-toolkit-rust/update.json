@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-284.exe",
-  "build": 284,
+  "asset": "GsmProToolkit-285.exe",
+  "build": 285,
   "date": "05/12/2026",
-  "note": "Ban 284 - thanh trang thai: ghi chu o giua tu cat bang dau ..., khong cat giua chu",
-  "sha256": "0c89b88faec7026d82f28c4746953b3ce27bbd721d9fb5554a77f9081f5c1903",
-  "sig": "jfIJ4nWo2zYsUSNemeEWAujpGXaqdrfPWZRJzg8l9V1KxAreH8fJTv/eAELkSh1OlfIpIBEpt99io+6PDEsf2w==",
-  "size": 7795200,
+  "note": "Ban 285 - thanh trang thai: ghi chu giua tu cat ..., kem test",
+  "sha256": "e99724645999c644bddc4c1cfb376478f9211233c398a623f0389c948f5b33ea",
+  "sig": "VYOf1EFhdi/10JO+eJ8sqIZgCNXeXIGjfNERpBPaWHQtIgYKveE+9+E4MJ2IXwqmgPR4RmPfJ/m9f6UevTLDzQ==",
+  "size": 7795712,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-286.exe",
-  "build": 286,
+  "asset": "GsmProToolkit-287.exe",
+  "build": 287,
   "date": "05/12/2026",
-  "note": "Ban 286 - nhat ky: link bam duoc de chep (mau xanh, con tro ban tay, chep clipboard)",
-  "sha256": "f5ea37e7c6c29acc4a27947f1bf8af576668880a3e70c41432ac2927f2f4dd14",
-  "sig": "u65gIkYF6O8jASkIv9leMwulpAAaL3U6Z6FWljwzA18WgC5aBXUGjgzTr6Jr9YE7vV2lMsPYhesRxTtx7lUtBg==",
+  "note": "Ban 287 - vao Download: bo AT+SWATD=1 (het ket cong COM), dung AT+FUS? + AT+SUDDLMOD=0,0 cho 5s",
+  "sha256": "a9f96fcb6fb7ddd7daae67d97e28a54255fd9ff445071fd990922035db24e061",
+  "sig": "58w1TX6VGUtjDGyHLe8NAju2JqDJREkV03GdNA/SgJhw/krR40T3isSLRRRmsoRk00Efcje20EXZWAruljvEMQ==",
   "size": 7798784,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

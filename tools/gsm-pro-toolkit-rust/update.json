@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-283.exe",
-  "build": 283,
+  "asset": "GsmProToolkit-284.exe",
+  "build": 284,
   "date": "05/12/2026",
-  "note": "Ban 283 - Patch Volte: cap them block ext4 tren anh gdt_csum (da kiem anh that 668MB)",
-  "sha256": "f5f0735f58f03f00a1a03f9a80e195a4c1d9ed9f9b2b8948b70841ed47ec74f1",
-  "sig": "5jTkCDOVCNOo6OnldhAIdNe+GHQLxhiZNwZV2egKu/SIOBOVMIdBjPq5BdnFmbvRJDjzdnhZbJK1SEp12P/hMg==",
-  "size": 7793664,
+  "note": "Ban 284 - thanh trang thai: ghi chu o giua tu cat bang dau ..., khong cat giua chu",
+  "sha256": "0c89b88faec7026d82f28c4746953b3ce27bbd721d9fb5554a77f9081f5c1903",
+  "sig": "jfIJ4nWo2zYsUSNemeEWAujpGXaqdrfPWZRJzg8l9V1KxAreH8fJTv/eAELkSh1OlfIpIBEpt99io+6PDEsf2w==",
+  "size": 7795200,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

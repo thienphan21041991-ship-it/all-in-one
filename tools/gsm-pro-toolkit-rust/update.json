@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-287.exe",
-  "build": 287,
+  "asset": "GsmProToolkit-288.exe",
+  "build": 288,
   "date": "05/12/2026",
-  "note": "Ban 287 - vao Download: bo AT+SWATD=1 (het ket cong COM), dung AT+FUS? + AT+SUDDLMOD=0,0 cho 5s",
-  "sha256": "a9f96fcb6fb7ddd7daae67d97e28a54255fd9ff445071fd990922035db24e061",
-  "sig": "58w1TX6VGUtjDGyHLe8NAju2JqDJREkV03GdNA/SgJhw/krR40T3isSLRRRmsoRk00Efcje20EXZWAruljvEMQ==",
+  "note": "",
+  "sha256": "e92df6583f0261381fe12a94569b48b183e1503fc34bcae50cd19893f77c53ca",
+  "sig": "fWAnEVVjCWPAs7W2N12hOUfgkg2LIKb/NAAar79PugdEHG5PfrT0xbLEc+LVEEuJAt6pE7EY8TYL5aiA1aERQA==",
   "size": 7798784,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

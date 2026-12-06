@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-305.exe",
-  "build": 305,
+  "asset": "GsmProToolkit-306.exe",
+  "build": 306,
   "date": "06/12/2026",
-  "note": "Apple: 6 nut dau bang (Fix All Apple / Fix driver / Pwn DFU / 3uTools / Reboot / Enter recovery), bo tieu de + Lam moi + 3 dong",
-  "sha256": "df7a675b3cfea31b6d6cf0302df8acfd68736e92938cd667f28a175d3351269d",
-  "sig": "+yrr2W+CPaYzI6A7H+X05F29BnqLPmNFk5jOvLMEBI5a2syrJplRsFmrJjb3xOKGJ8J7mvrBO5GpR3lBEI8dzg==",
-  "size": 7900672,
+  "note": "Apple: 6 nut hang dau (Fix All Apple / Fix driver / Pwn DFU / 3uTools / Reboot / Enter recovery), an muc Apple Mobile Device USB Driver khoi menu Driver",
+  "sha256": "6292ec00cce0efa6830a7617a1570efb6d8aad3c9df65d15335c92afa398a1b3",
+  "sig": "BFpTexHneraQgy31YLRKoW7gYUxWy8GEJOSfHIQgA946n6Vm10GfTlaTZyMCIvFOhX7yH7lz4sbaxmPEW9mNRg==",
+  "size": 7901184,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-293.exe",
-  "build": 293,
+  "asset": "GsmProToolkit-294.exe",
+  "build": 294,
   "date": "06/12/2026",
-  "note": "Ban 293 - Patch Volte: bo chan sdk 0 nhu TG82/TQC (profile AUNK), VIVO_QC dung 24 prop TG82, cap nhat ck.fs theo TQC (MD5+XOR157), chen APN IMS 4 nha mang VN",
-  "sha256": "8e8fda5fcc5afca6402cf7babe1a84c617ac3d850c1f572006a2468a96a36f37",
-  "sig": "zk9KkWmwwuKOTcgm3gDrpmjmpkiceTfBMomhtCNSxCxvw3KdoIYhSREEvMMrmWI/+OXDzDajj0O9sqRayLSpsA==",
-  "size": 7817728,
+  "note": "Ban 294 - Patch Volte: noi khoi RC post-fs-data (port TQC), tat AVB verify flags=3 (port TQC), giu ck.fs/APN/prop cua 293",
+  "sha256": "8562d7174402b217800fd858f083d37bcd3e752045ad39310e82aaf026d5f02e",
+  "sig": "qU8/vj6x9/icpLuu3sykyIei5nf++tjiojZ2KgO7knmgUgSz+j716gfGfxnt507D503ucYO4lM7wnOpLwIak1w==",
+  "size": 7821824,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

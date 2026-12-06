@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-298.exe",
-  "build": 298,
+  "asset": "GsmProToolkit-299.exe",
+  "build": 299,
   "date": "06/12/2026",
-  "note": "Ban 298 - Patch Volte EROFS: extract -> sua build.prop/APK/RC -> mkfs lz4hc 12 -> pad dung co vung, giu SELinux/mode, fsck dat; tool tu bung erofs-utils kem san",
-  "sha256": "135563d40f260a53d39be33b8ee3f7e1aee609888d25fc2292cb4e8920734a8d",
-  "sig": "+L9FNLGOnUB6wRccwxlqSnsKiiv3VPcBu0hgjEuqQOSeqZ2Nkn/L5iuY+LNhyupwKSuIGhillXJlvAeY/t8uSg==",
-  "size": 14467584,
+  "note": "Ban 299 - Volte: EROFS doc/analyze duoc, cho phep Android 13+ co xac nhan (--allow-a13 / hop thoai GUI), GUI khong tu chen 22 prop OPPO/MTK; test EROFS Note 13 A15 1.372.205.056 B, fsck dat",
+  "sha256": "254cd5ac66c4be4ae171e68bf8f857148de02c292e2f5b7c9028e31356962e59",
+  "sig": "MQjbtqWHD1rQ4STj2HOXlxw/PJOMixXCngoRBh8ajjAGPjymHlz4FeYPidvLgNbVZmyz71qsYodAlUeMjj09Sw==",
+  "size": 14471168,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

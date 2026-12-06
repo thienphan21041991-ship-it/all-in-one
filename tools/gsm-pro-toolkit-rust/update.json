@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-289.exe",
-  "build": 289,
+  "asset": "GsmProToolkit-290.exe",
+  "build": 290,
   "date": "06/12/2026",
-  "note": "Bỏ nút dien tai khoan/mat khau (sao) va toan bo phan tu dien tai khoan vao tool",
-  "sha256": "dec3045c1404e84a9c59f118c98fdc43dfe4bce227b38b41cc58a47081b7595b",
-  "sig": "bdwq3DlCmfDPcQBTLqVCrS402Rd1lWWVz5MG9xhVENbW/9DrWlEH6+LpLh+9sRwqeuMcQvgeRAjunD85DS0/Fg==",
-  "size": 7782912,
+  "note": "Doc thong tin kieu SamFw: nhan/gia tri to mau, cho can nhan to do, link gach chan bam chep, thanh % chay khi dang doc",
+  "sha256": "e706cef8ed8f4719e4495c848b6a944eeddd0e86e81db0e10bd1942c2845f739",
+  "sig": "ziiPKubScSWT9vgQZ9q/O9EdKSEWiTuEt9pICdIyaxjoCqiM/DNDK1yZpSTvFuytmHzoEaWnlsTP+kuMgItlPw==",
+  "size": 7800320,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

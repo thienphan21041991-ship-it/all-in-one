@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-302.exe",
-  "build": 302,
+  "asset": "GsmProToolkit-303.exe",
+  "build": 303,
   "date": "06/12/2026",
-  "note": "Ban 302 - Tat EROFS mac dinh (chi ext4) de an toan theo yeu cau; A5s/A1k khong thuoc pham vi ho tro; giu nguyen OPPO MTK/Qualcomm ext4",
-  "sha256": "097a3c924c8cc502fd2aa618e59d106a52a80752bdf0ebf0b237f164cc2ea657",
-  "sig": "hJFNe80OCka6aUd0ZZlBBbCg3mVKRz47Z54nX0eR3qb3bBZ+nvKdWKDYTWZQRao5DORzMY4ArmErG1CvzP5QNg==",
-  "size": 8739840,
+  "note": "Ban 303 - Go hoan toan EROFS (code+asset 5,4MB) de giam dung luong; chi ext4; A5s/A1k ngoai pham vi",
+  "sha256": "5722a362d371043ede8439bdbf38d1f55f9dad4c33f3de262f22db3f6da1951d",
+  "sig": "T2aiTV0QRO1j43+w75kEjtOR/9suqIR41/AaR7RRHrHvDt0aGPFiFEr/6AtHOcrCCXGC03a4C9ntEakIsGaYwQ==",
+  "size": 7886336,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

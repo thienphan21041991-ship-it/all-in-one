@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-290.exe",
-  "build": 290,
+  "asset": "GsmProToolkit-291.exe",
+  "build": 291,
   "date": "06/12/2026",
-  "note": "Doc thong tin kieu SamFw: nhan/gia tri to mau, cho can nhan to do, link gach chan bam chep, thanh % chay khi dang doc",
-  "sha256": "e706cef8ed8f4719e4495c848b6a944eeddd0e86e81db0e10bd1942c2845f739",
-  "sig": "ziiPKubScSWT9vgQZ9q/O9EdKSEWiTuEt9pICdIyaxjoCqiM/DNDK1yZpSTvFuytmHzoEaWnlsTP+kuMgItlPw==",
+  "note": "Noi o nhat ky 32%->40% ap dung chung cho bang flash, Kho tool va Apple",
+  "sha256": "665611485cec35ab7465f59158013bd9847cc8c49eb381875b22bf67abf08cba",
+  "sig": "Kw1v5iFFUlS3r0gU+P6IBnD6HjLy1FOg4MaaaY0YqZH3hJaQpu3Bn7mNHSita4QDNbTv0IRrDdq0gLY04c9xSw==",
   "size": 7800320,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

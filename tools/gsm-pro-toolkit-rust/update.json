@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-303.exe",
-  "build": 303,
+  "asset": "GsmProToolkit-304.exe",
+  "build": 304,
   "date": "06/12/2026",
-  "note": "Ban 303 - Go hoan toan EROFS (code+asset 5,4MB) de giam dung luong; chi ext4; A5s/A1k ngoai pham vi",
-  "sha256": "5722a362d371043ede8439bdbf38d1f55f9dad4c33f3de262f22db3f6da1951d",
-  "sig": "T2aiTV0QRO1j43+w75kEjtOR/9suqIR41/AaR7RRHrHvDt0aGPFiFEr/6AtHOcrCCXGC03a4C9ntEakIsGaYwQ==",
-  "size": 7886336,
+  "note": "Apple: PWN DFU checkm8 + Fix driver + nhan 5 che do (MTP/Recovery/DFU/Pwned/Ramdisk)",
+  "sha256": "7bc4b970cb1bbadbd61c23a7e85370c58b5eca2b3d5bf32694f31c4ab50bc996",
+  "sig": "7JYPrtuzncmBu0pTAIN5X9bmK9x/QsqDrxpZmzFTQxpaAQflZPKPYyKGZRBUGDvRQqXSM21tbnsnflqg2yijnw==",
+  "size": 7899136,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

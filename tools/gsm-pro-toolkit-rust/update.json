@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-300.exe",
-  "build": 300,
+  "asset": "GsmProToolkit-301.exe",
+  "build": 301,
   "date": "06/12/2026",
-  "note": "Ban 300 - Volte: va APN IMS trong system EROFS (extract -> chen -> mkfs -> pad, giu labels/mode), sua tranh chap script erofs khi chay song song; test super Note 13 A15 giu nguyen 9.126.805.504 B",
-  "sha256": "22f9a9588792d75de0a18b132dc7331a7afbe87b95fedff4d719a2fb575f8cde",
-  "sig": "CobACppgI4glZUtWUmlPkBE60roaMd7xrp+XNTk2lM6yVNA8o57JkhmGVhfRqP8+VR3yA3S75A3vEZ8tradlcQ==",
-  "size": 14479872,
+  "note": "Ban 301 - Them menu Android mo MBN Test Qualcomm qua ADB (port volt_mbn cua TQC); giu APN system EROFS/APK/RC/ck.fs/AVB cua 300",
+  "sha256": "82bd0960f832709c3edb1af268e18f32428bbc24a30a376997d9bbc032015a74",
+  "sig": "LPsC3KW8R69nW61lxcukB5S2WajKV5M8cjBaDBo0UInndVY5r2VFm3vdiF3MtMvO99j8tFaPmEyUU4CYfN3QFw==",
+  "size": 14481920,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

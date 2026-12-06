@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-301.exe",
-  "build": 301,
+  "asset": "GsmProToolkit-302.exe",
+  "build": 302,
   "date": "06/12/2026",
-  "note": "Ban 301 - Them menu Android mo MBN Test Qualcomm qua ADB (port volt_mbn cua TQC); giu APN system EROFS/APK/RC/ck.fs/AVB cua 300",
-  "sha256": "82bd0960f832709c3edb1af268e18f32428bbc24a30a376997d9bbc032015a74",
-  "sig": "LPsC3KW8R69nW61lxcukB5S2WajKV5M8cjBaDBo0UInndVY5r2VFm3vdiF3MtMvO99j8tFaPmEyUU4CYfN3QFw==",
-  "size": 14481920,
+  "note": "Ban 302 - Tat EROFS mac dinh (chi ext4) de an toan theo yeu cau; A5s/A1k khong thuoc pham vi ho tro; giu nguyen OPPO MTK/Qualcomm ext4",
+  "sha256": "097a3c924c8cc502fd2aa618e59d106a52a80752bdf0ebf0b237f164cc2ea657",
+  "sig": "hJFNe80OCka6aUd0ZZlBBbCg3mVKRz47Z54nX0eR3qb3bBZ+nvKdWKDYTWZQRao5DORzMY4ArmErG1CvzP5QNg==",
+  "size": 8739840,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

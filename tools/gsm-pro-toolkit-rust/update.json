@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-296.exe",
-  "build": 296,
+  "asset": "GsmProToolkit-297.exe",
+  "build": 297,
   "date": "06/12/2026",
-  "note": "Ban 296 - Patch Volte: super sparse tu dong bung raw de va APK/RC, chen APN IMS vao system cua super, tat AVB vendor trong super (flags=3); giu APK/RC/ck.fs cua 295",
-  "sha256": "81f62ef39763b18b187a2466f3484ff9b608619cf98cecd47fa156fa53399eb3",
-  "sig": "vqSHwn/72vh9in9Ti9OZPnVsj+wmZZqh6IIOxk0gBGrSvoSbo3Y58sjPNgSgDbv7lh89NIpSotjr25yaPwUwUA==",
+  "note": "Ban 297 - Patch Volte: bo tu chen 22 prop OPPO/MTK (chi chen khi --add-oppo-mtk-extra), khop TG82 12 prop; giu super APN/AVB/sparse raw cua 296",
+  "sha256": "9457f7df774dfbf45be1108ec722cbb72d19acd7afba2fb61449f01bf9cacd6e",
+  "sig": "nOiK776EnU28urjeI05ecMDnK0nTpHm7b3zzcyGmOdV6HFIT/gDNhrESWWaUCD35sLJjzGSTdwKojPCw0VT/2A==",
   "size": 7882752,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

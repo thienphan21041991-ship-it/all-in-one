@@ -1,5 +1,5 @@
 {
-  "date": "02/12/2026",
+  "date": "06/12/2026",
   "items": [
     {
       "file": "adb-driver-574c592749a6.zip",
@@ -7,6 +7,13 @@
       "name": "Driver ADB",
       "sha256": "574c592749a6272c91372457152cf368616f7a63694c13aff5440965f0f4881e",
       "size": 2619472
+    },
+    {
+      "file": "apple-pwn-eb49d6fc43f5.zip",
+      "id": "apple-pwn",
+      "name": "PWN DFU (checkm8)",
+      "sha256": "eb49d6fc43f55882bea0e337106f64db035c4663cc9c45cf1c807cdd858f0691",
+      "size": 4805910
     },
     {
       "file": "apple-usb-driver-fc7c3d6385a3.zip",
@@ -65,7 +72,7 @@
       "size": 1627
     }
   ],
-  "sig": "t9kSenZfs19moPhqae3e9MWxO53Im6yseqj6S1DRfRXCHfQsVKVvhL/b7GXR/0HbxhXT52+ntXFDnRNUcu+t0w==",
+  "sig": "O/J5X6CvcUozGsb+4eNirfwEn2wIyVeJfWWZI93/lAiklYWWY9m1r0ZmOw7YyZyn7M7jJJDX5NPblEGg1ImrpA==",
   "v": 1,
-  "ver": 4
+  "ver": 5
 }

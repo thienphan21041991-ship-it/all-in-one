@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-294.exe",
-  "build": 294,
+  "asset": "GsmProToolkit-295.exe",
+  "build": 295,
   "date": "06/12/2026",
-  "note": "Ban 294 - Patch Volte: noi khoi RC post-fs-data (port TQC), tat AVB verify flags=3 (port TQC), giu ck.fs/APN/prop cua 293",
-  "sha256": "8562d7174402b217800fd858f083d37bcd3e752045ad39310e82aaf026d5f02e",
-  "sig": "qU8/vj6x9/icpLuu3sykyIei5nf++tjiojZ2KgO7knmgUgSz+j716gfGfxnt507D503ucYO4lM7wnOpLwIak1w==",
-  "size": 7821824,
+  "note": "Ban 295 - Patch Volte: bake APK VolteHelper + XML quyen vao ext4 (tao inode/thu muc/xattr SELinux), giu RC/APN/ck.fs/AVB cua 294",
+  "sha256": "bb53eb91523207fba56f00468814185bde038e8aab81c365d4866132af0672b9",
+  "sig": "kw5YJ0lEGfM666TERa/kr9MTnJwq3VTjcoaTCnKilpHc8uTnluDz77QBuJgz5Hu3uscOgWRVLIgKktgEKaEvwQ==",
+  "size": 7879168,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

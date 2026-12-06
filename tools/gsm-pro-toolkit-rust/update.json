@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-297.exe",
-  "build": 297,
+  "asset": "GsmProToolkit-298.exe",
+  "build": 298,
   "date": "06/12/2026",
-  "note": "Ban 297 - Patch Volte: bo tu chen 22 prop OPPO/MTK (chi chen khi --add-oppo-mtk-extra), khop TG82 12 prop; giu super APN/AVB/sparse raw cua 296",
-  "sha256": "9457f7df774dfbf45be1108ec722cbb72d19acd7afba2fb61449f01bf9cacd6e",
-  "sig": "nOiK776EnU28urjeI05ecMDnK0nTpHm7b3zzcyGmOdV6HFIT/gDNhrESWWaUCD35sLJjzGSTdwKojPCw0VT/2A==",
-  "size": 7882752,
+  "note": "Ban 298 - Patch Volte EROFS: extract -> sua build.prop/APK/RC -> mkfs lz4hc 12 -> pad dung co vung, giu SELinux/mode, fsck dat; tool tu bung erofs-utils kem san",
+  "sha256": "135563d40f260a53d39be33b8ee3f7e1aee609888d25fc2292cb4e8920734a8d",
+  "sig": "+L9FNLGOnUB6wRccwxlqSnsKiiv3VPcBu0hgjEuqQOSeqZ2Nkn/L5iuY+LNhyupwKSuIGhillXJlvAeY/t8uSg==",
+  "size": 14467584,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

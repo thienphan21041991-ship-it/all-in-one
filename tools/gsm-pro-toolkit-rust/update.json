@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-304.exe",
-  "build": 304,
+  "asset": "GsmProToolkit-305.exe",
+  "build": 305,
   "date": "06/12/2026",
-  "note": "Apple: PWN DFU checkm8 + Fix driver + nhan 5 che do (MTP/Recovery/DFU/Pwned/Ramdisk)",
-  "sha256": "7bc4b970cb1bbadbd61c23a7e85370c58b5eca2b3d5bf32694f31c4ab50bc996",
-  "sig": "7JYPrtuzncmBu0pTAIN5X9bmK9x/QsqDrxpZmzFTQxpaAQflZPKPYyKGZRBUGDvRQqXSM21tbnsnflqg2yijnw==",
-  "size": 7899136,
+  "note": "Apple: 6 nut dau bang (Fix All Apple / Fix driver / Pwn DFU / 3uTools / Reboot / Enter recovery), bo tieu de + Lam moi + 3 dong",
+  "sha256": "df7a675b3cfea31b6d6cf0302df8acfd68736e92938cd667f28a175d3351269d",
+  "sig": "+yrr2W+CPaYzI6A7H+X05F29BnqLPmNFk5jOvLMEBI5a2syrJplRsFmrJjb3xOKGJ8J7mvrBO5GpR3lBEI8dzg==",
+  "size": 7900672,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

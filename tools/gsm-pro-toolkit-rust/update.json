@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-292.exe",
-  "build": 292,
+  "asset": "GsmProToolkit-293.exe",
+  "build": 293,
   "date": "06/12/2026",
-  "note": "Ban 292 - Patch Volte doc doi Android tu fingerprint/release khi vendor thieu ro.vendor.build.version.sdk; nhan dien product/odm/system_ext va tu choi dung; fallback system trong super hoac super/system cung thu muc (kiem build id/ten may)",
-  "sha256": "28f498996f44767782ac0fd24b4802930ea5d338cacd65fb5bc4fa274d8c3cfc",
-  "sig": "N6BOrIUHHTAyzZQi4I/7iqfqSaS/C+X6EbjVvdqDBmBK74s/6BpSfiJ34BEnkGgwPBtV22gu8ZbfA2aru+PYnQ==",
-  "size": 7821312,
+  "note": "Ban 293 - Patch Volte: bo chan sdk 0 nhu TG82/TQC (profile AUNK), VIVO_QC dung 24 prop TG82, cap nhat ck.fs theo TQC (MD5+XOR157), chen APN IMS 4 nha mang VN",
+  "sha256": "8e8fda5fcc5afca6402cf7babe1a84c617ac3d850c1f572006a2468a96a36f37",
+  "sig": "zk9KkWmwwuKOTcgm3gDrpmjmpkiceTfBMomhtCNSxCxvw3KdoIYhSREEvMMrmWI/+OXDzDajj0O9sqRayLSpsA==",
+  "size": 7817728,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

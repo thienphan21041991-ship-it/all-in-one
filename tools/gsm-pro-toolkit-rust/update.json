@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-291.exe",
-  "build": 291,
+  "asset": "GsmProToolkit-292.exe",
+  "build": 292,
   "date": "06/12/2026",
-  "note": "Noi o nhat ky 32%->40% ap dung chung cho bang flash, Kho tool va Apple",
-  "sha256": "665611485cec35ab7465f59158013bd9847cc8c49eb381875b22bf67abf08cba",
-  "sig": "Kw1v5iFFUlS3r0gU+P6IBnD6HjLy1FOg4MaaaY0YqZH3hJaQpu3Bn7mNHSita4QDNbTv0IRrDdq0gLY04c9xSw==",
-  "size": 7800320,
+  "note": "Ban 292 - Patch Volte doc doi Android tu fingerprint/release khi vendor thieu ro.vendor.build.version.sdk; nhan dien product/odm/system_ext va tu choi dung; fallback system trong super hoac super/system cung thu muc (kiem build id/ten may)",
+  "sha256": "28f498996f44767782ac0fd24b4802930ea5d338cacd65fb5bc4fa274d8c3cfc",
+  "sig": "N6BOrIUHHTAyzZQi4I/7iqfqSaS/C+X6EbjVvdqDBmBK74s/6BpSfiJ34BEnkGgwPBtV22gu8ZbfA2aru+PYnQ==",
+  "size": 7821312,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

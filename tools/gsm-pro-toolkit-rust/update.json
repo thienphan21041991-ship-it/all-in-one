@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-307.exe",
-  "build": 307,
+  "asset": "GsmProToolkit-308.exe",
+  "build": 308,
   "date": "06/12/2026",
-  "note": "Apple: 6 nut hang dau; an muc Apple Mobile Device USB Driver khoi menu Driver; bo Lam moi",
-  "sha256": "a19e28a3a9f41d170a2e9014612a2fdae1e5b1f1779b57469b0003e1b340f018",
-  "sig": "nRfskJFScqlp2nk5ivftpkXxujJxnd7qtYoe8h28Ac12d6i/rTPVp0nzVx57wx0lJeB62qyTMC6wn1QS/AgRCw==",
+  "note": "Sua loi 6 nut Apple hien o Kho tool (chi con o Apple); Kho tool tra lai tieu de + Lam moi",
+  "sha256": "9602c915a8456eb8960d0f20d5e21765588dc974d2954c06c42a8ddebd90c7f3",
+  "sig": "T3yh+nMwNVjRS8Nxt9G2/UZYdBFVWptnPSuUPN7wEVhoVhNNBQgYTDVF+3zlWc1qReNpi/AdcjXzSeNKgXzoDA==",
   "size": 7901184,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

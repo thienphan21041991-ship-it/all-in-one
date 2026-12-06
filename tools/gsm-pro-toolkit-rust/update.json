@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-299.exe",
-  "build": 299,
+  "asset": "GsmProToolkit-300.exe",
+  "build": 300,
   "date": "06/12/2026",
-  "note": "Ban 299 - Volte: EROFS doc/analyze duoc, cho phep Android 13+ co xac nhan (--allow-a13 / hop thoai GUI), GUI khong tu chen 22 prop OPPO/MTK; test EROFS Note 13 A15 1.372.205.056 B, fsck dat",
-  "sha256": "254cd5ac66c4be4ae171e68bf8f857148de02c292e2f5b7c9028e31356962e59",
-  "sig": "MQjbtqWHD1rQ4STj2HOXlxw/PJOMixXCngoRBh8ajjAGPjymHlz4FeYPidvLgNbVZmyz71qsYodAlUeMjj09Sw==",
-  "size": 14471168,
+  "note": "Ban 300 - Volte: va APN IMS trong system EROFS (extract -> chen -> mkfs -> pad, giu labels/mode), sua tranh chap script erofs khi chay song song; test super Note 13 A15 giu nguyen 9.126.805.504 B",
+  "sha256": "22f9a9588792d75de0a18b132dc7331a7afbe87b95fedff4d719a2fb575f8cde",
+  "sig": "CobACppgI4glZUtWUmlPkBE60roaMd7xrp+XNTk2lM6yVNA8o57JkhmGVhfRqP8+VR3yA3S75A3vEZ8tradlcQ==",
+  "size": 14479872,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

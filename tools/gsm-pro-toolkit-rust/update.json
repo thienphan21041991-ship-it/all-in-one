@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-308.exe",
-  "build": 308,
+  "asset": "GsmProToolkit-309.exe",
+  "build": 309,
   "date": "06/12/2026",
-  "note": "Sua loi 6 nut Apple hien o Kho tool (chi con o Apple); Kho tool tra lai tieu de + Lam moi",
-  "sha256": "9602c915a8456eb8960d0f20d5e21765588dc974d2954c06c42a8ddebd90c7f3",
-  "sig": "T3yh+nMwNVjRS8Nxt9G2/UZYdBFVWptnPSuUPN7wEVhoVhNNBQgYTDVF+3zlWc1qReNpi/AdcjXzSeNKgXzoDA==",
-  "size": 7901184,
+  "note": "Bo dong chu thich dai o tieu de Kho tool; xoa 2 thuat toan thua (pwn-dfu-gaster, apple-driver-reset)",
+  "sha256": "e0cac5b44e64a2379a846fcecc0e7e05c85cb12240ba39b2a6c585c7e56cc53d",
+  "sig": "FOvxknaJNHUtAE50x2V1kNhe7rPIqyaCVExvBp8pOkj1WK2Sv6Imj5CSguqeaqy4FOUgPYUTSUx57NG5EWRylQ==",
+  "size": 7900160,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

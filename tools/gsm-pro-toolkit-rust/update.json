@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-309.exe",
-  "build": 309,
-  "date": "06/12/2026",
-  "note": "Bo dong chu thich dai o tieu de Kho tool; xoa 2 thuat toan thua (pwn-dfu-gaster, apple-driver-reset)",
-  "sha256": "e0cac5b44e64a2379a846fcecc0e7e05c85cb12240ba39b2a6c585c7e56cc53d",
-  "sig": "FOvxknaJNHUtAE50x2V1kNhe7rPIqyaCVExvBp8pOkj1WK2Sv6Imj5CSguqeaqy4FOUgPYUTSUx57NG5EWRylQ==",
-  "size": 7900160,
+  "asset": "GsmProToolkit-310.exe",
+  "build": 310,
+  "date": "07/12/2026",
+  "note": "Sua bo doc flash_all.bat: nhan dieu kien '... | findstr ... && if %errorlevel% equ 0 (' cung dong (ROM sky OS2.0.207) - erase opcust chi chay khi has_opcust: yes",
+  "sha256": "30176f625931139dd0fa3c3eea1661f09a7a0f5b94cf18ebd4ff24a17d66bf8d",
+  "sig": "vXrjUNpIkMpoQ3yjrzRP1mzkvd0OoBDKGNZr63mLu4mD4xI14YyHsk4pZTxtY4AcDV23jCePvdkkFincKNu/mQ==",
+  "size": 7901184,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -154,7 +154,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 81,
+  "rev": 82,
   "tools": [
     {
       "key": "a:devmgr",
@@ -212,6 +212,10 @@
     {
       "key": "a:control",
       "label": "Control Panel"
+    },
+    {
+      "key": "b:kernelpro",
+      "label": "Làm mới KernelPro Server"
     },
     {
       "key": "a:update",

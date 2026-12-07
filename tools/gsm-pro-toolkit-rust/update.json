@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-310.exe",
-  "build": 310,
+  "asset": "GsmProToolkit-311.exe",
+  "build": 311,
   "date": "07/12/2026",
-  "note": "Sua bo doc flash_all.bat: nhan dieu kien '... | findstr ... && if %errorlevel% equ 0 (' cung dong (ROM sky OS2.0.207) - erase opcust chi chay khi has_opcust: yes",
-  "sha256": "30176f625931139dd0fa3c3eea1661f09a7a0f5b94cf18ebd4ff24a17d66bf8d",
-  "sig": "vXrjUNpIkMpoQ3yjrzRP1mzkvd0OoBDKGNZr63mLu4mD4xI14YyHsk4pZTxtY4AcDV23jCePvdkkFincKNu/mQ==",
-  "size": 7901184,
+  "note": "FRP Android 15/16: doc bang AT+FRPUNLCK sau khi mo khoa AT; FRP UNLOCK xanh la, TRIGGERED/LOCK do; moi lenh co thanh % da nhan lenh",
+  "sha256": "175fd5c93ee55badfe9688c801e10cef0af1bcfe06d7bfe9f40116495faf4a19",
+  "sig": "9IL83LGdLJiYqHrr51et1jYCPcbVYJ+/uZr0NZYuw+mYdqEZs67JqQEJwrL7rkOKbZpxREIGsetBNkjnVoEwMg==",
+  "size": 7910400,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

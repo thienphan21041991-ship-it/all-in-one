@@ -1,5 +1,5 @@
 {
-  "date": "03/12/2026",
+  "date": "07/12/2026",
   "items": [
     {
       "author": "",
@@ -208,21 +208,19 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-eft-pro-7805f15a2ed4.zip",
+      "file": "hub-eft-pro-2edb8a24ead9.zip",
       "group": "Tool",
       "homepage": "",
       "id": "eft-pro",
       "kind": "depot",
-      "login_pass": "bebo08112022",
-      "login_user": "thienphan21041991@gmail.com",
       "min_app": "",
       "mirror_urls": [],
       "name": "EFT Pro",
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "7805f15a2ed461f17ce12593ee862745b8d05f34ee606d7be1e11b7a4e824fc8",
-      "size": 93411038,
+      "sha256": "2edb8a24ead9e6515692c4ec2baea621271504de1234ed31984beb477f6ca9f7",
+      "size": 96008923,
       "url": "",
       "version": ""
     },
@@ -658,8 +656,6 @@
       "id": "tsm-pro-edition",
       "install_path": "C:\\Program Files (x86)\\TSM-PRO Edition\\TSM-PRO-Edition.exe",
       "kind": "depot",
-      "login_pass": "bebo08112022",
-      "login_user": "thienphan21041991@gmail.com",
       "min_app": "",
       "mirror_urls": [],
       "name": "TSM Pro Edition",
@@ -683,8 +679,6 @@
       "id": "unlocktool",
       "install_path": "C:\\UnlockTool\\unlocktool.exe",
       "kind": "depot",
-      "login_pass": "bebo08112022",
-      "login_user": "thienphangsm",
       "min_app": "",
       "mirror_urls": [],
       "name": "Unlocktool",
@@ -831,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "HOwRr2bX8JK60MpTNzNY3CK4o2DZGqTziiOlXZR4faRh+FXZI7xO1ushwYz9wCQrdpqGZ4A5Jo8vj5xHJ8QkJQ==",
+  "sig": "avEc+BWL4xlnYx50vBJV+JNKyq2Vr0YuBel1BR9GBYPPBYRy4wSnsBrosdFJjw+cLxQbXWyOef127ecsJgoFqw==",
   "v": 2,
-  "ver": 148
+  "ver": 149
 }

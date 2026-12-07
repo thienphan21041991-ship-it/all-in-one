@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-313.exe",
-  "build": 313,
+  "asset": "GsmProToolkit-314.exe",
+  "build": 314,
   "date": "07/12/2026",
-  "note": "Chan ReadBar ghi de thanh cua lenh moi; FRP Android 15/16 va thanh % da nhan lenh",
-  "sha256": "ca7e43434f4186d8f4fd4765af84bc3ee9d65c05ed62e445440d13d16fba35b6",
-  "sig": "uZZDNa/o9vNSWhNkb4wH0zK02TAEYjrpPHEnbkPK/kTFjfkv2eZSzKwoESielu7cNLd3rG7617SUOVhbos4E0Q==",
+  "note": "Them thanh % khi mo tool da cai; FRP Android 15/16 va thanh % da nhan lenh",
+  "sha256": "9bd80d1effb59d44ccb4a4e8eb2e56c6a4e7a568148e972667ad4c2c6a11b5a9",
+  "sig": "s//v2gsB2nisxG6w72ra2ZeNWppvbmRBcvCu6GZdSt4iP9amoOnGrTXn1vh6K5ZE8nktX7Nxr/VTZNqOcfYmsg==",
   "size": 7910400,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

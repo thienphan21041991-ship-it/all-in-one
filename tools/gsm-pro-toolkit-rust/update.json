@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-315.exe",
-  "build": 315,
+  "asset": "GsmProToolkit-316.exe",
+  "build": 316,
   "date": "07/12/2026",
-  "note": "Sua chu nut Lenh adb bi nho o cua so hep (bo mui ten/bieu tuong truoc khi ha co chu)",
-  "sha256": "99fb4e932a60737c94768a3c4b71b80514e3cc6969b4145e9590817f2e5ea12a",
-  "sig": "5/le9rzqDcN56/J40y6tj0D+/6VdJ2CnJdqjSdp50faWg0SX9+pwoPuC44B028o2Z/nkOIhQOIlSPHTZ/HbNVQ==",
-  "size": 7910400,
+  "note": "O thiet bi Xiaomi fastboot: bo so Serial, chi hien [Unlock]/[Lock] + ten may",
+  "sha256": "8a1957ee95822b63b01e0aed9c9899b370c0dc26e9169a986325668b31a05c6a",
+  "sig": "7ynQhD648KDTJa6BZZyAO4Ky4Sq+R5YksZfc9DV5Rkl7AoXAPowi+hElPqkosSIXtaW0jKohC9GFP9kN551KUw==",
+  "size": 7909888,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

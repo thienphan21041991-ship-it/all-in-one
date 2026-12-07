@@ -118,9 +118,6 @@
     "windows-desktop-runtime",
     "winrar-x64-7-23"
   ],
-  "hub_login": {
-    "eft-pro": "eft-pro"
-  },
   "hub_order": [
     "eft-pro",
     "tsm-pro-edition",
@@ -157,7 +154,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 79,
+  "rev": 80,
   "tools": [
     {
       "key": "a:devmgr",
@@ -223,6 +220,10 @@
     {
       "key": "a:admin",
       "label": "Quản trị tool"
+    },
+    {
+      "key": "b:test-khong-co",
+      "label": "Test"
     }
   ],
   "usb": {

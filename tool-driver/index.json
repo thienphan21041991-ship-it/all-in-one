@@ -1,5 +1,5 @@
 {
-  "date": "06/12/2026",
+  "date": "08/12/2026",
   "items": [
     {
       "file": "adb-driver-574c592749a6.zip",
@@ -21,6 +21,13 @@
       "name": "Apple Mobile Device USB Driver",
       "sha256": "fc7c3d6385a3549d73852953c1a936d60089affac96c9d98ffcc1ff2871062d2",
       "size": 3656014
+    },
+    {
+      "file": "kernelpro-server-0efddac0222f.zip",
+      "id": "kernelpro-server",
+      "name": "KernelPro USB over Ethernet Server",
+      "sha256": "0efddac0222f6e80002b5892bc3879df985bd02d45d5b100ea38fc5a7010312f",
+      "size": 4299579
     },
     {
       "file": "kirin-driver-b97fe3f02837.zip",
@@ -72,7 +79,7 @@
       "size": 1627
     }
   ],
-  "sig": "O/J5X6CvcUozGsb+4eNirfwEn2wIyVeJfWWZI93/lAiklYWWY9m1r0ZmOw7YyZyn7M7jJJDX5NPblEGg1ImrpA==",
+  "sig": "XUuc3JlbeynxS0EPyIduu+VZsujA+4zor5sf/bFLqhcfGFinfyrY4vBC89N7A1wZgbK5/Eb/xLjQVvv+Z6mWOg==",
   "v": 1,
-  "ver": 5
+  "ver": 6
 }

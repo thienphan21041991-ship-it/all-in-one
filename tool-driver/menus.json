@@ -154,7 +154,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 80,
+  "rev": 81,
   "tools": [
     {
       "key": "a:devmgr",
@@ -220,10 +220,6 @@
     {
       "key": "a:admin",
       "label": "Quản trị tool"
-    },
-    {
-      "key": "b:test-khong-co",
-      "label": "Test"
     }
   ],
   "usb": {

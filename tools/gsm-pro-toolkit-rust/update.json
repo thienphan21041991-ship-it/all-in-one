@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-314.exe",
-  "build": 314,
+  "asset": "GsmProToolkit-315.exe",
+  "build": 315,
   "date": "07/12/2026",
-  "note": "Them thanh % khi mo tool da cai; FRP Android 15/16 va thanh % da nhan lenh",
-  "sha256": "9bd80d1effb59d44ccb4a4e8eb2e56c6a4e7a568148e972667ad4c2c6a11b5a9",
-  "sig": "s//v2gsB2nisxG6w72ra2ZeNWppvbmRBcvCu6GZdSt4iP9amoOnGrTXn1vh6K5ZE8nktX7Nxr/VTZNqOcfYmsg==",
+  "note": "Sua chu nut Lenh adb bi nho o cua so hep (bo mui ten/bieu tuong truoc khi ha co chu)",
+  "sha256": "99fb4e932a60737c94768a3c4b71b80514e3cc6969b4145e9590817f2e5ea12a",
+  "sig": "5/le9rzqDcN56/J40y6tj0D+/6VdJ2CnJdqjSdp50faWg0SX9+pwoPuC44B028o2Z/nkOIhQOIlSPHTZ/HbNVQ==",
   "size": 7910400,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

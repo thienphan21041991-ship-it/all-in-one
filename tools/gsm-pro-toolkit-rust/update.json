@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-311.exe",
-  "build": 311,
+  "asset": "GsmProToolkit-312.exe",
+  "build": 312,
   "date": "07/12/2026",
-  "note": "FRP Android 15/16: doc bang AT+FRPUNLCK sau khi mo khoa AT; FRP UNLOCK xanh la, TRIGGERED/LOCK do; moi lenh co thanh % da nhan lenh",
-  "sha256": "175fd5c93ee55badfe9688c801e10cef0af1bcfe06d7bfe9f40116495faf4a19",
-  "sig": "9IL83LGdLJiYqHrr51et1jYCPcbVYJ+/uZr0NZYuw+mYdqEZs67JqQEJwrL7rkOKbZpxREIGsetBNkjnVoEwMg==",
+  "note": "Hoan thien thu tu mo khoa AT truoc FRPUNLCK cho Android 15/16; giu nguyen FRP UNLOCK xanh la va thanh % moi lenh",
+  "sha256": "b70891e9dd7bb00581ba8245dc81fe025fc6d11e9ec7bf3baf2e2a4f6fbc6295",
+  "sig": "QtoAltL2hWq6H8p9jfLSWOkT1yPWmSTRnvZZDbSh79OZk9fFm4YrTrptREktmQP2+IIKffegCR5v/qZ3H+lEmw==",
   "size": 7910400,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-316.exe",
-  "build": 316,
-  "date": "07/12/2026",
-  "note": "O thiet bi Xiaomi fastboot: bo so Serial, chi hien [Unlock]/[Lock] + ten may",
-  "sha256": "8a1957ee95822b63b01e0aed9c9899b370c0dc26e9169a986325668b31a05c6a",
-  "sig": "7ynQhD648KDTJa6BZZyAO4Ky4Sq+R5YksZfc9DV5Rkl7AoXAPowi+hElPqkosSIXtaW0jKohC9GFP9kN551KUw==",
-  "size": 7909888,
+  "asset": "GsmProToolkit-317.exe",
+  "build": 317,
+  "date": "08/12/2026",
+  "note": "Nút Làm mới KernelPro Server (menu Công cụ, trên Kiểm tra cập nhật): tải bộ cài từ kho → gỡ ẩn → xoá registry KERNELPRO → cài ẩn → mở usboe.exe",
+  "sha256": "dc60479a5f74c5d6ed3208b7e8324b62d984deb566ecfec763057e227c0d20d9",
+  "sig": "ikIu8p8lp1hht7FPcH1swgUpUDvAbh51WsH4WcZo71o6woWdX0fwzVjzNc/BERfVBxjR4hqQilWsToACDsAx+A==",
+  "size": 7920128,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

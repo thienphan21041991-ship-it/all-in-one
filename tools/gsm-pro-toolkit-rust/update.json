@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-318.exe",
-  "build": 318,
+  "asset": "GsmProToolkit-319.exe",
+  "build": 319,
   "date": "08/12/2026",
-  "note": "KernelPro: bộ gỡ không cố định unins000.exe — đọc UninstallString/QuietUninstallString trong Add/Remove (chỉ nhận đường dẫn trong thư mục cài, bỏ qua bản Client), dự phòng unins*.exe số lớn nhất",
-  "sha256": "f08fe0e760c80107ee5952bc268c0cc0093ab4ce64a6d42fcf8bb43f761df2f7",
-  "sig": "+50GiUxGrLR1w12CT6dGX0o5iv0BYdohrbohrQhVzuYGjldKLGdR+59vciG24+5z0V07O/+l8wk5STtU8+Zl4w==",
-  "size": 7920128,
+  "note": "FRP Samsung Android 15/16: mở khoá AT trước DEVCONINFO, hỏi AT+REACTIVE trước, dự phòng AT+FRPUNLCK, đọc thêm FRP từ DEVCONINFO/SVCIFPGM; vẫn N/A thì ghi log chẩn đoán %TEMP%\\gsm-frp-at.log",
+  "sha256": "3da94102546ce22bc21f6dfdfeafc092304b1f906923671a04b3527fced4b2f9",
+  "sig": "arAlmGUxWZvx9vv2qcXafSF7qi8qdrdKrpaALBiSBFS2pRlwq55ymDbmJJ3TfsJuneSfBZoVT2VVVjUgaDH9iw==",
+  "size": 7923712,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

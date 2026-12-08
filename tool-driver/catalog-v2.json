@@ -1,5 +1,5 @@
 {
-  "date": "07/12/2026",
+  "date": "08/12/2026",
   "items": [
     {
       "author": "",
@@ -208,7 +208,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-eft-pro-2edb8a24ead9.zip",
+      "file": "hub-eft-pro-44656521bd16.zip",
       "group": "Tool",
       "homepage": "",
       "id": "eft-pro",
@@ -219,8 +219,8 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "2edb8a24ead9e6515692c4ec2baea621271504de1234ed31984beb477f6ca9f7",
-      "size": 96008923,
+      "sha256": "44656521bd16552b2123c9eeaa743f8700fa4bab6f61aafcbb9265b673d284cf",
+      "size": 92797060,
       "url": "",
       "version": ""
     },
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "WOxuqO6p+WytCo9ndXCbSwqn9iBrZiseUKNhdkEOV7seFyZujXmmmHgIVU3fFLnDJkI1bRdGbVGjncHahrpppA==",
+  "sig": "SohI5EN3LSrG5xfbQjebGt35cMJyzJvFDDzsRkzRLl19KOyMH9fVyKp92Z5f1SIWCDqKSGhCMeM8bvLTMh/U8w==",
   "v": 2,
-  "ver": 150
+  "ver": 151
 }

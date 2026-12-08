@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-317.exe",
-  "build": 317,
+  "asset": "GsmProToolkit-318.exe",
+  "build": 318,
   "date": "08/12/2026",
-  "note": "Nút Làm mới KernelPro Server (menu Công cụ, trên Kiểm tra cập nhật): tải bộ cài từ kho → gỡ ẩn → xoá registry KERNELPRO → cài ẩn → mở usboe.exe",
-  "sha256": "dc60479a5f74c5d6ed3208b7e8324b62d984deb566ecfec763057e227c0d20d9",
-  "sig": "ikIu8p8lp1hht7FPcH1swgUpUDvAbh51WsH4WcZo71o6woWdX0fwzVjzNc/BERfVBxjR4hqQilWsToACDsAx+A==",
+  "note": "KernelPro: bộ gỡ không cố định unins000.exe — đọc UninstallString/QuietUninstallString trong Add/Remove (chỉ nhận đường dẫn trong thư mục cài, bỏ qua bản Client), dự phòng unins*.exe số lớn nhất",
+  "sha256": "f08fe0e760c80107ee5952bc268c0cc0093ab4ce64a6d42fcf8bb43f761df2f7",
+  "sig": "+50GiUxGrLR1w12CT6dGX0o5iv0BYdohrbohrQhVzuYGjldKLGdR+59vciG24+5z0V07O/+l8wk5STtU8+Zl4w==",
   "size": 7920128,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

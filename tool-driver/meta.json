@@ -142,7 +142,7 @@
       "icon": "tsm-pro-edition-04745e1aa7b5.png",
       "icon_sha256": "04745e1aa7b55a06190cb73bd0603e4c9fdec63195968b712e6491662d7019e3",
       "id": "tsm-pro-edition",
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     {
       "icon": "unlocktool-275301d1dab6.png",
@@ -175,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "zjHTq/9VhP8FyFC0GvWkJYLeI5/Kunt8E4fc5ozoQQ6MkFUl7g1HiQ3ipCPpg4xoiURZHbIJyx1r/dxYZ/8lgw==",
+  "sig": "nXKlU0DBizu3+pw8ew4kfqidfBtl7/5cNy4DEbYFfjKExXiDN3rRPLLPHCUV5xSw80rxHBP7IJYTTnIZ6koLGA==",
   "v": 1,
-  "ver": 105
+  "ver": 106
 }

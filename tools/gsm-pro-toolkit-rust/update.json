@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-321.exe",
-  "build": 321,
+  "asset": "GsmProToolkit-322.exe",
+  "build": 322,
   "date": "09/12/2026",
-  "note": "Fix driver trả driver chuẩn Apple: luôn trả cho mọi máy DFU (kể cả chưa pwn), sửa đường dẫn pnputil sang System32, gỡ gói libusbK bằng pnputil /delete-driver như HTH.",
-  "sha256": "1a0ad01fca78ed371b35aa804738ce5fc3047b714ac2637200e9aee975e34314",
-  "sig": "jixNO24/7jUf3tiMgbAG9K7xWqoviCFFYjF24WPjsCNwsHiXPEJNTWi1tsIkLtjnNR6nmOkv/p8Cdk43CthsIQ==",
-  "size": 7932928,
+  "note": "Nhận diện Ramdisk: PID nhóm máy thường + serial do ramdisk đặt (SSHRD_Script…, ramdisk tool…, PongoOS…, có dấu cách) → Ramdisk, không còn đọc nhầm MTP; Recovery thường không bị nhầm.",
+  "sha256": "ab4e20aba7708ccaa372c3c82984432ae604255367388f02f06d34a87654a115",
+  "sig": "b2nybjpAtDdIP3Klc3pU5z0Cbk27FfD4ONdxt9E4jWzv6165UMmKgzImfqxHi9ykPS+IcetRQB97qR/P0oeqLA==",
+  "size": 7933440,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

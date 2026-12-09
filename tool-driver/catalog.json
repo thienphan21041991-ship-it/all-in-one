@@ -1,5 +1,5 @@
 {
-  "date": "08/12/2026",
+  "date": "09/12/2026",
   "items": [
     {
       "file": "hub-3utools-14aba6172d1b.zip",
@@ -233,7 +233,7 @@
       "url": ""
     }
   ],
-  "sig": "Lq4jCV8FsbWS3BVwHV7uekkHZuaJjzALOfPNgjRoK8s3sO9TnAd7dC1/A0kptYtHqsl0zNRBtxmLenoKCST62w==",
+  "sig": "j2784BcVFbYuBIJS1WmEWzUzsmeAhwg8UwMqknL0avQpw3rLtj4h2YpqrZPlEXdPHNtuVowqIswOJmRjpoo8iA==",
   "v": 1,
-  "ver": 153
+  "ver": 154
 }

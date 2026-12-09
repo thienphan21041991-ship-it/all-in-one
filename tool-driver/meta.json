@@ -148,7 +148,7 @@
       "icon": "unlocktool-275301d1dab6.png",
       "icon_sha256": "275301d1dab6f00e63ea4bc41ed4e5bda65da4bcb3f36d07a2f37272ea4b73ce",
       "id": "unlocktool",
-      "updated": "2026-11-23"
+      "updated": "2026-12-09"
     },
     {
       "icon": "",
@@ -175,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "nXKlU0DBizu3+pw8ew4kfqidfBtl7/5cNy4DEbYFfjKExXiDN3rRPLLPHCUV5xSw80rxHBP7IJYTTnIZ6koLGA==",
+  "sig": "ajkWdRNBOGvxSR10pMa9tbuv2VFwMcjLv7Qu+YuTjA7+YElZSYpKQvo/nHXDzeNYz4t+Nh9Qw7nnkdBgEUW/rg==",
   "v": 1,
-  "ver": 106
+  "ver": 107
 }

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-320.exe",
-  "build": 320,
+  "asset": "GsmProToolkit-321.exe",
+  "build": 321,
   "date": "09/12/2026",
-  "note": "PWN DFU: bo han cho 60 giay khi cai libusbK (chi giai+ky roi ep driver), tu tra driver chuan Apple sau khi pwn; Fix driver o Pwned DFU tra Apple.",
-  "sha256": "6c73d2feb779fdd1699d3a81d15bf6505afb13ba59e6f29b0b1a657043aebe6e",
-  "sig": "meCywNCVUaw/8gXSumb/Gy1pJo68Cv2wo0yX+tKGIc3pvn9Hi/KjXEIR9/+cfSyQGJPIdJBWHrzY0KPJBHK3pg==",
-  "size": 7933440,
+  "note": "Fix driver trả driver chuẩn Apple: luôn trả cho mọi máy DFU (kể cả chưa pwn), sửa đường dẫn pnputil sang System32, gỡ gói libusbK bằng pnputil /delete-driver như HTH.",
+  "sha256": "1a0ad01fca78ed371b35aa804738ce5fc3047b714ac2637200e9aee975e34314",
+  "sig": "jixNO24/7jUf3tiMgbAG9K7xWqoviCFFYjF24WPjsCNwsHiXPEJNTWi1tsIkLtjnNR6nmOkv/p8Cdk43CthsIQ==",
+  "size": 7932928,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

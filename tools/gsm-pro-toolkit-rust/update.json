@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-322.exe",
-  "build": 322,
-  "date": "09/12/2026",
-  "note": "Nhận diện Ramdisk: PID nhóm máy thường + serial do ramdisk đặt (SSHRD_Script…, ramdisk tool…, PongoOS…, có dấu cách) → Ramdisk, không còn đọc nhầm MTP; Recovery thường không bị nhầm.",
-  "sha256": "ab4e20aba7708ccaa372c3c82984432ae604255367388f02f06d34a87654a115",
-  "sig": "b2nybjpAtDdIP3Klc3pU5z0Cbk27FfD4ONdxt9E4jWzv6165UMmKgzImfqxHi9ykPS+IcetRQB97qR/P0oeqLA==",
-  "size": 7933440,
+  "asset": "GsmProToolkit-323.exe",
+  "build": 323,
+  "date": "10/12/2026",
+  "note": "PWN DFU: do PWND trong luc gaster chay, dung gaster ngay khi pwn xong (het bao sai qua 60 giay); Fix driver: chi usbaapl la driver Apple, service rong thi cai lai + restart devnode, ep INF neu chua gan",
+  "sha256": "50a2479bca7b15aadf45e2f46e0f70f09851866df482b6b0b3f6b176a069a46c",
+  "sig": "7W2mGvklvRFVR4SJ8eyaY2ri5Y2Oi8tvFwm+HIYHDdZjyLdf1k9WSagaFa/By5NPBjzy8c+5+D6xrxH/z97VHw==",
+  "size": 7936512,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

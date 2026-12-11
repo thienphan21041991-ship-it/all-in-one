@@ -1,5 +1,5 @@
 {
-  "date": "11/12/2026",
+  "date": "12/12/2026",
   "items": [
     {
       "file": "hub-3utools-14aba6172d1b.zip",
@@ -79,14 +79,14 @@
       "url": ""
     },
     {
-      "file": "hub-eft-pro-512707f0cdcc.zip",
+      "file": "hub-eft-pro-bcabca25b532.zip",
       "group": "Tool",
       "id": "eft-pro",
       "kind": "depot",
       "name": "EFT Pro",
       "run": "",
-      "sha256": "512707f0cdcc5d84e751ea826847e5e065e4ee74fd4f5ec9b22b9543b2df7864",
-      "size": 95103530,
+      "sha256": "bcabca25b5328bb5a4298f44d58f9e674522aed88f4c8989adf90d942e3eb72d",
+      "size": 95081397,
       "url": ""
     },
     {
@@ -233,7 +233,7 @@
       "url": ""
     }
   ],
-  "sig": "Up88EEjHNKYTfsJBL1xZ8a0eXKB3lNUPMMw7kLU4sSuRJ9cYZzlgvD5MPVX0dXFB2gYQKVsECTE7yRIpib9mrA==",
+  "sig": "LK5Qj/tU7nolT+OkX+kmaWT5rndEa3VjRmfP4vtmtbr3SXXtBXcjpYbx8yv/lUTVSqw04Qq6NkYuraqhPSACkQ==",
   "v": 1,
-  "ver": 156
+  "ver": 157
 }

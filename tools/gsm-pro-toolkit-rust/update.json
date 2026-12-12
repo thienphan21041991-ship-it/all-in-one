@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-324.exe",
-  "build": 324,
+  "asset": "GsmProToolkit-325.exe",
+  "build": 325,
   "date": "12/12/2026",
-  "note": "Apple: them nut Doc iOS (Recovery/DFU doc dung dong may, Model, chip, ECID, iBoot, serial, IMEI, PWN; MTP doc them iOS/pin/dung luong)",
-  "sha256": "99639d1ea231b1a8a09a79ce82e3c32fe0dc15f1b1b99ab7b588353ec9793ce4",
-  "sig": "6aj0H3QmhK05ibEWjj9PNxuCFQcfgJJGLOwhXEb+/xoUc/Y2ys+8fnKxlQPJjTqRRLb52++VwuX12YZGziaEvA==",
+  "note": "O thiet bi: nhan ngan iOS - che do (bo chu Apple): iOS - Binh thuong / Recovery / DFU / Pwned DFU / Ramdisk",
+  "sha256": "6fd4ecccbe755178423e58a2aa0605953d58937a77ae979069f051679035439a",
+  "sig": "vxZylgdVb50RLLum7KvJ3RsHopcy6WSh3KLJ/fRvkTRS9oVZuhfaPEUfacUU7g539Vd1wmN+g9zRqThvuE3DuA==",
   "size": 7985664,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

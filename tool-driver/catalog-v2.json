@@ -650,7 +650,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-tsm-pro-edition-a1d163287255.zip",
+      "file": "hub-tsm-pro-edition-d163cd2c579a.zip",
       "group": "Tool",
       "homepage": "",
       "id": "tsm-pro-edition",
@@ -662,8 +662,8 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "a1d163287255488b4b985032b31f60ace234543f13c96e2a49716d11693d6e60",
-      "size": 42573414,
+      "sha256": "d163cd2c579ae168c6d99afeb190b008674acf0950686a94ea8f9e956ca750e0",
+      "size": 44102630,
       "url": "",
       "version": ""
     },
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "5OgfFt10GXJiE3eWfmu2KDMcQDeyuITPiJP+AL3/y9fKN4VRHr2BSaRcNCbrLz82Od1L0WltffJKksY3uo6Iow==",
+  "sig": "YJfapa8cuNL9ditGElNJLUaOh+LtdpgjP8QP/cmZMk3vmEzRwimniL5HGk0ue/4aFIvvOiLqAuMgdjXfGR5PZg==",
   "v": 2,
-  "ver": 158
+  "ver": 159
 }

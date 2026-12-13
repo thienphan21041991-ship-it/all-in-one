@@ -208,7 +208,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-eft-pro-bcabca25b532.zip",
+      "file": "hub-eft-pro-0507aca1a66c.zip",
       "group": "Tool",
       "homepage": "",
       "id": "eft-pro",
@@ -219,8 +219,8 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "bcabca25b5328bb5a4298f44d58f9e674522aed88f4c8989adf90d942e3eb72d",
-      "size": 95081397,
+      "sha256": "0507aca1a66c20e94fb90c06035028cd2c24677d0544f838ae21e30b24b77aee",
+      "size": 92067333,
       "url": "",
       "version": ""
     },
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "099QIP3NnsdUommt4Sxc4kbb4vPHub0+oVb3+l+KmdAzcowP9J3sWpmzCe5f61CPKa+5aL3NpLFCfyzviKwFGw==",
+  "sig": "aHH1a3W9kLR0lsBS8hIPay8UvZCQZ2q9gapf5PhJc1/uqJTx2Odo7Y2KYTPTU52s2KgSEXuNa/uSEdiAs/N16Q==",
   "v": 2,
-  "ver": 161
+  "ver": 162
 }

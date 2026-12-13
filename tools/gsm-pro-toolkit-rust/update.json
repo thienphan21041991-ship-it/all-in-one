@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-326.exe",
-  "build": 326,
+  "asset": "GsmProToolkit-327.exe",
+  "build": 327,
   "date": "13/12/2026",
-  "note": "Sua nut Enter/Exit recovery: dung bo Apple co san tren may (MobileDevice.dll + driver usbaapl64), khong con phu thuoc exe UnlockTool",
-  "sha256": "e0f9a5f3efab6a15d42da34b39ffcea3f5c0509e3ddade9de662723f7d9fbb2c",
-  "sig": "NrBuSGovmw2fFkHPnVZfoM8c+SpqIGMXfDfLADQuRccR0OBczsJL2DhyrcKWsJGtMr4zKxwkyZzBK976BG1SNg==",
-  "size": 7995904,
+  "note": "Doc iOS: may o Recovery doc iBoot build (getenv build-version) qua driver Apple roi doi chieu bang iBoot->iOS, hien so iOS lon (vd 16) nhu HTH",
+  "sha256": "088089c4e91175bf94c16180e30b139bbb8ef58fffd4eaf4b45b928f15c65e14",
+  "sig": "YepkQUKEvA968svRK0wcEZQaWFFgNwSdGWGlHxKXFI5IwFO9giYWqqshR5hSTYJdEXz7YUGNQaraHkX5VjmZFA==",
+  "size": 7998464,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

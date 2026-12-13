@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-328.exe",
-  "build": 328,
+  "asset": "GsmProToolkit-329.exe",
+  "build": 329,
   "date": "13/12/2026",
-  "note": "Doc iOS (ban sua): may o Recovery doc iBoot build qua driver Apple + bang iBoot->iOS, hien so iOS lon nhu HTH; don canh bao dead-code cua ban 327",
-  "sha256": "13b8ec043777233ea71504b582f3310d052292b96220134f8d84931b680da33e",
-  "sig": "E6cAy9WhbHsPT44QyfgfzRW21R324qrFmZrpii8M0HTer28uqZsKqPFe9DwXnMZW9r5YWl1jo+HuzeW6Nzksvw==",
+  "note": "Doc iOS: chi hien iOS khi may o MTP hoac Recovery; DFU/Pwned DFU/Ramdisk khong suy iOS tu SRTG nua (SRTG o DFU la build trong bo nho, khong phai iOS dang chay)",
+  "sha256": "d3afd8420ffe344a36042c6791759e764475cb226deec4600a96f6b44febbdfb",
+  "sig": "QkGRXTwZy/KfiCifvflkC1xFgAIUAItjL6yeULjOw55dsQmkPpKRf69X2KBT6sz8JMPSkpVHG8ThDiQ9lYWNcw==",
   "size": 7998464,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

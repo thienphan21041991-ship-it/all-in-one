@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-327.exe",
-  "build": 327,
+  "asset": "GsmProToolkit-328.exe",
+  "build": 328,
   "date": "13/12/2026",
-  "note": "Doc iOS: may o Recovery doc iBoot build (getenv build-version) qua driver Apple roi doi chieu bang iBoot->iOS, hien so iOS lon (vd 16) nhu HTH",
-  "sha256": "088089c4e91175bf94c16180e30b139bbb8ef58fffd4eaf4b45b928f15c65e14",
-  "sig": "YepkQUKEvA968svRK0wcEZQaWFFgNwSdGWGlHxKXFI5IwFO9giYWqqshR5hSTYJdEXz7YUGNQaraHkX5VjmZFA==",
+  "note": "Doc iOS (ban sua): may o Recovery doc iBoot build qua driver Apple + bang iBoot->iOS, hien so iOS lon nhu HTH; don canh bao dead-code cua ban 327",
+  "sha256": "13b8ec043777233ea71504b582f3310d052292b96220134f8d84931b680da33e",
+  "sig": "E6cAy9WhbHsPT44QyfgfzRW21R324qrFmZrpii8M0HTer28uqZsKqPFe9DwXnMZW9r5YWl1jo+HuzeW6Nzksvw==",
   "size": 7998464,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

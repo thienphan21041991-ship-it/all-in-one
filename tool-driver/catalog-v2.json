@@ -274,7 +274,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-hth-nd-v4-3-799a9ce3e3b0.zip",
+      "file": "hub-hth-nd-v4-3-0a82ae616fbc.zip",
       "group": "Tool",
       "homepage": "",
       "id": "hth-nd-v4-3",
@@ -284,11 +284,11 @@
       "name": "HTH_ND",
       "notes": "",
       "publisher": "",
-      "run": "A-01.exe",
-      "sha256": "799a9ce3e3b0eb6a42f4d14999734ca898b571f31997fe2c4adc53735f3d4353",
-      "size": 243055778,
+      "run": "A-01 (v4.3.6).exe",
+      "sha256": "0a82ae616fbc4564e2a1759424fd3f3912a13a136d0c3685337510f94e20dd10",
+      "size": 219234659,
       "url": "",
-      "version": "A-01"
+      "version": "v4.3.6"
     },
     {
       "author": "",
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "mEhiomEgWtzI0Re8WVUlen9ngXD48au6ueRy4GdE55kXBNOmBAEithCiSQULqSjqNDw2oTCJrGa0HhxK6ol5qg==",
+  "sig": "20DWLUN2hSBrFxPbI38rRhlgLnweaoOcieCLEa9E3H27xNV02g9ZnX4q+YpFXpVLl3m2RQDMC+3Oy7QUrqrdPQ==",
   "v": 2,
-  "ver": 165
+  "ver": 166
 }

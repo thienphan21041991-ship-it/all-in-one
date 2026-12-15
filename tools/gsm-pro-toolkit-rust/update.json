@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-329.exe",
-  "build": 329,
-  "date": "13/12/2026",
-  "note": "Doc iOS: chi hien iOS khi may o MTP hoac Recovery; DFU/Pwned DFU/Ramdisk khong suy iOS tu SRTG nua (SRTG o DFU la build trong bo nho, khong phai iOS dang chay)",
-  "sha256": "d3afd8420ffe344a36042c6791759e764475cb226deec4600a96f6b44febbdfb",
-  "sig": "QkGRXTwZy/KfiCifvflkC1xFgAIUAItjL6yeULjOw55dsQmkPpKRf69X2KBT6sz8JMPSkpVHG8ThDiQ9lYWNcw==",
-  "size": 7998464,
+  "asset": "GsmProToolkit-330.exe",
+  "build": 330,
+  "date": "15/12/2026",
+  "note": "Doc iOS: MTP doc bang Apple MobileDevice.dll (khong can ideviceinfo); Recovery lay dung so byte tra loi iBoot; bao ro loi khi khong doc duoc",
+  "sha256": "1979486d6f1a7ab21317544528437ebfab038cc3b3f7a4e613ec0426d60816da",
+  "sig": "Wstq4NiFyjU3ijzSt78lKkR6tlyGO181+gY0KMchegw5NFVKPsLKsB018BXY4oo60skNnw9e7JR7VE5rRg1yHw==",
+  "size": 8006144,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

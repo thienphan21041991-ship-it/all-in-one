@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-331.exe",
-  "build": 331,
+  "asset": "GsmProToolkit-332.exe",
+  "build": 332,
   "date": "15/12/2026",
-  "note": "Doc iOS: MTP uu tien Activated/Unactivated; DFU ro thuong/PWN, Ramdisk; Enter Recovery lay may dang cam; nut DFU Helper",
-  "sha256": "bbc364c259cc2f6c2b0750a727819053af62537041888fcbab502e649f2b521f",
-  "sig": "IODDSIf6ZX6Z9P/jISib51CLfEFMTG4TsPTa7I2LWqMM5t9v1IqygkVDDmbUyea42fCgJmG9hoHhqDnVnG4D0g==",
-  "size": 8013312,
+  "note": "Pwn DFU: Recovery mo DFU Helper co START; MTP tu vao Recovery; bo nut DFU Helper rieng, hang nut Apple 7 nut 1 dong",
+  "sha256": "c62c3e32a383c7309cdc72dc0dea7b97aba04d8ec44d1994786ad1ddc79852a2",
+  "sig": "q+Or407P6aTEESCgBpBjCwbWNr7gYOs7AoU2lVtZg5229slb5Xdi/zGxKo5KfaQseqobcNnw2CF5lSgB5+P3XA==",
+  "size": 8019456,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

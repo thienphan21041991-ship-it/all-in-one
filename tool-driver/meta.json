@@ -82,7 +82,7 @@
       "icon": "mrst-pro-8a9ef92bc0c1.png",
       "icon_sha256": "8a9ef92bc0c1a910b93f4297fc3a46b9f64eb35a1152a7201b3bb44ce4a1e4a2",
       "id": "mrst-pro",
-      "updated": "2026-12-15"
+      "updated": "2026-11-22"
     },
     {
       "icon": "obit-unlocker-3923190411c3.png",
@@ -175,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "DWfDY+W/8KONoNemZC1v+G9fUi+SymgiRCYkmveJKURhl36wKyPrPJDvSm+E7mVLPZW4S9BxUJ8KPeBsRyuYkg==",
+  "sig": "D47rbUv6Bj6SNgGOzRa/H8QGbYGkvxEPEQzimGB3WV+QFjvakBqkuQ6gEtsqA7jwpR6hEvWbN71s22BkygKqlA==",
   "v": 1,
-  "ver": 119
+  "ver": 120
 }

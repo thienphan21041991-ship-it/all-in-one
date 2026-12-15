@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-330.exe",
-  "build": 330,
+  "asset": "GsmProToolkit-331.exe",
+  "build": 331,
   "date": "15/12/2026",
-  "note": "Doc iOS: MTP doc bang Apple MobileDevice.dll (khong can ideviceinfo); Recovery lay dung so byte tra loi iBoot; bao ro loi khi khong doc duoc",
-  "sha256": "1979486d6f1a7ab21317544528437ebfab038cc3b3f7a4e613ec0426d60816da",
-  "sig": "Wstq4NiFyjU3ijzSt78lKkR6tlyGO181+gY0KMchegw5NFVKPsLKsB018BXY4oo60skNnw9e7JR7VE5rRg1yHw==",
-  "size": 8006144,
+  "note": "Doc iOS: MTP uu tien Activated/Unactivated; DFU ro thuong/PWN, Ramdisk; Enter Recovery lay may dang cam; nut DFU Helper",
+  "sha256": "bbc364c259cc2f6c2b0750a727819053af62537041888fcbab502e649f2b521f",
+  "sig": "IODDSIf6ZX6Z9P/jISib51CLfEFMTG4TsPTa7I2LWqMM5t9v1IqygkVDDmbUyea42fCgJmG9hoHhqDnVnG4D0g==",
+  "size": 8013312,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

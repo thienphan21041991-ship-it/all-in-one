@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-334.exe",
-  "build": 334,
+  "asset": "GsmProToolkit-335.exe",
+  "build": 335,
   "date": "15/12/2026",
-  "note": "Dong bo menu/Kho thuat toan: du phong jsDelivr khi DNS chan raw.githubusercontent.com; ma USB mac dinh usb-1-9-7",
-  "sha256": "c175e0f19c281ac3664d2ab6b78eed473b94d3f4bf28764fa0cb9b496d8792d2",
-  "sig": "wRlfqFjcsUJCHPU186y7QPvjh8m5yncHOKOVJ69NYZh6pEGfpHouOPdhCuF/VF6IY7QnAusBq//nOCYMavBDHw==",
-  "size": 8022016,
+  "note": "Duong lui jsDelivr cho updater, kho tool & driver, allowlist, admins, meta/icon khi DNS chan raw.githubusercontent.com",
+  "sha256": "f2a5220f842b0c4fa7976eeb845ccc26f248ae8786f019670cccd818fa06c159",
+  "sig": "2AuB9R/J5a09qaYAr7dZ3RuiyiC5GVfNv7FFrUa0JhJSrmJ7cCKk2uOFCa1ip1oEM9naFxAryCPWWFS3snj62w==",
+  "size": 8024064,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

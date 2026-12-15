@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-333.exe",
-  "build": 333,
+  "asset": "GsmProToolkit-334.exe",
+  "build": 334,
   "date": "15/12/2026",
-  "note": "DFU Helper: them o Only DFU (chi vao DFU, khong chay PWN); sua nhip START bi ket",
-  "sha256": "01cf02f6ce16e5fb58e04669c52b5502a9329eee9120c92a3f20d9c467f20c1f",
-  "sig": "VL/o4BtaBcvwSrnQR1OlQ74vNqOjaHJxDp4mSnBH92ec9gBXoQeaHt13QOvWyWVn8XL7rMy1jt2o55zE51mPXQ==",
+  "note": "Dong bo menu/Kho thuat toan: du phong jsDelivr khi DNS chan raw.githubusercontent.com; ma USB mac dinh usb-1-9-7",
+  "sha256": "c175e0f19c281ac3664d2ab6b78eed473b94d3f4bf28764fa0cb9b496d8792d2",
+  "sig": "wRlfqFjcsUJCHPU186y7QPvjh8m5yncHOKOVJ69NYZh6pEGfpHouOPdhCuF/VF6IY7QnAusBq//nOCYMavBDHw==",
   "size": 8022016,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

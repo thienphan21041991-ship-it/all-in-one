@@ -1,5 +1,5 @@
 {
-  "date": "14/12/2026",
+  "date": "15/12/2026",
   "items": [
     {
       "author": "",
@@ -428,7 +428,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-mrst-pro-7ee293193259.zip",
+      "file": "hub-mrst-pro-8b7ea62e9197.zip",
       "group": "Tool",
       "homepage": "",
       "id": "mrst-pro",
@@ -440,10 +440,10 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "7ee293193259536454fe1a2a014dd09cf0765af8e524b8472eb45c519c433352",
-      "size": 385240627,
+      "sha256": "8b7ea62e91978ac1852701601dc9ef8d89925956475a15a167673819a79d1ef8",
+      "size": 468291858,
       "url": "",
-      "version": "v1.4.7"
+      "version": "v1.5.0a"
     },
     {
       "author": "",
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "20DWLUN2hSBrFxPbI38rRhlgLnweaoOcieCLEa9E3H27xNV02g9ZnX4q+YpFXpVLl3m2RQDMC+3Oy7QUrqrdPQ==",
+  "sig": "mUZ9/W6/I/zyMOnB/Rl+KoW6G9NrmFEWTKNklfpz8cay3kfvgB3eDiMNvLrx8Qseg0bhL3iAwtQQg7WYbQ1qIg==",
   "v": 2,
-  "ver": 166
+  "ver": 167
 }

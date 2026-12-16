@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-335.exe",
-  "build": 335,
-  "date": "15/12/2026",
-  "note": "Duong lui jsDelivr cho updater, kho tool & driver, allowlist, admins, meta/icon khi DNS chan raw.githubusercontent.com",
-  "sha256": "f2a5220f842b0c4fa7976eeb845ccc26f248ae8786f019670cccd818fa06c159",
-  "sig": "2AuB9R/J5a09qaYAr7dZ3RuiyiC5GVfNv7FFrUa0JhJSrmJ7cCKk2uOFCa1ip1oEM9naFxAryCPWWFS3snj62w==",
-  "size": 8024064,
+  "asset": "GsmProToolkit-336.exe",
+  "build": 336,
+  "date": "16/12/2026",
+  "note": "Doc iOS Recovery: bam libirecovery (bo SET_INTERFACE 0/0, GetOverlappedResult, loc PID); hien khoang iOS tu iBoot",
+  "sha256": "9d58588d8823a6e8a43335cea3f1a21f89c4fa1b3bcbdfaa8661385a21a0fb62",
+  "sig": "e/vlH7jYaM+JYqc/EfGOamnpeecGbKtgQqrRjFuS3d67YWjPQx4t2kcBJ8AAGie/TdFKHEJGUtnVguprZn9rrg==",
+  "size": 8044032,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

@@ -1,5 +1,5 @@
 {
-  "date": "15/12/2026",
+  "date": "16/12/2026",
   "items": [
     {
       "author": "",
@@ -274,7 +274,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-hth-nd-v4-3-0a82ae616fbc.zip",
+      "file": "hub-hth-nd-v4-3-cf876a1f7d82.zip",
       "group": "Tool",
       "homepage": "",
       "id": "hth-nd-v4-3",
@@ -284,11 +284,11 @@
       "name": "HTH_ND",
       "notes": "",
       "publisher": "",
-      "run": "A-01 (v4.3.6).exe",
-      "sha256": "0a82ae616fbc4564e2a1759424fd3f3912a13a136d0c3685337510f94e20dd10",
-      "size": 219234659,
+      "run": "A-01 (v4.3.8).exe",
+      "sha256": "cf876a1f7d82ed28b8a0ffb0136917f98ec8c28c8980fa55f058341125c39583",
+      "size": 219351517,
       "url": "",
-      "version": "v4.3.6"
+      "version": "A-01 (v4.3.8)"
     },
     {
       "author": "",
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "degpMIMea0E6RtqjSyX8d1f7viJlXhjSSXi/Y+RZgYUa1i98biWeT7eAtJCU7SYtXDPzRi6FTTKF63iePPqJeg==",
+  "sig": "A8Ezb3XUy4MPFU+5lNgDVNsF5vddrNSwelZT7jjDVZeeKuJwz2mrhUXfefvs5tQ71z/5Sy5iJ2yP4MxDzEGBlg==",
   "v": 2,
-  "ver": 168
+  "ver": 169
 }

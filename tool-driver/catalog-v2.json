@@ -1,5 +1,5 @@
 {
-  "date": "17/12/2026",
+  "date": "18/12/2026",
   "items": [
     {
       "author": "",
@@ -432,7 +432,7 @@
       "group": "Tool",
       "homepage": "",
       "id": "mrst-pro",
-      "install_path": "C:\\Program Files (x86)\\Mrst Pro\\Mrst Pro\\MRST_1.4.7.exe",
+      "install_path": "%ProgramFiles(x86)%\\Mrst Pro\\Mrst Pro\\MRST_1.5.0a.exe",
       "kind": "depot",
       "min_app": "",
       "mirror_urls": [],
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "s3z0SPSyTjl3McErQgfavhuUX0gEejHHbqw6ulZE5n/nyCfnd3y9abQltohfeFtkHBVKn/CG9A/xaPlPqHgjhQ==",
+  "sig": "Et+A1qOQwN5Q+9QiU6fXnT0Zy4KbLljhL8zLtorAMke/GcsbzQZ3KyWK7ULNxK/W/aneq88KwfdMEckdybJbCQ==",
   "v": 2,
-  "ver": 170
+  "ver": 171
 }

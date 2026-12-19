@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-337.exe",
-  "build": 337,
+  "asset": "GsmProToolkit-338.exe",
+  "build": 338,
   "date": "19/12/2026",
-  "note": "Đọc iOS: ô thiết bị hiện iOS <bản> · <chế độ> sau khi bấm Đọc iOS",
-  "sha256": "c08965e206445e8c400d0c6a485b4822ee89bbd3874738bdc0356544699cb5b7",
-  "sig": "rok6BB6TK3CcFMMJ5DFfNFPQjcCD5teuS45j9iBTaaUrReV8fYxJW5CX3oDIV8DkR07n1auO6ubyBYAhQXSs8w==",
+  "note": "Ô thiết bị: nhãn MTP là iOS · MTP / iOS <bản> · MTP (bỏ chữ Bình thường)",
+  "sha256": "f9a4f356fb688e3fe0904440830fc8b2eac1c80fdba2732af4f30e885f79685e",
+  "sig": "6rTt7qEjJcjbXTrl+yPDG9Jxb88HnHSr1Jr3gVTWkuqXnI4tNhw+I/b+263auorBQhu4UC2Bvho4JzhzhaVAmA==",
   "size": 8048128,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

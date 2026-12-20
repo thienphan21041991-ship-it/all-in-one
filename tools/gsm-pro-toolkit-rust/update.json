@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-339.exe",
-  "build": 339,
+  "asset": "GsmProToolkit-340.exe",
+  "build": 340,
   "date": "20/12/2026",
-  "note": "Recovery: ô thiết bị hiện số/khoảng iOS iBoot tra ra (vd iOS 12.5–12.5.8 · Recovery); nhãn iOS dài tự thu cỡ chữ",
-  "sha256": "ce7fee1eb6efdbf7f3e317622b0309c41808f6c30851354fdb4ab8d6fa075963",
-  "sig": "/qEqTojOLDIdNH2GSTMYCySFn69QUiHukVZ9zsfGIzkrHIbSZ1RDovf/TdgZ31FsgvXrG/CBDGvonOEQSxf5dQ==",
-  "size": 8048640,
+  "note": "Tự đọc bản iOS khi cắm / đổi chế độ (MTP, Recovery): ô thiết bị tự hiện số, không cần bấm Đọc iOS",
+  "sha256": "b1490959a61d7179ce0b638dc61720c11cd71eddea096761b2907c0fb1da05af",
+  "sig": "cxPAeDbd02IvHYq3gxgtoE+gcELsg6apJkxwRO1xR+M7tCj0P1+kYJfc1Rr57vD+NbNK9//hAcNyylslZc0UAw==",
+  "size": 8050688,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

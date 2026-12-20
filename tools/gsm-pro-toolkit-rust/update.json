@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-340.exe",
-  "build": 340,
+  "asset": "GsmProToolkit-341.exe",
+  "build": 341,
   "date": "20/12/2026",
-  "note": "Tự đọc bản iOS khi cắm / đổi chế độ (MTP, Recovery): ô thiết bị tự hiện số, không cần bấm Đọc iOS",
-  "sha256": "b1490959a61d7179ce0b638dc61720c11cd71eddea096761b2907c0fb1da05af",
-  "sig": "cxPAeDbd02IvHYq3gxgtoE+gcELsg6apJkxwRO1xR+M7tCj0P1+kYJfc1Rr57vD+NbNK9//hAcNyylslZc0UAw==",
-  "size": 8050688,
+  "note": "Giữ bản iOS đã đọc khi cùng máy chuyển sang DFU / Pwned DFU / Ramdisk (nhận diện theo ECID/UDID/serial)",
+  "sha256": "45d359036a157bc05d6f3b4e8704ce582ce57e2796eabfd188b342ad8fb55056",
+  "sig": "dqpVKzfkVXweoUkSBvNiSoZdA5fHCuDJPq3rF3621zuS8JrnfaYV6dIVw6sgOlZADKYTou0Lb74X+iUAya1kVg==",
+  "size": 8052736,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

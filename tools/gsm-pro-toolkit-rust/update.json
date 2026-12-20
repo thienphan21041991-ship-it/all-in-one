@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-338.exe",
-  "build": 338,
-  "date": "19/12/2026",
-  "note": "Ô thiết bị: nhãn MTP là iOS · MTP / iOS <bản> · MTP (bỏ chữ Bình thường)",
-  "sha256": "f9a4f356fb688e3fe0904440830fc8b2eac1c80fdba2732af4f30e885f79685e",
-  "sig": "6rTt7qEjJcjbXTrl+yPDG9Jxb88HnHSr1Jr3gVTWkuqXnI4tNhw+I/b+263auorBQhu4UC2Bvho4JzhzhaVAmA==",
-  "size": 8048128,
+  "asset": "GsmProToolkit-339.exe",
+  "build": 339,
+  "date": "20/12/2026",
+  "note": "Recovery: ô thiết bị hiện số/khoảng iOS iBoot tra ra (vd iOS 12.5–12.5.8 · Recovery); nhãn iOS dài tự thu cỡ chữ",
+  "sha256": "ce7fee1eb6efdbf7f3e317622b0309c41808f6c30851354fdb4ab8d6fa075963",
+  "sig": "/qEqTojOLDIdNH2GSTMYCySFn69QUiHukVZ9zsfGIzkrHIbSZ1RDovf/TdgZ31FsgvXrG/CBDGvonOEQSxf5dQ==",
+  "size": 8048640,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

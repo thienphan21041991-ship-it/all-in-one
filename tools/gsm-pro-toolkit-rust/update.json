@@ -1,10 +1,10 @@
 {
-  "asset": "GsmProToolkit-343.exe",
-  "build": 343,
+  "asset": "GsmProToolkit-344.exe",
+  "build": 344,
   "date": "22/12/2026",
-  "note": "Nhãn MTP kèm [active]/[unactive] sau iOS",
-  "sha256": "a40e6014180cccb3f42e0c56dc0047f1ab03f1236662c3771e221d89a3fac719",
-  "sig": "NlVaciesXhWwNg2syGJ7tVl6FHCCCvYTuTcf1dA0LwvJI619eaAvYDAIzGnjvZbTga7B4y+qc8CRV+ozSmRtng==",
+  "note": "Sửa tốc độ trung bình lúc flash: hết 0.0 MB/s khi fastboot ghi 0.000s; cust hiện số part 1/1 khi gửi một khối",
+  "sha256": "465517b4d1bb663e24988145bad0f773b479e3abe7ee0f892c4627c251cab241",
+  "sig": "w49E4xdbmmIrVeDJ67lKEsiHu9YVUf18yjPUIcxL7m+DUxzcIVrthFCZuejVubmwCyVZjPaAZyvOY2R5snIEjw==",
   "size": 8058368,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2

@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-341.exe",
-  "build": 341,
-  "date": "20/12/2026",
-  "note": "Giữ bản iOS đã đọc khi cùng máy chuyển sang DFU / Pwned DFU / Ramdisk (nhận diện theo ECID/UDID/serial)",
-  "sha256": "45d359036a157bc05d6f3b4e8704ce582ce57e2796eabfd188b342ad8fb55056",
-  "sig": "dqpVKzfkVXweoUkSBvNiSoZdA5fHCuDJPq3rF3621zuS8JrnfaYV6dIVw6sgOlZADKYTou0Lb74X+iUAya1kVg==",
-  "size": 8052736,
+  "asset": "GsmProToolkit-342.exe",
+  "build": 342,
+  "date": "22/12/2026",
+  "note": "Tăng luồng tải: chip luồng:N ▲ trên thanh tải — bấm nhân đôi 4→8→16→32, tăng ngay mọi tệp đang tải",
+  "sha256": "0800c3b521cce79559d80ef0e0d88931d5bfbddc79bfd4d1204c53c72153c1e3",
+  "sig": "1IXZM5YZGWXgtu4Ih2zf/6cPzCQ9Q7uo/4qu9ZI5Spt0k0iquhkXYEIzEQnZhwWqkx1FhwW16VIRbVgAMmnHwg==",
+  "size": 8056832,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

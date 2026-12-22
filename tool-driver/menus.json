@@ -59,10 +59,6 @@
       "src": "libusb-win32"
     },
     {
-      "key": "a:driver-vcredist",
-      "label": "Visual C++ All-in-One (2005–2022)"
-    },
-    {
       "key": "a:driver-adb",
       "label": "Driver ADB"
     },
@@ -85,6 +81,10 @@
     {
       "key": "a:driver-kirin",
       "label": "Driver Kirin"
+    },
+    {
+      "key": "a:driver-vcredist",
+      "label": "Visual C++ All-in-One (2005–2022)"
     },
     {
       "key": "a:driver-all",
@@ -154,7 +154,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 83,
+  "rev": 84,
   "tools": [
     {
       "key": "a:devmgr",

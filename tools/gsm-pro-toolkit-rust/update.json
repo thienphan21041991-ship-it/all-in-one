@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-342.exe",
-  "build": 342,
+  "asset": "GsmProToolkit-343.exe",
+  "build": 343,
   "date": "22/12/2026",
-  "note": "Tăng luồng tải: chip luồng:N ▲ trên thanh tải — bấm nhân đôi 4→8→16→32, tăng ngay mọi tệp đang tải",
-  "sha256": "0800c3b521cce79559d80ef0e0d88931d5bfbddc79bfd4d1204c53c72153c1e3",
-  "sig": "1IXZM5YZGWXgtu4Ih2zf/6cPzCQ9Q7uo/4qu9ZI5Spt0k0iquhkXYEIzEQnZhwWqkx1FhwW16VIRbVgAMmnHwg==",
-  "size": 8056832,
+  "note": "Nhãn MTP kèm [active]/[unactive] sau iOS",
+  "sha256": "a40e6014180cccb3f42e0c56dc0047f1ab03f1236662c3771e221d89a3fac719",
+  "sig": "NlVaciesXhWwNg2syGJ7tVl6FHCCCvYTuTcf1dA0LwvJI619eaAvYDAIzGnjvZbTga7B4y+qc8CRV+ozSmRtng==",
+  "size": 8058368,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

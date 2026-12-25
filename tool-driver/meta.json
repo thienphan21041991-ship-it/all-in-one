@@ -58,7 +58,7 @@
       "icon": "hth-nd-v4-3-5b3ad198bc88.png",
       "icon_sha256": "5b3ad198bc88035a2d4b88077218cda8c1eb72c4f60c16f10400a2a8216d4a85",
       "id": "hth-nd-v4-3",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "icon": "ifrpra1n-1-72bcc64ef217.png",
@@ -175,7 +175,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "yTBX6mxJ2SJXoNinshQpoCuAOP738KjsvWu+G5cBOQsl/6IdaHK6si6DlLeMGUgEgmFSCO0qXYmuVsldexkSow==",
+  "sig": "rP5omw0rccxMTTwq5TqK16bAGEK87Ksz20ACNzf5U/PL+8nDuMi95A5pxa21QbkQiIR9twQPwq+du/k2JW0Y0w==",
   "v": 1,
-  "ver": 125
+  "ver": 126
 }

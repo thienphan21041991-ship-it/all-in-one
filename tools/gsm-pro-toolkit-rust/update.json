@@ -1,11 +1,11 @@
 {
-  "asset": "GsmProToolkit-344.exe",
-  "build": 344,
-  "date": "22/12/2026",
-  "note": "Sửa tốc độ trung bình lúc flash: hết 0.0 MB/s khi fastboot ghi 0.000s; cust hiện số part 1/1 khi gửi một khối",
-  "sha256": "465517b4d1bb663e24988145bad0f773b479e3abe7ee0f892c4627c251cab241",
-  "sig": "w49E4xdbmmIrVeDJ67lKEsiHu9YVUf18yjPUIcxL7m+DUxzcIVrthFCZuejVubmwCyVZjPaAZyvOY2R5snIEjw==",
-  "size": 8058368,
+  "asset": "GsmProToolkit-345.exe",
+  "build": 345,
+  "date": "25/12/2026",
+  "note": "Sửa tăng luồng tải: tác vụ lớn bị rơi vào một luồng do dò Range lỗi được thử lại và nâng lên nhiều đoạn; tệp lớn một luồng vẫn có nút tăng",
+  "sha256": "8259250744461a4ac3f520eda11b7060e57b90febc1d06fb2a595517eab97ccb",
+  "sig": "UrlS/i/39M60qwj+YaBkPy1kuhPKh4aFMi8uiNDOBAs0ITYzT/vX5/6ump5wYArUlIs7p6yx+d281wdAY620iw==",
+  "size": 8059904,
   "tool": "gsm-pro-toolkit-rust",
   "v": 2
 }

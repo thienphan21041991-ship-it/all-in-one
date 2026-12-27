@@ -274,6 +274,28 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
+      "file": "hub-hide-account-mdm-67caferacer-288502cf662e.zip",
+      "group": "Tool",
+      "homepage": "",
+      "id": "hide-account-mdm-67caferacer",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "Hide Account & MDM [67CafeRacer]",
+      "notes": "",
+      "publisher": "",
+      "run": "",
+      "sha256": "288502cf662e7e2f6924d2c280fa749d215da207dbb1cdda8c5de207e6f9fa0c",
+      "size": 31225387,
+      "url": "",
+      "version": ""
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
       "file": "hub-hth-nd-v4-3-f21250aed224.zip",
       "group": "Tool",
       "homepage": "",
@@ -825,7 +847,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "qs0ViLlNYTohTwN36mNO0xwskqQ+v6st3ORFLz+oGlch6L0iwuoaAOBWeL4AYU+UogFT4CxZR0sQex2WLaCGVQ==",
+  "sig": "TpXeaI6t+EozTqrwys6GaNqnk0toWbNgscM/+LbKiSjleC8CNdgUz6Kjv+WjAoK2sW/O6eVNNVmoA/+YfM8wVQ==",
   "v": 2,
-  "ver": 177
+  "ver": 178
 }

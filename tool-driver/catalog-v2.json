@@ -1,5 +1,5 @@
 {
-  "date": "25/12/2026",
+  "date": "27/12/2026",
   "items": [
     {
       "author": "",
@@ -650,7 +650,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-tsm-pro-edition-b4af95abaaba.zip",
+      "file": "hub-tsm-pro-edition-78616dead1e1.zip",
       "group": "Tool",
       "homepage": "",
       "id": "tsm-pro-edition",
@@ -662,8 +662,8 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "b4af95abaaba74d7029f3145ce10503305c6e06752c3f2423689719c3ac9e78d",
-      "size": 44813952,
+      "sha256": "78616dead1e19b6ff61bb9daea5f3136dd6acf0bc77650e18eeb5a4cac015588",
+      "size": 45705531,
       "url": "",
       "version": ""
     },
@@ -825,7 +825,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "CUST5vgRnfJ3Lm2GCmxKbytTL215xfVP0WVOjbBqV6V/uSfHpsgL33K7/HfIvAjcKu/1GLha7HXrCtuo0KVP7g==",
+  "sig": "qs0ViLlNYTohTwN36mNO0xwskqQ+v6st3ORFLz+oGlch6L0iwuoaAOBWeL4AYU+UogFT4CxZR0sQex2WLaCGVQ==",
   "v": 2,
-  "ver": 176
+  "ver": 177
 }

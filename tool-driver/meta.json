@@ -55,6 +55,12 @@
       "updated": ""
     },
     {
+      "icon": "hide-account-mdm-67caferacer-41bae8a48eb9.png",
+      "icon_sha256": "41bae8a48eb9603659ecf12288d10902e2650549e7c11766da9fcd0c37262b37",
+      "id": "hide-account-mdm-67caferacer",
+      "updated": ""
+    },
+    {
       "icon": "hth-nd-v4-3-5b3ad198bc88.png",
       "icon_sha256": "5b3ad198bc88035a2d4b88077218cda8c1eb72c4f60c16f10400a2a8216d4a85",
       "id": "hth-nd-v4-3",
@@ -175,7 +181,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "IedETH8FYaVIk5EunQDB0AAHRr2onNQ5MYvgkQC4iOGVDt4oWL+TtURJjZ5mq+kSXyiwGy7RBHRiuoa4oi++KQ==",
+  "sig": "jjYVCeWpz4qQF/ffQWE8kmGPbpkCzp8E1s8BdtEktsEVPD0JZSPUdoX2An6eOIJtiz4F2MjVJsAkGFMgzFgZ9w==",
   "v": 1,
-  "ver": 129
+  "ver": 130
 }

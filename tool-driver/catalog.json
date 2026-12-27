@@ -112,6 +112,17 @@
       "url": ""
     },
     {
+      "file": "hub-hide-account-mdm-67caferacer-288502cf662e.zip",
+      "group": "Tool",
+      "id": "hide-account-mdm-67caferacer",
+      "kind": "depot",
+      "name": "Hide Account & MDM [67CafeRacer]",
+      "run": "",
+      "sha256": "288502cf662e7e2f6924d2c280fa749d215da207dbb1cdda8c5de207e6f9fa0c",
+      "size": 31225387,
+      "url": ""
+    },
+    {
       "file": "hub-itunes64-6fd29d29f173.zip",
       "group": "Nguyên liệu nút",
       "id": "itunes64",
@@ -233,7 +244,7 @@
       "url": ""
     }
   ],
-  "sig": "KaXi+FGP2X7uI+pcQ3dOO9fdW660By6+PoNkCy2W3cNVisQS5k+IORjQUd1r/eHK0qpYpx94eIAT/bWG/qVgZw==",
+  "sig": "4cn7Kffg1PVNJBEBIIkTE3XQ55dSZdQK0DpKL+uERnJdpymKcDSsFnjyicyotoVvnbS2k/KEnS5Ju7moN9eR8g==",
   "v": 1,
-  "ver": 177
+  "ver": 178
 }

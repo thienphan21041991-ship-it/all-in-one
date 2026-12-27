@@ -44,6 +44,11 @@
       "behavior": "install",
       "key": "h:ifrpra1n-1",
       "label": "ifrpRa1n (jailbreak)"
+    },
+    {
+      "behavior": "install",
+      "key": "h:hide-account-mdm-67caferacer",
+      "label": "Hide Account & MDM [67CafeRacer]"
     }
   ],
   "driver": [
@@ -154,7 +159,7 @@
     "pwn-dfu": "a:pwn-dfu-gaster",
     "tg82part": "w:tool-tg82part"
   },
-  "rev": 84,
+  "rev": 85,
   "tools": [
     {
       "key": "a:devmgr",

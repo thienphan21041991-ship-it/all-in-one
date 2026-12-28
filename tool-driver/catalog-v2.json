@@ -1,5 +1,5 @@
 {
-  "date": "27/12/2026",
+  "date": "28/12/2026",
   "items": [
     {
       "author": "",
@@ -695,7 +695,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-unlocktool-e837840b057a.zip",
+      "file": "hub-unlocktool-0c4a8498dd43.zip",
       "group": "Tool",
       "homepage": "",
       "id": "unlocktool",
@@ -707,8 +707,8 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "e837840b057a5950bd9fd2994edc227732285e09679e6f7a40fe36b1713e54a1",
-      "size": 229433707,
+      "sha256": "0c4a8498dd4371a25d97eaaf298694d51d6652d570dc7b73c474ec561b6904b9",
+      "size": 229891400,
       "url": "",
       "version": ""
     },
@@ -847,7 +847,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "EKvo+Yt7rKpEY3nWeC1yXBZ99mU9Q2tsM0SKLCcWrbwr7mIdx36XHZUUK8jdsezVrYjUAP3d6dhSJE8AFzNnzA==",
+  "sig": "3jtmQ+Rjf2amhqtGLz0S19wHdlJSClKbmp/wiFNmXbEK4m4xNjroO2GVuuGlKv3bmvZ41mCy5ODPKxbTobqT7g==",
   "v": 2,
-  "ver": 179
+  "ver": 180
 }

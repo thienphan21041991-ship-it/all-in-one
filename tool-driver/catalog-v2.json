@@ -1,5 +1,5 @@
 {
-  "date": "28/12/2026",
+  "date": "29/12/2026",
   "items": [
     {
       "author": "",
@@ -628,7 +628,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-titanservice-bypass-aio-4ac27c786501.zip",
+      "file": "hub-titanservice-bypass-aio-23dae4bc86bd.zip",
       "group": "Tool",
       "homepage": "",
       "id": "titanservice-bypass-aio",
@@ -638,11 +638,11 @@
       "name": "TitanService Bypass AIO",
       "notes": "",
       "publisher": "",
-      "run": "TitanService Bypass AIO Ver2.0.8\\TitanAIOBypass.exe",
-      "sha256": "4ac27c786501b7425595c1a263a56176977f722bbc421fc22a56c34924e42ee5",
-      "size": 304231245,
+      "run": "TitanAIOBypass.exe",
+      "sha256": "23dae4bc86bd96e0218f0deaa1494807933b736cd958a80acc0e623cd2215f68",
+      "size": 309113576,
       "url": "",
-      "version": "v2.0.8"
+      "version": "Ver2.1 29.12.26"
     },
     {
       "author": "",
@@ -847,7 +847,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "3jtmQ+Rjf2amhqtGLz0S19wHdlJSClKbmp/wiFNmXbEK4m4xNjroO2GVuuGlKv3bmvZ41mCy5ODPKxbTobqT7g==",
+  "sig": "6z4BVJnH8QjdIhjgrqzuOeY6v792Z+kwU7YGuBmaxAa5CDej779qFWlu1CY/CiueYO8It4+dX9JRDihXl/lfVg==",
   "v": 2,
-  "ver": 180
+  "ver": 181
 }

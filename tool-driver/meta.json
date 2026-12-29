@@ -136,7 +136,7 @@
       "icon": "titanservice-bypass-aio-fbd70923d23c.png",
       "icon_sha256": "fbd70923d23c469c6c741a138e291bb288ff4d9f1d286185593050b0d82ad961",
       "id": "titanservice-bypass-aio",
-      "updated": "2026-11-26"
+      "updated": "2026-12-29"
     },
     {
       "icon": "totalcleaner-final-621481f42ed4.png",
@@ -181,7 +181,7 @@
       "updated": "2026-11-27"
     }
   ],
-  "sig": "66fSnmZ5WmhuiGEUGWXPh/pFxQs740uT3YL2b0pXzsEX8FNJJGpzp+yDPgareKrrSJvzCTdphmBR3r6e6ZfpQw==",
+  "sig": "gRVUjULN0Syo4DvrlIK2o7JN8sLe1YRn7Ms/12JBUDBPQCyRUqK3SMEvR76A54P+vPkKOQV9zNjwPbBe62nvbA==",
   "v": 1,
-  "ver": 131
+  "ver": 132
 }

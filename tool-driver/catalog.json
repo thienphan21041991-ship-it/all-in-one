@@ -242,20 +242,9 @@
       "sha256": "9fedd584247d67f5346850ca70efcc724c0296195393675b4544584178d461f9",
       "size": 3574541,
       "url": ""
-    },
-    {
-      "file": "hub-zeroknox-removal-v1-42848234a40d.zip",
-      "group": "Tool",
-      "id": "zeroknox-removal-v1",
-      "kind": "depot",
-      "name": "ZeroKnox Removal",
-      "run": "ZeroKnox Removal.exe",
-      "sha256": "42848234a40d6e3abb44a33692f51ecb83aa1df883192c9766896d526ae5a591",
-      "size": 70899335,
-      "url": ""
     }
   ],
-  "sig": "3MZUIp9IRRFOOzyhvI+eCfl3+nPwE4qodyDzfhf7HCL40FDdqOY57vzvVWgOXjQWfTO06IXCCEsfChwq8iruvQ==",
+  "sig": "xELUrDYeVYfjTJcCsuXdLEPaEqkU4/ZeDKN0H7zHYit2IIus8IiNLg+IWvaNZwE0JlfCs28dRkMb+Op6yzLhjA==",
   "v": 1,
-  "ver": 183
+  "ver": 184
 }

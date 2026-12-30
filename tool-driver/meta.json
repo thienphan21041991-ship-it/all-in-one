@@ -179,9 +179,15 @@
       "icon_sha256": "56ebd357b4450705a5437ca235f2c03221527d8752f2d99a70008998a58b94c6",
       "id": "zadig",
       "updated": "2026-11-27"
+    },
+    {
+      "icon": "",
+      "icon_sha256": "",
+      "id": "zeroknox-removal-v1",
+      "updated": "2026-12-30"
     }
   ],
-  "sig": "gRVUjULN0Syo4DvrlIK2o7JN8sLe1YRn7Ms/12JBUDBPQCyRUqK3SMEvR76A54P+vPkKOQV9zNjwPbBe62nvbA==",
+  "sig": "pL82wSEG+mWDlQPcrb5GRCjCbkA+1/63HEkhWuMXGgBDIVK56BGKoeiOiRbf8lsc+II20yW1/GFmNa6EPqMkDw==",
   "v": 1,
-  "ver": 132
+  "ver": 133
 }

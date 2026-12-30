@@ -695,7 +695,7 @@
       "desc": "",
       "disabled": false,
       "disabled_note": "",
-      "file": "hub-unlocktool-0c4a8498dd43.zip",
+      "file": "hub-unlocktool-3c9fd4cda53f.zip",
       "group": "Tool",
       "homepage": "",
       "id": "unlocktool",
@@ -707,8 +707,8 @@
       "notes": "",
       "publisher": "",
       "run": "",
-      "sha256": "0c4a8498dd4371a25d97eaaf298694d51d6652d570dc7b73c474ec561b6904b9",
-      "size": 229891400,
+      "sha256": "3c9fd4cda53fec1a5d47b3a98e0fda7f4d368bddf2309ea38dddf166fd1bb7b6",
+      "size": 240746903,
       "url": "",
       "version": ""
     },
@@ -869,7 +869,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "1Yq84xZl5M4umpu5+CnUZfRU7h28i1wwhrciYkzYN4410LLF3aEQ9rDOIaJZDwQKKO2SJHIcJtRBzdd6lnI9Zg==",
+  "sig": "X9jF6mnm2gG+BgUzWZAyHg4unh1pnXwWYatvIEZ3sKmLEVGFd2WMacLjOgG4RI5V7H5MhaCOugg48S8QTae7LQ==",
   "v": 2,
-  "ver": 184
+  "ver": 185
 }

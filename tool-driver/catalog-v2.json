@@ -1,5 +1,5 @@
 {
-  "date": "29/12/2026",
+  "date": "30/12/2026",
   "items": [
     {
       "author": "",
@@ -843,11 +843,33 @@
       "size": 5320778,
       "url": "",
       "version": "v2.9"
+    },
+    {
+      "author": "",
+      "channel": "",
+      "desc": "",
+      "disabled": false,
+      "disabled_note": "",
+      "file": "hub-zeroknox-removal-v1-42848234a40d.zip",
+      "group": "Tool",
+      "homepage": "",
+      "id": "zeroknox-removal-v1",
+      "kind": "depot",
+      "min_app": "",
+      "mirror_urls": [],
+      "name": "ZeroKnox_Removal_v1",
+      "notes": "",
+      "publisher": "",
+      "run": "ZeroKnox Removal.exe",
+      "sha256": "42848234a40d6e3abb44a33692f51ecb83aa1df883192c9766896d526ae5a591",
+      "size": 70899335,
+      "url": "",
+      "version": ""
     }
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "6z4BVJnH8QjdIhjgrqzuOeY6v792Z+kwU7YGuBmaxAa5CDej779qFWlu1CY/CiueYO8It4+dX9JRDihXl/lfVg==",
+  "sig": "E8DC9Ohn6Xustv74z1H4WVQv3RulSRvDq7eplf7XyLUkCpkEgJo0MrvcQrtIm4SM8nmZGir/wn9RoQGcSE5ttQ==",
   "v": 2,
-  "ver": 181
+  "ver": 182
 }

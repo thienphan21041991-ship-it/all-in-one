@@ -248,14 +248,14 @@
       "group": "Tool",
       "id": "zeroknox-removal-v1",
       "kind": "depot",
-      "name": "ZeroKnox_Removal_v1",
+      "name": "ZeroKnox Removal",
       "run": "ZeroKnox Removal.exe",
       "sha256": "42848234a40d6e3abb44a33692f51ecb83aa1df883192c9766896d526ae5a591",
       "size": 70899335,
       "url": ""
     }
   ],
-  "sig": "VMQnflaS8k2oguask8ChPDjhl8jo3pzRJI0QsMOeD+k9PqcB+CAJC5S0DNqvb3YmgnMWACKU24pxIopoWQibgQ==",
+  "sig": "3MZUIp9IRRFOOzyhvI+eCfl3+nPwE4qodyDzfhf7HCL40FDdqOY57vzvVWgOXjQWfTO06IXCCEsfChwq8iruvQ==",
   "v": 1,
-  "ver": 182
+  "ver": 183
 }

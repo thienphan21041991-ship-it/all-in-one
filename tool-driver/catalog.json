@@ -1,5 +1,5 @@
 {
-  "date": "29/12/2026",
+  "date": "30/12/2026",
   "items": [
     {
       "file": "hub-3utools-14aba6172d1b.zip",
@@ -242,9 +242,20 @@
       "sha256": "9fedd584247d67f5346850ca70efcc724c0296195393675b4544584178d461f9",
       "size": 3574541,
       "url": ""
+    },
+    {
+      "file": "hub-zeroknox-removal-v1-42848234a40d.zip",
+      "group": "Tool",
+      "id": "zeroknox-removal-v1",
+      "kind": "depot",
+      "name": "ZeroKnox_Removal_v1",
+      "run": "ZeroKnox Removal.exe",
+      "sha256": "42848234a40d6e3abb44a33692f51ecb83aa1df883192c9766896d526ae5a591",
+      "size": 70899335,
+      "url": ""
     }
   ],
-  "sig": "ZKn7s1UcEsHyx7bcz8Bq1DouBqIq2V4u3XTZ4oS4ckuxjNdTl3dORVg0utaOd822DOMKWIeKSIvoBL16E+cIbg==",
+  "sig": "VMQnflaS8k2oguask8ChPDjhl8jo3pzRJI0QsMOeD+k9PqcB+CAJC5S0DNqvb3YmgnMWACKU24pxIopoWQibgQ==",
   "v": 1,
-  "ver": 181
+  "ver": 182
 }

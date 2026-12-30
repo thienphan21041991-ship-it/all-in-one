@@ -857,7 +857,7 @@
       "kind": "depot",
       "min_app": "",
       "mirror_urls": [],
-      "name": "ZeroKnox_Removal_v1",
+      "name": "ZeroKnox Removal",
       "notes": "",
       "publisher": "",
       "run": "ZeroKnox Removal.exe",
@@ -869,7 +869,7 @@
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "E8DC9Ohn6Xustv74z1H4WVQv3RulSRvDq7eplf7XyLUkCpkEgJo0MrvcQrtIm4SM8nmZGir/wn9RoQGcSE5ttQ==",
+  "sig": "dOavgy8/mdSzjU8PDAeQlnpt8eI37wKmVfmevRsNsUgvcj+jMgYZKybxacp2+untPIfLW37qqoRuUT5jvttw+A==",
   "v": 2,
-  "ver": 182
+  "ver": 183
 }

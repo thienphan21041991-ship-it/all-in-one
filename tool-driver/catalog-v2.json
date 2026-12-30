@@ -864,12 +864,12 @@
       "sha256": "42848234a40d6e3abb44a33692f51ecb83aa1df883192c9766896d526ae5a591",
       "size": 70899335,
       "url": "",
-      "version": ""
+      "version": "v1.6"
     }
   ],
   "min_app": "",
   "mirrors": [],
-  "sig": "dOavgy8/mdSzjU8PDAeQlnpt8eI37wKmVfmevRsNsUgvcj+jMgYZKybxacp2+untPIfLW37qqoRuUT5jvttw+A==",
+  "sig": "1Yq84xZl5M4umpu5+CnUZfRU7h28i1wwhrciYkzYN4410LLF3aEQ9rDOIaJZDwQKKO2SJHIcJtRBzdd6lnI9Zg==",
   "v": 2,
-  "ver": 183
+  "ver": 184
 }

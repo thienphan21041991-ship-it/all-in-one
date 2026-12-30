@@ -181,13 +181,13 @@
       "updated": "2026-11-27"
     },
     {
-      "icon": "",
-      "icon_sha256": "",
+      "icon": "zeroknox-removal-v1-b68692a10a76.png",
+      "icon_sha256": "b68692a10a76495f3a1a1e307780f9dfe9fdcf69d753c018f5de0ed953c1d0e8",
       "id": "zeroknox-removal-v1",
       "updated": "2026-12-30"
     }
   ],
-  "sig": "pL82wSEG+mWDlQPcrb5GRCjCbkA+1/63HEkhWuMXGgBDIVK56BGKoeiOiRbf8lsc+II20yW1/GFmNa6EPqMkDw==",
+  "sig": "wotFquo7nQ+OvgxFCgSHgdBzIrtf0uWdrb9yKcMSmA0WencTRpWvNMas89WB3+8MGxWMyc8EnypMqovWSYCWjQ==",
   "v": 1,
-  "ver": 133
+  "ver": 134
 }
